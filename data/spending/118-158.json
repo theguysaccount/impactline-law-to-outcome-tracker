@@ -174,17 +174,17 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 2012496049.86,
+   "amount": 2025688406.71,
    "description": "ENGINEERING SERVICES AND SCIENCE CAPABILITY AUGMENTATION (ESSCA)",
    "id": "80MSFC18C0011",
    "kind": "contracts",
-   "outlays": 1591437747.39,
+   "outlays": 1608719947.49,
    "recipient": "AMENTUM TECHNOLOGY, INC.",
    "url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC18C0011_8000_-NONE-_-NONE-"
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 1526163709.96,
+   "amount": 1533288042.82,
    "description": "THE EXPLORATION AND SPACE COMMUNICATIONS PROJECTS DIVISION (ESC) IS A NATIONAL RESOURCE LOCATED AT GODDARD SPACE FLIGHT CENTER (GSFC) WHICH ENABLES SCIENTIFIC DISCOVERY AND SPACE EXPLORATION BY PROVIDING INNOVATIVE AND MISSION-EFFECTIVE SPA",
    "id": "80GSFC19C0063",
    "kind": "contracts",
@@ -194,7 +194,7 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 670796870.32,
+   "amount": 672702242.41,
    "description": "BASE OPERATIONS AND SPACEPORT SERVICES (BOSS) CONTRACT",
    "id": "80KSC018C0017",
    "kind": "contracts",
@@ -214,11 +214,11 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 312765701.15,
+   "amount": 317431333.42,
    "description": "NASA CONSOLIDATED APPLICATION AND PLATFORM SERVICES (NCAPS)",
    "id": "80TECH24CA002",
    "kind": "contracts",
-   "outlays": 215722389.53,
+   "outlays": 228792143.46,
    "recipient": "CACI, INC. - FEDERAL",
    "url": "https://www.usaspending.gov/award/CONT_AWD_80TECH24CA002_8000_-NONE-_-NONE-"
   },
@@ -238,7 +238,7 @@
    "description": "HHPC2 TO",
    "id": "80JSC025F0042",
    "kind": "contracts",
-   "outlays": 130275041.8,
+   "outlays": 148017605.9,
    "recipient": "KBR WYLE SERVICES, LLC",
    "url": "https://www.usaspending.gov/award/CONT_AWD_80JSC025F0042_8000_80JSC025D0068_8000"
   },
@@ -274,12 +274,12 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 210832440926.12
+   "obligations": 211349386551.14
   },
   {
    "listing": "10.988",
    "name": "Supplemental Disaster Relief Program",
-   "obligations": 12069110026.24
+   "obligations": 12242397883.75
   },
   {
    "listing": "14.228",
@@ -289,27 +289,27 @@
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 10645559906.83
+   "obligations": 10648327930.83
   },
   {
    "listing": "10.121",
    "name": "Emergency Commodity Assistance Program",
-   "obligations": 9379550894.95
+   "obligations": 9381433609.63
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 8315799147.41
+   "obligations": 8635852030.05
   },
   {
    "listing": "20.205",
    "name": "Highway Planning and Construction",
-   "obligations": 2764573663.29
+   "obligations": 2764212030.62
   },
   {
    "listing": "20.271",
    "name": "Emergency Relief (ER) Program",
-   "obligations": 1924392456.07
+   "obligations": 1927141852.37
   },
   {
    "listing": "66.468",
@@ -324,7 +324,7 @@
   {
    "listing": "59.008",
    "name": "Disaster Assistance Loans",
-   "obligations": 1159055804.99
+   "obligations": 1157329607.16
   },
   {
    "listing": "10.923",
