@@ -742,7 +742,7 @@
    "title": "Improving Social Security’s Service to Victims of Identity Theft Act",
    "title_source": "law text",
    "xml_bytes": 10666,
-   "xml_sha256": "695f3e0ef8b67f2f044a5caff0072b5555041f7fc490c0e050c570f4554b9c22"
+   "xml_sha256": "b40a4962c4681e284311d82b5df0670b21d13463eb1c79ddd7faf270678cd412"
   },
   {
    "also_called": "",
@@ -24689,7 +24689,7 @@
  "sources": {
   "117": {
    "bytes": 9490590,
-   "checked_at": "2026-11-30T20:11:37Z",
+   "checked_at": "2026-12-01T06:10:17Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
    "modified": "05-Nov-2026 13:17",
@@ -24700,7 +24700,7 @@
   },
   "118": {
    "bytes": 5016235,
-   "checked_at": "2026-11-30T20:11:37Z",
+   "checked_at": "2026-12-01T06:10:17Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
    "modified": "27-Oct-2026 16:44",
@@ -24710,18 +24710,18 @@
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/118/public/PLAW-118-public.zip"
   },
   "119": {
-   "bytes": 3408129,
-   "checked_at": "2026-11-30T20:11:37Z",
+   "bytes": 3408131,
+   "checked_at": "2026-12-01T06:10:17Z",
    "laws": 142,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
-   "modified": "24-Nov-2026 16:37",
-   "retrieved_at": "2026-11-24T18:52:07Z",
-   "sha256": "d72460c5d3e2b200b8281b32c78d0d001dbff599fb1118c8d0e55446acf02957",
-   "stamp": "24-Nov-2026 16:37|3408129",
+   "modified": "30-Nov-2026 20:43",
+   "retrieved_at": "2026-12-01T06:10:17Z",
+   "sha256": "90d50acba8c93b886d7c28c2fb1c5bb6d49a696e21c1b38a7adfc6ac089da2b0",
+   "stamp": "30-Nov-2026 20:43|3408131",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
   }
  },
- "updated_at": "2026-11-24T18:52:07Z",
+ "updated_at": "2026-12-01T06:10:17Z",
  "window": {
   "congresses": [
    117,
