@@ -1,0 +1,24 @@
+{
+ "law": "119-144",
+ "partial": false,
+ "period_start": "2026-11-20",
+ "phrases": [
+  {
+   "counts": {},
+   "match": "citation",
+   "phrase": "Public Law 119-144",
+   "returned": {},
+   "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20119-144",
+   "top": []
+  },
+  {
+   "counts": {},
+   "match": "name",
+   "phrase": "Claiming Age Clarity Act",
+   "returned": {},
+   "search_url": "https://www.usaspending.gov/search/?keyword=Claiming%20Age%20Clarity%20Act",
+   "top": []
+  }
+ ],
+ "total": 0
+}

@@ -54,16 +54,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 660572955.78,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "1603DRLAP0000005",
-   "kind": "grants",
-   "outlays": 51777169.39,
-   "recipient": "HOMELAND SECURITY & EMERGENCY",
-   "url": "https://www.usaspending.gov/award/ASST_NON_1603DRLAP0000005_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 554787734.86,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4531DRMNP00000001",
@@ -113,6 +103,16 @@
    "url": "https://www.usaspending.gov/award/ASST_NON_4339DRPRP00100001_070"
   },
   {
+   "agency": "Department of Homeland Security",
+   "amount": 324565864.72,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4516DRNHP00000001",
+   "kind": "grants",
+   "outlays": 85064860.35,
+   "recipient": "NEW HAMPSHIRE DEPARTMENT OF SAFETY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4516DRNHP00000001_070"
+  },
+  {
    "agency": "National Aeronautics and Space Administration",
    "amount": 3229285063.07,
    "description": "WORK REQUIRED FOR THE DESIGN, DEVELOPMENT, MANUFACTURE, TEST, LAUNCH, DEMONSTRATION, AND ENGINEERING SUPPORT OF THE HUMAN LANDING SYSTEM (HLS) INTEGRATED LANDER.",
@@ -138,7 +138,7 @@
    "description": "IGF::OT::IGF NEXTSTEP NRA AWARD. THIS NEXTSTEP CONTRACT BUILDS UPON THE SUCCESS OF COMMERCIAL ORBITAL TRANSPORTATION SERVICES SPACE ACT AGREEMENT DEVELOPMENT PROGRAM AND AN EXISTING INTERNATIONAL SPACE STATION (ISS) COMMERCIAL RESUPPLY SERV",
    "id": "NNH15CN76C",
    "kind": "contracts",
-   "outlays": 1553985989.76,
+   "outlays": 1568274561.97,
    "recipient": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
    "url": "https://www.usaspending.gov/award/CONT_AWD_NNH15CN76C_8000_-NONE-_-NONE-"
   },
@@ -164,11 +164,11 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 312765701.15,
+   "amount": 317431333.42,
    "description": "NASA CONSOLIDATED APPLICATION AND PLATFORM SERVICES (NCAPS)",
    "id": "80TECH24CA002",
    "kind": "contracts",
-   "outlays": 215722389.53,
+   "outlays": 228792143.46,
    "recipient": "CACI, INC. - FEDERAL",
    "url": "https://www.usaspending.gov/award/CONT_AWD_80TECH24CA002_8000_-NONE-_-NONE-"
   },
@@ -214,7 +214,7 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 211300493616.69
+   "obligations": 211878843950.26
   },
   {
    "listing": "14.195",
@@ -224,12 +224,12 @@
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 12554494730.46
+   "obligations": 12523771451.46
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 9618703355.95
+   "obligations": 9857025148.65
   },
   {
    "listing": "14.871",
@@ -244,27 +244,27 @@
   {
    "listing": "97.047",
    "name": "BRIC: Building Resilient Infrastructure and Communities",
-   "obligations": 446502147.66
+   "obligations": 464562135.46
   },
   {
    "listing": "97.046",
    "name": "Fire Management Assistance Grant",
-   "obligations": 237148048.6
+   "obligations": 237151908.85
   },
   {
    "listing": "97.088",
    "name": "Disaster Assistance Projects",
-   "obligations": 210124266.84
+   "obligations": 210783646.84
   },
   {
    "listing": "43.001",
    "name": "Science",
-   "obligations": 71395996.91
+   "obligations": 72615644.89
   },
   {
    "listing": "97.025",
    "name": "National Urban Search and Rescue (US&R) Response System",
-   "obligations": 26377652.72
+   "obligations": 15627496.63
   },
   {
    "listing": "43.009",
@@ -274,7 +274,7 @@
   {
    "listing": "97.032",
    "name": "Crisis Counseling",
-   "obligations": 421348.71
+   "obligations": 435698.71
   }
  ],
  "shared_codes": [],

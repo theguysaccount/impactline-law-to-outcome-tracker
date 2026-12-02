@@ -100,16 +100,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 660572955.78,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "1603DRLAP0000005",
-   "kind": "grants",
-   "outlays": 51777169.39,
-   "recipient": "HOMELAND SECURITY & EMERGENCY",
-   "url": "https://www.usaspending.gov/award/ASST_NON_1603DRLAP0000005_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 554787734.86,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4531DRMNP00000001",
@@ -149,8 +139,18 @@
    "url": "https://www.usaspending.gov/award/ASST_NON_4532DRVTP00000001_070"
   },
   {
+   "agency": "Department of Homeland Security",
+   "amount": 445738691.09,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4525DRUTP00000001",
+   "kind": "grants",
+   "outlays": 60330895.07,
+   "recipient": "DEPARTMENT OF PUBLIC SAFETY STATE UTAH",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4525DRUTP00000001_070"
+  },
+  {
    "agency": "Department of Energy",
-   "amount": 31223517818.95,
+   "amount": 31228812310.71,
    "description": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "id": "DEAC0576RL01830",
    "kind": "contracts",
@@ -160,7 +160,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 26808905230.95,
+   "amount": 27187610809.83,
    "description": "MANAGEMENT AND OPERATIONS OF THE INL",
    "id": "DEAC0705ID14517",
    "kind": "contracts",
@@ -170,7 +170,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 17738629471.77,
+   "amount": 17752289339.85,
    "description": "PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF ARGONNE NATIONAL LABORATORY",
    "id": "DEAC0206CH11357",
    "kind": "contracts",
@@ -260,17 +260,17 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 214689694369.08
+   "obligations": 215167672054.96
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 15125547422.94
+   "obligations": 15135735446.94
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 10022765144.84
+   "obligations": 10240299890.48
   },
   {
    "listing": "98.001",
@@ -295,22 +295,22 @@
   {
    "listing": "97.047",
    "name": "BRIC: Building Resilient Infrastructure and Communities",
-   "obligations": 917110347.93
+   "obligations": 934758523.95
   },
   {
    "listing": "97.046",
    "name": "Fire Management Assistance Grant",
-   "obligations": 773381175.35
+   "obligations": 775054003.18
   },
   {
    "listing": "97.088",
    "name": "Disaster Assistance Projects",
-   "obligations": 308452660.55
+   "obligations": 309112040.55
   },
   {
    "listing": "97.025",
    "name": "National Urban Search and Rescue (US&R) Response System",
-   "obligations": 277448617.86
+   "obligations": 266698461.77
   },
   {
    "listing": "15.035",

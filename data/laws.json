@@ -2,6 +2,130 @@
  "laws": [
   {
    "also_called": "",
+   "approved": "2026-11-20",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 10159",
+    "number": "10159",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10159"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-146",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ146",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ146/pdf/PLAW-119publ146.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ146/html/PLAW-119publ146.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ146.xml"
+   },
+   "number": 146,
+   "official_title": "To authorize the Secretary of the Army to convey to the State of North Carolina a certain parcel of real property located at Fort Bragg, North Carolina, on which the State shall construct a veterans’ State home, and for other purposes.",
+   "parts": [],
+   "sections": 1,
+   "short_title": "",
+   "stat": "140 Stat. 1122",
+   "title": "To authorize the Secretary of the Army to convey to the State of North Carolina a certain parcel of real property located at Fort Bragg, North Carolina, on which the State shall construct a veterans’ State home, and for other purposes.",
+   "title_source": "official title",
+   "xml_bytes": 10201,
+   "xml_sha256": "d3fe23053f2e72cf85d2586ce2c24055cf6679cb307c80461c462992664ffc17"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-11-20",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 8352",
+    "number": "8352",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8352"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-145",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ145",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ145/pdf/PLAW-119publ145.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ145/html/PLAW-119publ145.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ145.xml"
+   },
+   "number": 145,
+   "official_title": "To authorize peace officer standards and training agencies to access criminal history records, and for other purposes.",
+   "parts": [],
+   "sections": 2,
+   "short_title": "Criminal History Access Act of 2026",
+   "stat": "140 Stat. 1120",
+   "title": "Criminal History Access Act of 2026",
+   "title_source": "law text",
+   "xml_bytes": 11436,
+   "xml_sha256": "e2bdb549448f8b4667ebb6cf0a16fde007ccaa3026e06bd43ccde1c1ec5d2bc5"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-11-20",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 5284",
+    "number": "5284",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5284"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-144",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ144",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ144/pdf/PLAW-119publ144.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ144/html/PLAW-119publ144.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ144.xml"
+   },
+   "number": 144,
+   "official_title": "To require the Social Security Administration to make changes to the social security terminology used in the rules, regulation, guidance, or other materials of the Administration.",
+   "parts": [],
+   "sections": 2,
+   "short_title": "Claiming Age Clarity Act",
+   "stat": "140 Stat. 1119",
+   "title": "Claiming Age Clarity Act",
+   "title_source": "law text",
+   "xml_bytes": 6799,
+   "xml_sha256": "fe1c8b1cce0abedabcd457416543af9e2246e203c5ffb729e6510e7cd17bf51c"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-11-20",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 10167",
+    "number": "10167",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10167"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-143",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ143",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ143/pdf/PLAW-119publ143.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ143/html/PLAW-119publ143.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ143.xml"
+   },
+   "number": 143,
+   "official_title": "To direct the Secretary of the Treasury to stop minting the penny, to require cash transactions to be rounded up or down to the nearest 5 cents, and for other purposes.",
+   "parts": [],
+   "sections": 7,
+   "short_title": "Common Cents Act",
+   "stat": "140 Stat. 1113",
+   "title": "Common Cents Act",
+   "title_source": "law text",
+   "xml_bytes": 40193,
+   "xml_sha256": "2ec12de2fd213ba7e919ebfd590fb67aa6990a9d36331c42c89665730e089483"
+  },
+  {
+   "also_called": "",
    "approved": "2026-11-10",
    "approved_from": "metadata",
    "bill": {
@@ -24689,7 +24813,7 @@
  "sources": {
   "117": {
    "bytes": 9490590,
-   "checked_at": "2026-12-01T06:10:17Z",
+   "checked_at": "2026-12-02T04:23:14Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
    "modified": "05-Nov-2026 13:17",
@@ -24700,7 +24824,7 @@
   },
   "118": {
    "bytes": 5016235,
-   "checked_at": "2026-12-01T06:10:17Z",
+   "checked_at": "2026-12-02T04:23:14Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
    "modified": "27-Oct-2026 16:44",
@@ -24710,18 +24834,18 @@
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/118/public/PLAW-118-public.zip"
   },
   "119": {
-   "bytes": 3408131,
-   "checked_at": "2026-12-01T06:10:17Z",
-   "laws": 142,
+   "bytes": 3424314,
+   "checked_at": "2026-12-02T04:23:14Z",
+   "laws": 146,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
-   "modified": "30-Nov-2026 20:43",
-   "retrieved_at": "2026-12-01T06:10:17Z",
-   "sha256": "90d50acba8c93b886d7c28c2fb1c5bb6d49a696e21c1b38a7adfc6ac089da2b0",
-   "stamp": "30-Nov-2026 20:43|3408131",
+   "modified": "01-Dec-2026 18:52",
+   "retrieved_at": "2026-12-02T04:23:14Z",
+   "sha256": "5dce73a8bf017376e2627c928af7921b2d53ed62924c19acdb38ab88ff8dcf7e",
+   "stamp": "01-Dec-2026 18:52|3424314",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
   }
  },
- "updated_at": "2026-12-01T06:10:17Z",
+ "updated_at": "2026-12-02T04:23:14Z",
  "window": {
   "congresses": [
    117,

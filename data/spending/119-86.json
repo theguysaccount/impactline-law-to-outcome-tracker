@@ -20,16 +20,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 660572955.78,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "1603DRLAP0000005",
-   "kind": "grants",
-   "outlays": 51777169.39,
-   "recipient": "HOMELAND SECURITY & EMERGENCY",
-   "url": "https://www.usaspending.gov/award/ASST_NON_1603DRLAP0000005_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 554787734.86,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4531DRMNP00000001",
@@ -60,16 +50,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 403890788.08,
-   "description": "PROVIDE REIMBURSEMENT TO STATE, LOCAL, TRIBAL, AND TERRITORIAL GOVERNMENT ENTITIES AND CERTAIN PRIVATE NON-PROFIT ORGANIZATIONS FOR EMERGENCY PROTECTIVE MEASURES TAKEN DURING THE PANDEMIC. EMERGENCY PROTECTIVE MEASURES NECESSARY TO SAVE LIV",
-   "id": "4683DRCAP00000001",
-   "kind": "grants",
-   "outlays": 337515835.18,
-   "recipient": "OFFICE OF EMERGENCY SERVICES",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4683DRCAP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 319350707.19,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4285DRNCP0000001",
@@ -90,6 +70,26 @@
   },
   {
    "agency": "Department of Homeland Security",
+   "amount": 277684679.43,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4530DROKP00000001",
+   "kind": "grants",
+   "outlays": 213112802.83,
+   "recipient": "OK DEPT OF EMERGENCY MGMT",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4530DROKP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 241361836.95,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4286DRSCP0000001",
+   "kind": "grants",
+   "outlays": 8235925.59,
+   "recipient": "ADJUTANT GENERAL SOUTH CAROLINA",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4286DRSCP0000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
    "amount": 115542591.92,
    "description": "PA-TAC V - FLORIDA MULTIPLE DISASTERS (EAST ZONE) - FEMA PUBLIC ASSISTANCE (PA) DISASTER OPERATIONS SUPPORT FOR DR-4337-FL HURRICANE IRMA 4399-FL HURRICANE MICHAEL 4468-FL HURRICANE DORIAN 4564-FL, HURRICANE SALLY 4673-FL HURRICANE IAN 4709",
    "id": "70FB8024F00000079",
@@ -100,7 +100,7 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 103484152.7,
+   "amount": 103583334.12,
    "description": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE VOICE AND DATA (V&D) SERVICES FOR FEMA. THIS IS A FIRM FIXED PRICE TASK ORDER",
    "id": "70FA3021F00000470",
    "kind": "contracts",
@@ -190,22 +190,22 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 200867016365.1
+   "obligations": 201461407137.13
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 6510888468.61
+   "obligations": 6813863055.22
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 3170023172.31
+   "obligations": 3141061685.31
   },
   {
    "listing": "97.088",
    "name": "Disaster Assistance Projects",
-   "obligations": 99476669.73
+   "obligations": 100136049.73
   },
   {
    "listing": "97.047",
@@ -215,7 +215,7 @@
   {
    "listing": "97.025",
    "name": "National Urban Search and Rescue (US&R) Response System",
-   "obligations": 28574394.37
+   "obligations": 17824238.28
   },
   {
    "listing": "97.046",

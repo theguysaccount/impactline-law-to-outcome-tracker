@@ -174,7 +174,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 44093914875.26,
+   "amount": 44203520945.12,
    "description": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003525 TO THE NATIONAL TECHNOLOGY&ENGINEERING SOLUTIONS OF SANDIA, LLC (NTESS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY, NATIONAL NUCLEAR SECURITY ADMINISTRATION'S SANDIA NATIONAL LAB",
    "id": "DENA0003525",
    "kind": "contracts",
@@ -194,7 +194,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 42157425910.2,
+   "amount": 42238286341.01,
    "description": "TAS::89 0240::TAS THIS PERFORMANCE-BASED MANAGEMENT CONTRACT (PBMC) IS FOR THE MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY (LLNL). THE CONTRACTOR SHALL, IN ACCORDANCE WITH THE PROVISIONS OF THIS CONTRACT, ACCOMPLI",
    "id": "DEAC5207NA27344",
    "kind": "contracts",
@@ -214,7 +214,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 31223517818.95,
+   "amount": 31228812310.71,
    "description": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "id": "DEAC0576RL01830",
    "kind": "contracts",
@@ -224,7 +224,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 26808905230.95,
+   "amount": 27187610809.83,
    "description": "MANAGEMENT AND OPERATIONS OF THE INL",
    "id": "DEAC0705ID14517",
    "kind": "contracts",
@@ -234,7 +234,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 20172696402.58,
+   "amount": 20193200569.07,
    "description": "THIS PERFORMANCE-BASED MANAGEMENT CONTRACT (PBMC) IS FOR THE MANAGEMENT AND OPERATION OF THE ERNEST ORLANDO LAWRENCE BERKELEY NATIONAL LABORATORY (LBNL). THE CONTRACTOR SHALL, IN ACCORDANCE WITH THE PROVISIONS OF THIS CONTRACT, ACCOMPLISH T",
    "id": "DEAC0205CH11231",
    "kind": "contracts",
@@ -244,7 +244,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 17738629471.77,
+   "amount": 17752289339.85,
    "description": "PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF ARGONNE NATIONAL LABORATORY",
    "id": "DEAC0206CH11357",
    "kind": "contracts",
@@ -324,7 +324,7 @@
   {
    "listing": "32.008",
    "name": "Affordable Connectivity Program",
-   "obligations": 13570125075.56
+   "obligations": 13570098185.56
   },
   {
    "listing": "20.500",
@@ -334,7 +334,7 @@
   {
    "listing": "20.106",
    "name": "Airport Improvement Program, Infrastructure Investment and Jobs Act Programs, and COVID-19 Airports Programs",
-   "obligations": 11358340977.26
+   "obligations": 11357958152.56
   },
   {
    "listing": "66.458",
@@ -344,7 +344,7 @@
   {
    "listing": "20.526",
    "name": "Buses and Bus Facilities Formula, Competitive, and Low or No Emissions Programs",
-   "obligations": 7098314337.99
+   "obligations": 7098308648.99
   },
   {
    "listing": "81.254",

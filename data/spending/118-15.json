@@ -30,16 +30,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 660572955.78,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "1603DRLAP0000005",
-   "kind": "grants",
-   "outlays": 51777169.39,
-   "recipient": "HOMELAND SECURITY & EMERGENCY",
-   "url": "https://www.usaspending.gov/award/ASST_NON_1603DRLAP0000005_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 554787734.86,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4531DRMNP00000001",
@@ -90,6 +80,16 @@
   },
   {
    "agency": "Department of Homeland Security",
+   "amount": 444324190.87,
+   "description": "PROVIDE REIMBURSEMENT TO STATE, LOCAL, TRIBAL, AND TERRITORIAL GOVERNMENT ENTITIES AND CERTAIN PRIVATE NON-PROFIT ORGANIZATIONS FOR EMERGENCY PROTECTIVE MEASURES TAKEN DURING THE PANDEMIC. EMERGENCY PROTECTIVE MEASURES NECESSARY TO SAVE LIV",
+   "id": "4339DRPRP00100001",
+   "kind": "grants",
+   "outlays": 7525178.49,
+   "recipient": "GOVERNOR'S AUTHORIZED REPRESENTATIVE",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4339DRPRP00100001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
    "amount": 115969886.24,
    "description": "FEMA PUBLIC ASSISTANCE (PA) TECHNICAL ASSISTANCE CONTRACT IV (PATAC IV) TASK ORDER IN SUPPORT OF DR-4673-FL (HURRICANE IAN) AND DR-4680-FL (HURRICANE NICOLE).",
    "id": "70FBR423F00000123",
@@ -120,7 +120,7 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 103484152.7,
+   "amount": 103583334.12,
    "description": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE VOICE AND DATA (V&D) SERVICES FOR FEMA. THIS IS A FIRM FIXED PRICE TASK ORDER",
    "id": "70FA3021F00000470",
    "kind": "contracts",
@@ -130,7 +130,7 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 67046520.05,
+   "amount": 67080464.81,
    "description": "THIS TASK ORDER 70FA3024F000000100 REPLACED TASK ORDER 70FA3024F0000001.",
    "id": "70FA3024F00000100",
    "kind": "contracts",
@@ -190,17 +190,17 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 204929899185.84
+   "obligations": 205282127994.38
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 9539978949.76
+   "obligations": 9540274672.76
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 8852461020.18
+   "obligations": 9075503472.28
   },
   {
    "listing": "97.047",
@@ -210,17 +210,17 @@
   {
    "listing": "97.046",
    "name": "Fire Management Assistance Grant",
-   "obligations": 212760829.67
-  },
-  {
-   "listing": "97.025",
-   "name": "National Urban Search and Rescue (US&R) Response System",
-   "obligations": 138166696.12
+   "obligations": 214052365.21
   },
   {
    "listing": "97.088",
    "name": "Disaster Assistance Projects",
    "obligations": 127721230.05
+  },
+  {
+   "listing": "97.025",
+   "name": "National Urban Search and Rescue (US&R) Response System",
+   "obligations": 127416540.03
   },
   {
    "listing": "97.029",

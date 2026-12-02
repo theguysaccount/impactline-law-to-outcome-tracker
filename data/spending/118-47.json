@@ -36,16 +36,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 660572955.78,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "1603DRLAP0000005",
-   "kind": "grants",
-   "outlays": 51777169.39,
-   "recipient": "HOMELAND SECURITY & EMERGENCY",
-   "url": "https://www.usaspending.gov/award/ASST_NON_1603DRLAP0000005_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 554787734.86,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4531DRMNP00000001",
@@ -96,6 +86,16 @@
   },
   {
    "agency": "Department of Homeland Security",
+   "amount": 444324190.87,
+   "description": "PROVIDE REIMBURSEMENT TO STATE, LOCAL, TRIBAL, AND TERRITORIAL GOVERNMENT ENTITIES AND CERTAIN PRIVATE NON-PROFIT ORGANIZATIONS FOR EMERGENCY PROTECTIVE MEASURES TAKEN DURING THE PANDEMIC. EMERGENCY PROTECTIVE MEASURES NECESSARY TO SAVE LIV",
+   "id": "4339DRPRP00100001",
+   "kind": "grants",
+   "outlays": 7525178.49,
+   "recipient": "GOVERNOR'S AUTHORIZED REPRESENTATIVE",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4339DRPRP00100001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
    "amount": 580425327.83,
    "description": "EADIS SOFTWARE DEVELOPMENT",
    "id": "HSFEHQ08J2009",
@@ -136,7 +136,7 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 103484152.7,
+   "amount": 103583334.12,
    "description": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE VOICE AND DATA (V&D) SERVICES FOR FEMA. THIS IS A FIRM FIXED PRICE TASK ORDER",
    "id": "70FA3021F00000470",
    "kind": "contracts",
@@ -200,17 +200,17 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 213712097533.04
+   "obligations": 214291675088.8
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 12534029686.8
+   "obligations": 12546762210.8
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 10343083258.37
+   "obligations": 10670411125.44
   },
   {
    "listing": "97.050",
@@ -220,7 +220,7 @@
   {
    "listing": "97.047",
    "name": "BRIC: Building Resilient Infrastructure and Communities",
-   "obligations": 603381669.28
+   "obligations": 621539231.38
   },
   {
    "listing": "97.046",
@@ -230,12 +230,12 @@
   {
    "listing": "97.088",
    "name": "Disaster Assistance Projects",
-   "obligations": 270312972.38
+   "obligations": 270972352.38
   },
   {
    "listing": "97.025",
    "name": "National Urban Search and Rescue (US&R) Response System",
-   "obligations": 247128892.46
+   "obligations": 236378736.37
   },
   {
    "listing": "97.032",

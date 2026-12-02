@@ -132,7 +132,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 44093914875.26,
+   "amount": 44203520945.12,
    "description": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003525 TO THE NATIONAL TECHNOLOGY&ENGINEERING SOLUTIONS OF SANDIA, LLC (NTESS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY, NATIONAL NUCLEAR SECURITY ADMINISTRATION'S SANDIA NATIONAL LAB",
    "id": "DENA0003525",
    "kind": "contracts",
@@ -152,7 +152,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 42157425910.2,
+   "amount": 42238286341.01,
    "description": "TAS::89 0240::TAS THIS PERFORMANCE-BASED MANAGEMENT CONTRACT (PBMC) IS FOR THE MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY (LLNL). THE CONTRACTOR SHALL, IN ACCORDANCE WITH THE PROVISIONS OF THIS CONTRACT, ACCOMPLI",
    "id": "DEAC5207NA27344",
    "kind": "contracts",
@@ -172,7 +172,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 31223517818.95,
+   "amount": 31228812310.71,
    "description": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "id": "DEAC0576RL01830",
    "kind": "contracts",
@@ -182,7 +182,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 26808905230.95,
+   "amount": 27187610809.83,
    "description": "MANAGEMENT AND OPERATIONS OF THE INL",
    "id": "DEAC0705ID14517",
    "kind": "contracts",
@@ -192,7 +192,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 18055468609.71,
+   "amount": 18098909897.15,
    "description": "IGF::CL,CT::IGF MANAGEMENT AND OPERATION OF THE NATIONAL SECURITY CAMPUS -- CONTRACT NO. DE-NA0002839",
    "id": "DENA0002839",
    "kind": "contracts",
@@ -202,7 +202,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 17738629471.77,
+   "amount": 17752289339.85,
    "description": "PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF ARGONNE NATIONAL LABORATORY",
    "id": "DEAC0206CH11357",
    "kind": "contracts",
