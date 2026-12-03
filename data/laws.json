@@ -2,6 +2,99 @@
  "laws": [
   {
    "also_called": "",
+   "approved": "2026-11-23",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 8552",
+    "number": "8552",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8552"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-149",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ149",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ149/pdf/PLAW-119publ149.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ149/html/PLAW-119publ149.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ149.xml"
+   },
+   "number": 149,
+   "official_title": "To increase, effective as of December 1, 2026, the rates of compensation for veterans with service-connected disabilities and the rates of dependency and indemnity compensation for the survivors of certain disabled veterans, and for other purposes.",
+   "parts": [],
+   "sections": 3,
+   "short_title": "Veterans’ Compensation Cost-of-Living Adjustment Act of 2026",
+   "stat": "140 Stat. 1127",
+   "title": "Veterans’ Compensation Cost-of-Living Adjustment Act of 2026",
+   "title_source": "law text",
+   "xml_bytes": 11173,
+   "xml_sha256": "074c5100c3df049f358194a40545fb26a0e60b6a4adce33d4322c85338de49d2"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-11-23",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 4930",
+    "number": "4930",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4930"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-148",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ148",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ148/pdf/PLAW-119publ148.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ148/html/PLAW-119publ148.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ148.xml"
+   },
+   "number": 148,
+   "official_title": "To expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
+   "parts": [],
+   "sections": 1,
+   "short_title": "",
+   "stat": "140 Stat. 1125",
+   "title": "To expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
+   "title_source": "official title",
+   "xml_bytes": 10837,
+   "xml_sha256": "d6f5c4f112e16b2e102218ae65cb2407b2b99459b43bac93fbe75ec7ceb58f20"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-11-23",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 1550",
+    "number": "1550",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1550"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-147",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ147",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ147/pdf/PLAW-119publ147.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ147/html/PLAW-119publ147.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ147.xml"
+   },
+   "number": 147,
+   "official_title": "To redesignate Saratoga National Historical Park as Saratoga National Battlefield Park.",
+   "parts": [],
+   "sections": 2,
+   "short_title": "Strengthening America’s Turning Point Act",
+   "stat": "140 Stat. 1124",
+   "title": "Strengthening America’s Turning Point Act",
+   "title_source": "law text",
+   "xml_bytes": 5940,
+   "xml_sha256": "73f396e4a8adb55fa92a9bc7b4e0af6cf2c8b3824b9f0f82bc08611e5f681a36"
+  },
+  {
+   "also_called": "",
    "approved": "2026-11-20",
    "approved_from": "metadata",
    "bill": {
@@ -4319,8 +4412,8 @@
    "stat": "139 Stat. 53",
    "title": "A joint resolution disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Overdraft Lending: Very Large Financial Institutions\".",
    "title_source": "Congress.gov",
-   "xml_bytes": 4224,
-   "xml_sha256": "5642759b3ea78c567358d96cdfea01c233790a78b163bfa2bfd1484dca4ab241"
+   "xml_bytes": 4225,
+   "xml_sha256": "8910032b07f71b021c37fb7a1c97eb182b86c76d9ae37711b89d55058cbfb8b9"
   },
   {
    "also_called": "",
@@ -24813,7 +24906,7 @@
  "sources": {
   "117": {
    "bytes": 9490590,
-   "checked_at": "2026-12-03T08:59:08Z",
+   "checked_at": "2026-12-03T17:31:24Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
    "modified": "05-Nov-2026 13:17",
@@ -24824,7 +24917,7 @@
   },
   "118": {
    "bytes": 5016235,
-   "checked_at": "2026-12-03T08:59:08Z",
+   "checked_at": "2026-12-03T17:31:24Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
    "modified": "27-Oct-2026 16:44",
@@ -24834,18 +24927,18 @@
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/118/public/PLAW-118-public.zip"
   },
   "119": {
-   "bytes": 3424314,
-   "checked_at": "2026-12-03T08:59:08Z",
-   "laws": 146,
+   "bytes": 3432770,
+   "checked_at": "2026-12-03T17:31:24Z",
+   "laws": 149,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
-   "modified": "01-Dec-2026 18:52",
-   "retrieved_at": "2026-12-02T04:23:14Z",
-   "sha256": "5dce73a8bf017376e2627c928af7921b2d53ed62924c19acdb38ab88ff8dcf7e",
-   "stamp": "01-Dec-2026 18:52|3424314",
+   "modified": "03-Dec-2026 15:58",
+   "retrieved_at": "2026-12-03T17:31:24Z",
+   "sha256": "65fc324026aaa83aa07db7b3f0fa267ac4db73c1f7d353c9b3445e12b23ce808",
+   "stamp": "03-Dec-2026 15:58|3432770",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
   }
  },
- "updated_at": "2026-12-02T04:23:14Z",
+ "updated_at": "2026-12-03T17:31:24Z",
  "window": {
   "congresses": [
    117,
