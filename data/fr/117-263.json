@@ -45,7 +45,7 @@
    8
   ],
   [
-   "Management and Budget Office",
+   "Treasury Department",
    6
   ]
  ],
@@ -53,18 +53,29 @@
   "Notice": 25,
   "Presidential Document": 10,
   "Proposed Rule": 45,
-  "Rule": 54
+  "Rule": 55
  },
  "by_year": {
   "2023": 53,
   "2024": 55,
   "2025": 8,
-  "2026": 18
+  "2026": 19
  },
  "complete": true,
  "first": "2023-01-06",
- "last": "2026-11-20",
+ "last": "2026-12-02",
  "latest": [
+  {
+   "a": [
+    "Treasury Department",
+    "Comptroller of the Currency"
+   ],
+   "d": "2026-12-02",
+   "k": "Rule",
+   "n": "2026-24423",
+   "t": "Financial Data Transparency Act Joint Data Standards; Redesignation of Regulations",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24423/financial-data-transparency-act-joint-data-standards-redesignation-of-regulations"
+  },
   {
    "a": [
     "Homeland Security Department"
@@ -214,21 +225,21 @@
    "n": "2026-03065",
    "t": "Federal Acquisition Regulation: Prohibition on Certain Semiconductor Products and Services",
    "u": "https://www.federalregister.gov/documents/2026/02/17/2026-03065/federal-acquisition-regulation-prohibition-on-certain-semiconductor-products-and-services"
-  },
-  {
-   "a": [
-    "Transportation Department",
-    "Maritime Administration"
-   ],
-   "d": "2026-02-12",
-   "k": "Notice",
-   "n": "2026-02784",
-   "t": "Centers of Excellence for Domestic Maritime Workforce Training and Education Notice of Opportunity To Apply for Designation",
-   "u": "https://www.federalregister.gov/documents/2026/02/12/2026-02784/centers-of-excellence-for-domestic-maritime-workforce-training-and-education-notice-of-opportunity"
   }
  ],
  "law": "117-263",
  "rules": [
+  {
+   "a": [
+    "Treasury Department",
+    "Comptroller of the Currency"
+   ],
+   "d": "2026-12-02",
+   "k": "Rule",
+   "n": "2026-24423",
+   "t": "Financial Data Transparency Act Joint Data Standards; Redesignation of Regulations",
+   "u": "https://www.federalregister.gov/documents/2026/12/02/2026-24423/financial-data-transparency-act-joint-data-standards-redesignation-of-regulations"
+  },
   {
    "a": [
     "Homeland Security Department"
@@ -379,19 +390,9 @@
    "n": "2025-24264",
    "t": "Atlantic Highly Migratory Species; Revisions to Commercial Atlantic Blacknose and Recreational Atlantic Shark Fisheries Management Measures",
    "u": "https://www.federalregister.gov/documents/2026/01/05/2025-24264/atlantic-highly-migratory-species-revisions-to-commercial-atlantic-blacknose-and-recreational"
-  },
-  {
-   "a": [
-    "Federal Deposit Insurance Corporation"
-   ],
-   "d": "2025-12-04",
-   "k": "Rule",
-   "n": "2025-21914",
-   "t": "Adjusting and Indexing Certain Regulatory Thresholds",
-   "u": "https://www.federalregister.gov/documents/2025/12/04/2025-21914/adjusting-and-indexing-certain-regulatory-thresholds"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-263%22+%7C+%22Pub.+L.+117-263%22+%7C+%22P.L.+117-263%22&order=newest",
  "term": "\"Public Law 117-263\" | \"Pub. L. 117-263\" | \"P.L. 117-263\"",
- "total": 134
+ "total": 135
 }
