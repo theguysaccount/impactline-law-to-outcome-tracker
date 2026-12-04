@@ -10,11 +10,11 @@
   ],
   [
    "Health and Human Services Department",
-   12
+   13
   ],
   [
    "Centers for Disease Control and Prevention",
-   9
+   10
   ],
   [
    "Executive Office of the President",
@@ -53,17 +53,28 @@
   "Notice": 21,
   "Presidential Document": 9,
   "Proposed Rule": 14,
-  "Rule": 24
+  "Rule": 25
  },
  "by_year": {
   "2024": 37,
   "2025": 13,
-  "2026": 18
+  "2026": 19
  },
  "complete": true,
  "first": "2024-01-29",
- "last": "2026-11-05",
+ "last": "2026-12-04",
  "latest": [
+  {
+   "a": [
+    "Health and Human Services Department",
+    "Centers for Disease Control and Prevention"
+   ],
+   "d": "2026-12-04",
+   "k": "Rule",
+   "n": "2026-24596",
+   "t": "World Trade Center Health Program; Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074-Autoimmune Diseases; Finding of Insufficient Evidence",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24596/world-trade-center-health-program-petitions-027-028-030-037-038-040-043-044-049-054-064-065-072-and"
+  },
   {
    "a": [
     "Transportation Department",
@@ -217,20 +228,21 @@
    "n": "2026-05421",
    "t": "World Trade Center (WTC) Health Program; Petition 026-Anti-Glomerular Basement Membrane (Anti-GBM) Glomerulonephritis; Finding of Insufficient Evidence",
    "u": "https://www.federalregister.gov/documents/2026/03/19/2026-05421/world-trade-center-wtc-health-program-petition-026-anti-glomerular-basement-membrane-anti-gbm"
-  },
-  {
-   "a": [
-    "Executive Office of the President"
-   ],
-   "d": "2026-03-13",
-   "k": "Presidential Document",
-   "n": "2026-05053",
-   "t": "U.S. Hostage and Wrongful Detainee Day, 2026",
-   "u": "https://www.federalregister.gov/documents/2026/03/13/2026-05053/us-hostage-and-wrongful-detainee-day-2026"
   }
  ],
  "law": "118-31",
  "rules": [
+  {
+   "a": [
+    "Health and Human Services Department",
+    "Centers for Disease Control and Prevention"
+   ],
+   "d": "2026-12-04",
+   "k": "Rule",
+   "n": "2026-24596",
+   "t": "World Trade Center Health Program; Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074-Autoimmune Diseases; Finding of Insufficient Evidence",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24596/world-trade-center-health-program-petitions-027-028-030-037-038-040-043-044-049-054-064-065-072-and"
+  },
   {
    "a": [
     "Transportation Department",
@@ -380,19 +392,9 @@
    "n": "2025-14784",
    "t": "Visas: Enhancing Vetting and Combatting Fraud in the Diversity Immigrant Visa Program",
    "u": "https://www.federalregister.gov/documents/2025/08/05/2025-14784/visas-enhancing-vetting-and-combatting-fraud-in-the-diversity-immigrant-visa-program"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2025-07-16",
-   "k": "Proposed Rule",
-   "n": "2025-13308",
-   "t": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
-   "u": "https://www.federalregister.gov/documents/2025/07/16/2025-13308/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-31%22+%7C+%22Pub.+L.+118-31%22+%7C+%22P.L.+118-31%22&order=newest",
  "term": "\"Public Law 118-31\" | \"Pub. L. 118-31\" | \"P.L. 118-31\"",
- "total": 68
+ "total": 69
 }

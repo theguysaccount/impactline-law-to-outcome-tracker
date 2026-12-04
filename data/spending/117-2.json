@@ -174,7 +174,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 44093914875.26,
+   "amount": 44203520945.12,
    "description": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003525 TO THE NATIONAL TECHNOLOGY&ENGINEERING SOLUTIONS OF SANDIA, LLC (NTESS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY, NATIONAL NUCLEAR SECURITY ADMINISTRATION'S SANDIA NATIONAL LAB",
    "id": "DENA0003525",
    "kind": "contracts",
@@ -184,7 +184,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 31228812310.71,
+   "amount": 31261949828.83,
    "description": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "id": "DEAC0576RL01830",
    "kind": "contracts",
@@ -284,12 +284,12 @@
   {
    "listing": "84.425",
    "name": "Education Stabilization Fund",
-   "obligations": 168023071700.28
+   "obligations": 168014276319.82
   },
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 153755497534.02
+   "obligations": 153682699752.31
   },
   {
    "listing": "86.001",
@@ -329,7 +329,7 @@
   {
    "listing": "21.023",
    "name": "Emergency Rental Assistance Program",
-   "obligations": 21214283092.7
+   "obligations": 21206433107.96
   },
   {
    "listing": "93.461",
@@ -339,12 +339,12 @@
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 12759096582.62
+   "obligations": 12760924408.85
   },
   {
    "listing": "20.106",
    "name": "Airport Improvement Program, Infrastructure Investment and Jobs Act Programs, and COVID-19 Airports Programs",
-   "obligations": 11409315480.4
+   "obligations": 11409225224.21
   }
  ],
  "shared_codes": [

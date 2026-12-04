@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Health and Human Services Department",
-   29
+   30
   ],
   [
    "Centers for Medicare & Medicaid Services",
@@ -13,15 +13,15 @@
    8
   ],
   [
+   "Centers for Disease Control and Prevention",
+   7
+  ],
+  [
    "Health Resources and Services Administration",
    7
   ],
   [
    "Small Business Administration",
-   6
-  ],
-  [
-   "Centers for Disease Control and Prevention",
    6
   ],
   [
@@ -37,31 +37,52 @@
    3
   ],
   [
+   "Trade Representative, Office of United States",
+   2
+  ],
+  [
    "United States Sentencing Commission",
    2
   ],
   [
    "Committee for the Implementation of Textile Agreements",
    2
-  ],
-  [
-   "Community Living Administration",
-   2
   ]
  ],
  "by_type": {
-  "Notice": 42,
+  "Notice": 43,
   "Presidential Document": 1,
   "Proposed Rule": 13,
-  "Rule": 6
+  "Rule": 7
  },
  "by_year": {
-  "2026": 62
+  "2026": 64
  },
  "complete": true,
  "first": "2026-02-12",
- "last": "2026-11-24",
+ "last": "2026-12-04",
  "latest": [
+  {
+   "a": [
+    "Trade Representative, Office of United States"
+   ],
+   "d": "2026-12-04",
+   "k": "Notice",
+   "n": "2026-24600",
+   "t": "Technical Corrections to the Harmonized Tariff Schedule of the United States",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24600/technical-corrections-to-the-harmonized-tariff-schedule-of-the-united-states"
+  },
+  {
+   "a": [
+    "Health and Human Services Department",
+    "Centers for Disease Control and Prevention"
+   ],
+   "d": "2026-12-04",
+   "k": "Rule",
+   "n": "2026-24596",
+   "t": "World Trade Center Health Program; Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074-Autoimmune Diseases; Finding of Insufficient Evidence",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24596/world-trade-center-health-program-petitions-027-028-030-037-038-040-043-044-049-054-064-065-072-and"
+  },
   {
    "a": [
     "Securities and Exchange Commission"
@@ -198,31 +219,21 @@
    "n": "2026-19911",
    "t": "Modification of Living Organ Donation Reimbursement Program Eligibility Guidelines in Response To Honor Our Living Donors Act",
    "u": "https://www.federalregister.gov/documents/2026/09/29/2026-19911/modification-of-living-organ-donation-reimbursement-program-eligibility-guidelines-in-response-to"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Health Resources and Services Administration"
-   ],
-   "d": "2026-09-29",
-   "k": "Notice",
-   "n": "2026-19886",
-   "t": "AIM Incarcerated Women Resource Kit",
-   "u": "https://www.federalregister.gov/documents/2026/09/29/2026-19886/aim-incarcerated-women-resource-kit"
-  },
-  {
-   "a": [
-    "United States Sentencing Commission"
-   ],
-   "d": "2026-09-18",
-   "k": "Notice",
-   "n": "2026-19192",
-   "t": "Sentencing Guidelines for United States Courts",
-   "u": "https://www.federalregister.gov/documents/2026/09/18/2026-19192/sentencing-guidelines-for-united-states-courts"
   }
  ],
  "law": "119-75",
  "rules": [
+  {
+   "a": [
+    "Health and Human Services Department",
+    "Centers for Disease Control and Prevention"
+   ],
+   "d": "2026-12-04",
+   "k": "Rule",
+   "n": "2026-24596",
+   "t": "World Trade Center Health Program; Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074-Autoimmune Diseases; Finding of Insufficient Evidence",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24596/world-trade-center-health-program-petitions-027-028-030-037-038-040-043-044-049-054-064-065-072-and"
+  },
   {
    "a": [
     "Securities and Exchange Commission"
@@ -375,20 +386,9 @@
    "n": "2026-13602",
    "t": "Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics, Orthotics, and Supplies (DMEPOS) Po",
    "u": "https://www.federalregister.gov/documents/2026/07/06/2026-13602/calendar-year-2027-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh"
-  },
-  {
-   "a": [
-    "Personnel Management Office",
-    "Merit Systems Protection Board"
-   ],
-   "d": "2026-07-02",
-   "k": "Proposed Rule",
-   "n": "2026-13445",
-   "t": "Promoting Employee Accountability",
-   "u": "https://www.federalregister.gov/documents/2026/07/02/2026-13445/promoting-employee-accountability"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-75%22+%7C+%22Pub.+L.+119-75%22+%7C+%22P.L.+119-75%22&order=newest",
  "term": "\"Public Law 119-75\" | \"Pub. L. 119-75\" | \"P.L. 119-75\"",
- "total": 62
+ "total": 64
 }

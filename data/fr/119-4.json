@@ -10,7 +10,7 @@
   ],
   [
    "Agriculture Department",
-   6
+   7
   ],
   [
    "Housing and Urban Development Department",
@@ -52,17 +52,28 @@
  "by_type": {
   "Notice": 26,
   "Presidential Document": 1,
-  "Proposed Rule": 6,
+  "Proposed Rule": 7,
   "Rule": 9
  },
  "by_year": {
   "2025": 25,
-  "2026": 17
+  "2026": 18
  },
  "complete": true,
  "first": "2025-04-11",
- "last": "2026-11-09",
+ "last": "2026-12-04",
  "latest": [
+  {
+   "a": [
+    "Agriculture Department",
+    "Food and Nutrition Administration"
+   ],
+   "d": "2026-12-04",
+   "k": "Proposed Rule",
+   "n": "2026-24643",
+   "t": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -213,20 +224,21 @@
    "n": "2026-04511",
    "t": "Information Collection Request; Emergency Relief Program (ERP) 2022",
    "u": "https://www.federalregister.gov/documents/2026/03/09/2026-04511/information-collection-request-emergency-relief-program-erp-2022"
-  },
-  {
-   "a": [
-    "Health and Human Services Department"
-   ],
-   "d": "2026-02-17",
-   "k": "Notice",
-   "n": "2026-03003",
-   "t": "Privacy Act of 1974; System of Records",
-   "u": "https://www.federalregister.gov/documents/2026/02/17/2026-03003/privacy-act-of-1974-system-of-records"
   }
  ],
  "law": "119-4",
  "rules": [
+  {
+   "a": [
+    "Agriculture Department",
+    "Food and Nutrition Administration"
+   ],
+   "d": "2026-12-04",
+   "k": "Proposed Rule",
+   "n": "2026-24643",
+   "t": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -381,20 +393,9 @@
    "n": "2025-10372",
    "t": "Schedules of Controlled Substances: Placement of Three Specific Fentanyl-Related Substances in Schedule I",
    "u": "https://www.federalregister.gov/documents/2025/06/10/2025-10372/schedules-of-controlled-substances-placement-of-three-specific-fentanyl-related-substances-in"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Medicare & Medicaid Services"
-   ],
-   "d": "2025-04-30",
-   "k": "Proposed Rule",
-   "n": "2025-06271",
-   "t": "Medicare Program; Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year 2026 Rates; Requirements for Quality Programs; and Other Policy Changes",
-   "u": "https://www.federalregister.gov/documents/2025/04/30/2025-06271/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-and-the"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-4%22+%7C+%22Pub.+L.+119-4%22+%7C+%22P.L.+119-4%22&order=newest",
  "term": "\"Public Law 119-4\" | \"Pub. L. 119-4\" | \"P.L. 119-4\"",
- "total": 42
+ "total": 43
 }

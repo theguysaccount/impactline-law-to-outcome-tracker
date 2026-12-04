@@ -53,16 +53,26 @@
   "Notice": 6,
   "Presidential Document": 1,
   "Proposed Rule": 13,
-  "Rule": 12
+  "Rule": 13
  },
  "by_year": {
   "2025": 11,
-  "2026": 21
+  "2026": 22
  },
  "complete": true,
  "first": "2025-01-30",
- "last": "2026-09-18",
+ "last": "2026-12-03",
  "latest": [
+  {
+   "a": [
+    "Commerce Department"
+   ],
+   "d": "2026-12-03",
+   "k": "Rule",
+   "n": "2026-24537",
+   "t": "Fraud Civil Remedies",
+   "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24537/fraud-civil-remedies"
+  },
   {
    "a": [
     "Management and Budget Office",
@@ -211,21 +221,20 @@
    "n": "2026-09182",
    "t": "Revising Firearms Transaction Record, “Form 4473”",
    "u": "https://www.federalregister.gov/documents/2026/05/08/2026-09182/revising-firearms-transaction-record-form-4473"
-  },
-  {
-   "a": [
-    "Justice Department",
-    "Alcohol, Tobacco, Firearms, and Explosives Bureau"
-   ],
-   "d": "2026-05-08",
-   "k": "Proposed Rule",
-   "n": "2026-09157",
-   "t": "Revising Non-Over-the-Counter Firearms Transaction Requirements",
-   "u": "https://www.federalregister.gov/documents/2026/05/08/2026-09157/revising-non-over-the-counter-firearms-transaction-requirements"
   }
  ],
  "law": "118-159",
  "rules": [
+  {
+   "a": [
+    "Commerce Department"
+   ],
+   "d": "2026-12-03",
+   "k": "Rule",
+   "n": "2026-24537",
+   "t": "Fraud Civil Remedies",
+   "u": "https://www.federalregister.gov/documents/2026/12/03/2026-24537/fraud-civil-remedies"
+  },
   {
    "a": [
     "Management and Budget Office",
@@ -374,19 +383,9 @@
    "n": "2026-05459",
    "t": "Program Fraud Civil Remedies Act Regulations Statutory Updates",
    "u": "https://www.federalregister.gov/documents/2026/03/19/2026-05459/program-fraud-civil-remedies-act-regulations-statutory-updates"
-  },
-  {
-   "a": [
-    "Energy Department"
-   ],
-   "d": "2026-02-18",
-   "k": "Proposed Rule",
-   "n": "2026-03159",
-   "t": "General Policy for Pricing and Charging for Materials and Services Sold by the Department of Energy",
-   "u": "https://www.federalregister.gov/documents/2026/02/18/2026-03159/general-policy-for-pricing-and-charging-for-materials-and-services-sold-by-the-department-of-energy"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-159%22+%7C+%22Pub.+L.+118-159%22+%7C+%22P.L.+118-159%22&order=newest",
  "term": "\"Public Law 118-159\" | \"Pub. L. 118-159\" | \"P.L. 118-159\"",
- "total": 32
+ "total": 33
 }

@@ -2,6 +2,10 @@
  "agencies": [
   [
    "Agriculture Department",
+   2
+  ],
+  [
+   "Food and Nutrition Administration",
    1
   ],
   [
@@ -10,15 +14,27 @@
   ]
  ],
  "by_type": {
+  "Proposed Rule": 1,
   "Rule": 1
  },
  "by_year": {
-  "2026": 1
+  "2026": 2
  },
  "complete": true,
  "first": "2026-05-08",
- "last": "2026-05-08",
+ "last": "2026-12-04",
  "latest": [
+  {
+   "a": [
+    "Agriculture Department",
+    "Food and Nutrition Administration"
+   ],
+   "d": "2026-12-04",
+   "k": "Proposed Rule",
+   "n": "2026-24643",
+   "t": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary"
+  },
   {
    "a": [
     "Agriculture Department",
@@ -36,6 +52,17 @@
   {
    "a": [
     "Agriculture Department",
+    "Food and Nutrition Administration"
+   ],
+   "d": "2026-12-04",
+   "k": "Proposed Rule",
+   "n": "2026-24643",
+   "t": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary"
+  },
+  {
+   "a": [
+    "Agriculture Department",
     "Food and Nutrition Service"
    ],
    "d": "2026-05-08",
@@ -47,5 +74,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-69%22+%7C+%22Pub.+L.+119-69%22+%7C+%22P.L.+119-69%22&order=newest",
  "term": "\"Public Law 119-69\" | \"Pub. L. 119-69\" | \"P.L. 119-69\"",
- "total": 1
+ "total": 2
 }

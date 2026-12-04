@@ -13,12 +13,16 @@
    19
   ],
   [
+   "Commerce Department",
+   12
+  ],
+  [
    "Transportation Department",
    12
   ],
   [
-   "Commerce Department",
-   11
+   "National Oceanic and Atmospheric Administration",
+   10
   ],
   [
    "Office of the Secretary",
@@ -37,10 +41,6 @@
    9
   ],
   [
-   "National Oceanic and Atmospheric Administration",
-   9
-  ],
-  [
    "State Department",
    8
   ],
@@ -50,7 +50,7 @@
   ]
  ],
  "by_type": {
-  "Notice": 25,
+  "Notice": 26,
   "Presidential Document": 10,
   "Proposed Rule": 45,
   "Rule": 55
@@ -59,12 +59,23 @@
   "2023": 53,
   "2024": 55,
   "2025": 8,
-  "2026": 19
+  "2026": 20
  },
  "complete": true,
  "first": "2023-01-06",
- "last": "2026-12-02",
+ "last": "2026-12-04",
  "latest": [
+  {
+   "a": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "d": "2026-12-04",
+   "k": "Notice",
+   "n": "2026-24625",
+   "t": "Agency Information Collection Activities; Submission to the Office of Management and Budget (OMB) for Review and Approval; Comment Request; Marine Mammal Health Monitoring and Analysis Platform (Health MAP) Data Forms",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24625/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-omb-for"
+  },
   {
    "a": [
     "Treasury Department",
@@ -213,18 +224,6 @@
    "n": "2026-07198",
    "t": "Differential Pay for Prescribed Wildland Fire Activities",
    "u": "https://www.federalregister.gov/documents/2026/04/14/2026-07198/differential-pay-for-prescribed-wildland-fire-activities"
-  },
-  {
-   "a": [
-    "Management and Budget Office",
-    "Federal Procurement Policy Office",
-    "Defense Department"
-   ],
-   "d": "2026-02-17",
-   "k": "Proposed Rule",
-   "n": "2026-03065",
-   "t": "Federal Acquisition Regulation: Prohibition on Certain Semiconductor Products and Services",
-   "u": "https://www.federalregister.gov/documents/2026/02/17/2026-03065/federal-acquisition-regulation-prohibition-on-certain-semiconductor-products-and-services"
   }
  ],
  "law": "117-263",
@@ -394,5 +393,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-263%22+%7C+%22Pub.+L.+117-263%22+%7C+%22P.L.+117-263%22&order=newest",
  "term": "\"Public Law 117-263\" | \"Pub. L. 117-263\" | \"P.L. 117-263\"",
- "total": 135
+ "total": 136
 }

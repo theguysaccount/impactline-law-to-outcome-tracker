@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Health and Human Services Department",
-   190
+   191
   ],
   [
    "Centers for Medicare & Medicaid Services",
@@ -53,18 +53,29 @@
   "Notice": 284,
   "Presidential Document": 6,
   "Proposed Rule": 108,
-  "Rule": 135
+  "Rule": 136
  },
  "by_year": {
   "2023": 214,
   "2024": 163,
   "2025": 76,
-  "2026": 80
+  "2026": 81
  },
  "complete": true,
  "first": "2023-01-11",
- "last": "2026-11-23",
+ "last": "2026-12-04",
  "latest": [
+  {
+   "a": [
+    "Health and Human Services Department",
+    "Centers for Disease Control and Prevention"
+   ],
+   "d": "2026-12-04",
+   "k": "Rule",
+   "n": "2026-24596",
+   "t": "World Trade Center Health Program; Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074-Autoimmune Diseases; Finding of Insufficient Evidence",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24596/world-trade-center-health-program-petitions-027-028-030-037-038-040-043-044-049-054-064-065-072-and"
+  },
   {
    "a": [
     "Labor Department",
@@ -217,21 +228,21 @@
    "n": "2026-18901",
    "t": "World Trade Center Health Program; Petition 048a-Peripheral Artery Disease; Finding of Insufficient Evidence",
    "u": "https://www.federalregister.gov/documents/2026/09/15/2026-18901/world-trade-center-health-program-petition-048a-peripheral-artery-disease-finding-of-insufficient"
-  },
+  }
+ ],
+ "law": "117-328",
+ "rules": [
   {
    "a": [
     "Health and Human Services Department",
     "Centers for Disease Control and Prevention"
    ],
-   "d": "2026-09-15",
-   "k": "Notice",
-   "n": "2026-18900",
-   "t": "World Trade Center Health Program; Petitions 048 and 051a-Stroke; Finding of Insufficient Evidence",
-   "u": "https://www.federalregister.gov/documents/2026/09/15/2026-18900/world-trade-center-health-program-petitions-048-and-051a-stroke-finding-of-insufficient-evidence"
-  }
- ],
- "law": "117-328",
- "rules": [
+   "d": "2026-12-04",
+   "k": "Rule",
+   "n": "2026-24596",
+   "t": "World Trade Center Health Program; Petitions 027, 028, 030, 037, 038, 040, 043, 044, 049, 054, 064, 065, 072, and 074-Autoimmune Diseases; Finding of Insufficient Evidence",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24596/world-trade-center-health-program-petitions-027-028-030-037-038-040-043-044-049-054-064-065-072-and"
+  },
   {
    "a": [
     "Labor Department",
@@ -385,21 +396,9 @@
    "n": "2026-16209",
    "t": "Radiology Devices; Reclassification of Digital Breast Tomosynthesis System",
    "u": "https://www.federalregister.gov/documents/2026/08/10/2026-16209/radiology-devices-reclassification-of-digital-breast-tomosynthesis-system"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Medicare & Medicaid Services",
-    "Office of the Secretary"
-   ],
-   "d": "2026-08-04",
-   "k": "Rule",
-   "n": "2026-15833",
-   "t": "Medicare Program; Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals (IPPS) and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year (FY) 2027 Rates; Requirements for Quality Programs; Other Policy Changes; and Adoption of Updated Versions of",
-   "u": "https://www.federalregister.gov/documents/2026/08/04/2026-15833/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-328%22+%7C+%22Pub.+L.+117-328%22+%7C+%22P.L.+117-328%22&order=newest",
  "term": "\"Public Law 117-328\" | \"Pub. L. 117-328\" | \"P.L. 117-328\"",
- "total": 533
+ "total": 534
 }

@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Health and Human Services Department",
-   55
+   56
   ],
   [
    "Education Department",
@@ -34,7 +34,7 @@
   ],
   [
    "Food and Drug Administration",
-   12
+   13
   ],
   [
    "Justice Department",
@@ -52,7 +52,7 @@
  "by_type": {
   "Notice": 135,
   "Presidential Document": 3,
-  "Proposed Rule": 54,
+  "Proposed Rule": 55,
   "Rule": 55
  },
  "by_year": {
@@ -60,12 +60,23 @@
   "2023": 69,
   "2024": 46,
   "2025": 19,
-  "2026": 22
+  "2026": 23
  },
  "complete": true,
  "first": "2022-04-06",
- "last": "2026-11-20",
+ "last": "2026-12-04",
  "latest": [
+  {
+   "a": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "d": "2026-12-04",
+   "k": "Proposed Rule",
+   "n": "2026-24659",
+   "t": "Administrative Detention of Tobacco Products",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products"
+  },
   {
    "a": [
     "Homeland Security Department"
@@ -216,21 +227,21 @@
    "n": "2026-09182",
    "t": "Revising Firearms Transaction Record, “Form 4473”",
    "u": "https://www.federalregister.gov/documents/2026/05/08/2026-09182/revising-firearms-transaction-record-form-4473"
-  },
+  }
+ ],
+ "law": "117-103",
+ "rules": [
   {
    "a": [
     "Health and Human Services Department",
     "Food and Drug Administration"
    ],
-   "d": "2026-05-06",
+   "d": "2026-12-04",
    "k": "Proposed Rule",
-   "n": "2026-08826",
-   "t": "Modification of Certain Terminology in Title 21",
-   "u": "https://www.federalregister.gov/documents/2026/05/06/2026-08826/modification-of-certain-terminology-in-title-21"
-  }
- ],
- "law": "117-103",
- "rules": [
+   "n": "2026-24659",
+   "t": "Administrative Detention of Tobacco Products",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products"
+  },
   {
    "a": [
     "Homeland Security Department"
@@ -384,20 +395,9 @@
    "n": "2026-02131",
    "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2026 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
    "u": "https://www.federalregister.gov/documents/2026/02/03/2026-02131/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2026-numerical-limitation-for-the"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Medicare & Medicaid Services"
-   ],
-   "d": "2025-11-05",
-   "k": "Rule",
-   "n": "2025-19787",
-   "t": "Medicare and Medicaid Programs; CY 2026 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
-   "u": "https://www.federalregister.gov/documents/2025/11/05/2025-19787/medicare-and-medicaid-programs-cy-2026-payment-policies-under-the-physician-fee-schedule-and-other"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-103%22+%7C+%22Pub.+L.+117-103%22+%7C+%22P.L.+117-103%22&order=newest",
  "term": "\"Public Law 117-103\" | \"Pub. L. 117-103\" | \"P.L. 117-103\"",
- "total": 247
+ "total": 248
 }

@@ -2,11 +2,11 @@
  "agencies": [
   [
    "Energy Department",
-   10
+   11
   ],
   [
    "Federal Energy Regulatory Commission",
-   10
+   11
   ],
   [
    "Health and Human Services Department",
@@ -18,19 +18,30 @@
   ]
  ],
  "by_type": {
-  "Notice": 10,
+  "Notice": 11,
   "Proposed Rule": 2,
   "Rule": 1
  },
  "by_year": {
   "2009": 2,
   "2010": 1,
-  "2026": 10
+  "2026": 11
  },
  "complete": true,
  "first": "2009-05-22",
- "last": "2026-11-12",
+ "last": "2026-12-04",
  "latest": [
+  {
+   "a": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "d": "2026-12-04",
+   "k": "Notice",
+   "n": "2026-24652",
+   "t": "BOST3 Hydroelectric LLC; Notice of Request for Extension of Time To Commence and Complete Construction Accepted for Filing, Soliciting Comments, Motions To Intervene, and Protests",
+   "u": "https://www.federalregister.gov/documents/2026/12/04/2026-24652/bost3-hydroelectric-llc-notice-of-request-for-extension-of-time-to-commence-and-complete"
+  },
   {
    "a": [
     "Energy Department",
@@ -213,5 +224,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-90%22+%7C+%22Pub.+L.+119-90%22+%7C+%22P.L.+119-90%22&order=newest",
  "term": "\"Public Law 119-90\" | \"Pub. L. 119-90\" | \"P.L. 119-90\"",
- "total": 13
+ "total": 14
 }
