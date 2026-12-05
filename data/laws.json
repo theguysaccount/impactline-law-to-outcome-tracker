@@ -24906,7 +24906,7 @@
  "sources": {
   "117": {
    "bytes": 9490590,
-   "checked_at": "2026-12-05T16:20:10Z",
+   "checked_at": "2026-12-05T22:29:13Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
    "modified": "05-Nov-2026 13:17",
@@ -24917,7 +24917,7 @@
   },
   "118": {
    "bytes": 5016235,
-   "checked_at": "2026-12-05T16:20:10Z",
+   "checked_at": "2026-12-05T22:29:13Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
    "modified": "27-Oct-2026 16:44",
@@ -24928,7 +24928,7 @@
   },
   "119": {
    "bytes": 3432770,
-   "checked_at": "2026-12-05T16:20:10Z",
+   "checked_at": "2026-12-05T22:29:13Z",
    "laws": 149,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
    "modified": "03-Dec-2026 15:58",
