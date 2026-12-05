@@ -5,15 +5,15 @@
    5
   ],
   [
+   "State Department",
+   4
+  ],
+  [
    "Defense Department",
    4
   ],
   [
    "Management and Budget Office",
-   3
-  ],
-  [
-   "State Department",
    3
   ],
   [
@@ -50,19 +50,29 @@
   ]
  ],
  "by_type": {
-  "Notice": 6,
+  "Notice": 7,
   "Presidential Document": 1,
   "Proposed Rule": 13,
   "Rule": 13
  },
  "by_year": {
   "2025": 11,
-  "2026": 22
+  "2026": 23
  },
  "complete": true,
  "first": "2025-01-30",
- "last": "2026-12-03",
+ "last": "2026-12-07",
  "latest": [
+  {
+   "a": [
+    "State Department"
+   ],
+   "d": "2026-12-07",
+   "k": "Notice",
+   "n": "2026-24686",
+   "t": "30-Day Notice of Proposed Information Collection: Department of State Acquisition Regulation (DOSAR)",
+   "u": "https://www.federalregister.gov/documents/2026/12/07/2026-24686/30-day-notice-of-proposed-information-collection-department-of-state-acquisition-regulation-dosar"
+  },
   {
    "a": [
     "Commerce Department"
@@ -210,17 +220,6 @@
    "n": "2026-10817",
    "t": "Regulation for Federal Financial Assistance",
    "u": "https://www.federalregister.gov/documents/2026/05/29/2026-10817/regulation-for-federal-financial-assistance"
-  },
-  {
-   "a": [
-    "Justice Department",
-    "Alcohol, Tobacco, Firearms, and Explosives Bureau"
-   ],
-   "d": "2026-05-08",
-   "k": "Proposed Rule",
-   "n": "2026-09182",
-   "t": "Revising Firearms Transaction Record, “Form 4473”",
-   "u": "https://www.federalregister.gov/documents/2026/05/08/2026-09182/revising-firearms-transaction-record-form-4473"
   }
  ],
  "law": "118-159",
@@ -387,5 +386,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-159%22+%7C+%22Pub.+L.+118-159%22+%7C+%22P.L.+118-159%22&order=newest",
  "term": "\"Public Law 118-159\" | \"Pub. L. 118-159\" | \"P.L. 118-159\"",
- "total": 33
+ "total": 34
 }
