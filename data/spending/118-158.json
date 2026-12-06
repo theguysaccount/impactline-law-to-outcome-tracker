@@ -93,16 +93,6 @@
  ],
  "awards": [
   {
-   "agency": "Department of Homeland Security",
-   "amount": 1980374214.55,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4499DRORP00000001",
-   "kind": "grants",
-   "outlays": 1252852847.3,
-   "recipient": "OREGON MILITARY DEPARTMENT",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4499DRORP00000001_070"
-  },
-  {
    "agency": "Department of Housing and Urban Development",
    "amount": 1639381000.0,
    "description": "PURPOSE: COMMUNITY DEVELOPMENT BLOCK GRANT DISASTER RECOVERY (CDBG-DR) AND COMMUNITY DEVELOPMENT BLOCK GRANT MITIGATION (CDBG-MIT) GRANT FUNDS ARE APPROPRIATED BY CONGRESS AND ALLOCATED BY THE DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT (HU",
@@ -128,19 +118,9 @@
    "description": "PROJECT TITLE: CM/GC - 2024 HURRICANE HELENE - PERMANENT REPAIRS TO I-40 IN HAYWOOD COUNTY :::: PROJECT DESCRIPTION: HIGHWAY RECONSTRUCTION OF I-40 THROUGH PIGEON RIVER GORGE FROM THE TENNESSEE STATE LINE (MILEMARKER 0.0) TO TOM HALL BRANCH",
    "id": "693JJ22540000ER05NCER24381",
    "kind": "grants",
-   "outlays": 400549303.0,
+   "outlays": 452681968.0,
    "recipient": "TRANSPORTATION NORTH CAROLINA DEPARTMENT",
    "url": "https://www.usaspending.gov/award/ASST_NON_693JJ22540000ER05NCER24381_069"
-  },
-  {
-   "agency": "Department of Homeland Security",
-   "amount": 1063462203.7,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4500DRCTP00000001",
-   "kind": "grants",
-   "outlays": 359763529.87,
-   "recipient": "EMERGENCY SERVICES AND PUBLIC PROTECTION, DEPARTMENT OF",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4500DRCTP00000001_070"
   },
   {
    "agency": "Department of Housing and Urban Development",
@@ -171,6 +151,26 @@
    "outlays": 10711400.23,
    "recipient": "HILLSBOROUGH COUNTY OF",
    "url": "https://www.usaspending.gov/award/ASST_NON_B-25-UU-12-0002_086"
+  },
+  {
+   "agency": "Department of Housing and Urban Development",
+   "amount": 585704000.0,
+   "description": "PURPOSE: COMMUNITY DEVELOPMENT BLOCK GRANT DISASTER RECOVERY (CDBG-DR) AND COMMUNITY DEVELOPMENT BLOCK GRANT MITIGATION (CDBG-MIT) GRANT FUNDS ARE APPROPRIATED BY CONGRESS AND ALLOCATED BY THE DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT (HU",
+   "id": "B-25-UU-12-0006",
+   "kind": "grants",
+   "outlays": 8820333.43,
+   "recipient": "PASCO COUNTY BOARD OF COUNTY COMMISSIONERS",
+   "url": "https://www.usaspending.gov/award/ASST_NON_B-25-UU-12-0006_086"
+  },
+  {
+   "agency": "Department of Housing and Urban Development",
+   "amount": 555687000.0,
+   "description": "PURPOSE: COMMUNITY DEVELOPMENT BLOCK GRANT DISASTER RECOVERY (CDBG-DR) AND COMMUNITY DEVELOPMENT BLOCK GRANT MITIGATION (CDBG-MIT) GRANT FUNDS ARE APPROPRIATED BY CONGRESS AND ALLOCATED BY THE DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT (HU",
+   "id": "B-25-DU-48-0001",
+   "kind": "grants",
+   "outlays": 8004435.25,
+   "recipient": "TEXAS GENERAL LAND OFFICE",
+   "url": "https://www.usaspending.gov/award/ASST_NON_B-25-DU-48-0001_086"
   },
   {
    "agency": "National Aeronautics and Space Administration",
@@ -234,7 +234,7 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 226584486.21,
+   "amount": 224965721.73,
    "description": "HHPC2 TO",
    "id": "80JSC025F0042",
    "kind": "contracts",
@@ -244,7 +244,7 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 158904952.71,
+   "amount": 159049821.4,
    "description": "PROGRAM SUPPORT SERVICES (CPSS) PROGRAMMATIC SUBJECT MATTER EXPERT (SME) IDIQ TASK ORDER FOR MARSHALL SPACE FLIGHT CENTER (MSFC).",
    "id": "80MSFC21FA009",
    "kind": "contracts",
@@ -274,7 +274,7 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 211349386551.14
+   "obligations": 211299882789.79
   },
   {
    "listing": "10.988",
@@ -289,7 +289,7 @@
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 10648327930.83
+   "obligations": 10651007145.67
   },
   {
    "listing": "10.121",
@@ -299,7 +299,7 @@
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 8635852030.05
+   "obligations": 8746143151.48
   },
   {
    "listing": "20.205",
@@ -324,7 +324,7 @@
   {
    "listing": "59.008",
    "name": "Disaster Assistance Loans",
-   "obligations": 1157329607.16
+   "obligations": 1156844741.87
   },
   {
    "listing": "10.923",

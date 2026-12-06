@@ -3309,8 +3309,8 @@
    "stat": "139 Stat. 692",
    "title": "Taiwan Assurance Implementation Act",
    "title_source": "law text",
-   "xml_bytes": 8778,
-   "xml_sha256": "2d43b2840945217cc64a1c1cee9b6d14d3cbe8435a17335a6959d7b218b5d21a"
+   "xml_bytes": 8776,
+   "xml_sha256": "1aa0b90bd897896625fb0c1170f492b1fa94c1e211ea0cebc431637e9d6757c7"
   },
   {
    "also_called": "",
@@ -4381,8 +4381,8 @@
    "stat": "139 Stat. 54",
    "title": "A joint resolution disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications\".",
    "title_source": "Congress.gov",
-   "xml_bytes": 4316,
-   "xml_sha256": "a5e5117c1bc196358bf62946342349374694a1633147df4999a252d42b007fda"
+   "xml_bytes": 4317,
+   "xml_sha256": "45375ffe6b89a07b7f7e9db4a9fc3f87b75ac0db17986c0e63884913e92ec7d5"
   },
   {
    "also_called": "",
@@ -24906,18 +24906,18 @@
  "sources": {
   "117": {
    "bytes": 9490590,
-   "checked_at": "2026-12-06T16:20:31Z",
+   "checked_at": "2026-12-06T22:29:09Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
-   "modified": "05-Nov-2026 13:17",
-   "retrieved_at": "2026-11-17T23:10:42Z",
-   "sha256": "ee2a00537597d34e3d99fdecc7994cb0fb03e84706964170e25878df138ff6d7",
-   "stamp": "05-Nov-2026 13:17|9490590",
+   "modified": "04-Nov-2026 16:03",
+   "retrieved_at": "2026-12-06T22:29:09Z",
+   "sha256": "d073d937a59fefc4cf2d6176212b698d468a959187828f302503e09f5b3abfb6",
+   "stamp": "04-Nov-2026 16:03|9490590",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117-public.zip"
   },
   "118": {
    "bytes": 5016235,
-   "checked_at": "2026-12-06T16:20:31Z",
+   "checked_at": "2026-12-06T22:29:09Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
    "modified": "27-Oct-2026 16:44",
@@ -24927,18 +24927,18 @@
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/118/public/PLAW-118-public.zip"
   },
   "119": {
-   "bytes": 3432770,
-   "checked_at": "2026-12-06T16:20:31Z",
+   "bytes": 3432778,
+   "checked_at": "2026-12-06T22:29:09Z",
    "laws": 149,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
    "modified": "03-Dec-2026 15:58",
-   "retrieved_at": "2026-12-03T17:31:24Z",
-   "sha256": "65fc324026aaa83aa07db7b3f0fa267ac4db73c1f7d353c9b3445e12b23ce808",
-   "stamp": "03-Dec-2026 15:58|3432770",
+   "retrieved_at": "2026-12-06T22:29:09Z",
+   "sha256": "99f5bde0ec179390adca77d71a5964634af1c134e1d987b54572baa8be1ea336",
+   "stamp": "03-Dec-2026 15:58|3432778",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
   }
  },
- "updated_at": "2026-12-03T17:31:24Z",
+ "updated_at": "2026-12-06T22:29:09Z",
  "window": {
   "congresses": [
    117,
