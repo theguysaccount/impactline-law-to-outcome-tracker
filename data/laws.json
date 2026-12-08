@@ -24906,7 +24906,7 @@
  "sources": {
   "117": {
    "bytes": 9490590,
-   "checked_at": "2026-12-07T20:43:36Z",
+   "checked_at": "2026-12-08T04:38:25Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
    "modified": "04-Nov-2026 16:03",
@@ -24917,7 +24917,7 @@
   },
   "118": {
    "bytes": 5016235,
-   "checked_at": "2026-12-07T20:43:36Z",
+   "checked_at": "2026-12-08T04:38:25Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
    "modified": "27-Oct-2026 16:44",
@@ -24928,17 +24928,17 @@
   },
   "119": {
    "bytes": 3432778,
-   "checked_at": "2026-12-07T20:43:36Z",
+   "checked_at": "2026-12-08T04:38:25Z",
    "laws": 149,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
-   "modified": "07-Dec-2026 14:54",
-   "retrieved_at": "2026-12-07T20:43:36Z",
-   "sha256": "4862af5b262af932d36df13dc69c9eeb3aca8f446799dca59ff876becfbd0830",
-   "stamp": "07-Dec-2026 14:54|3432778",
+   "modified": "07-Dec-2026 21:03",
+   "retrieved_at": "2026-12-08T04:38:25Z",
+   "sha256": "2eb3ad7c421a633c8b971ded03dbebae6d20eca2323ebf399f30096b4f9be0ea",
+   "stamp": "07-Dec-2026 21:03|3432778",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
   }
  },
- "updated_at": "2026-12-07T20:43:36Z",
+ "updated_at": "2026-12-08T04:38:25Z",
  "window": {
   "congresses": [
    117,
