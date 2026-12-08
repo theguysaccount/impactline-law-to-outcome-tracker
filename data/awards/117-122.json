@@ -1,11 +1,13 @@
 {
  "law": "117-122",
+ "partial": false,
  "period_start": "2022-05-12",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-122",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-122",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "National Cybersecurity Preparedness Consortium Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=National%20Cybersecurity%20Preparedness%20Consortium%20Act",
    "top": []
   }

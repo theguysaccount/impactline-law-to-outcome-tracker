@@ -1,11 +1,13 @@
 {
  "law": "117-10",
+ "partial": false,
  "period_start": "2021-04-23",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-10",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-10",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Senate Shared Employee Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Senate%20Shared%20Employee%20Act",
    "top": []
   }

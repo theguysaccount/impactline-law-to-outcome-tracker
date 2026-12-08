@@ -1,11 +1,13 @@
 {
  "law": "117-121",
+ "partial": false,
  "period_start": "2022-05-12",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-121",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-121",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "American Fisheries Advisory Committee Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=American%20Fisheries%20Advisory%20Committee%20Act",
    "top": []
   }

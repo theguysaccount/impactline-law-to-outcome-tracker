@@ -1,11 +1,13 @@
 {
  "law": "117-176",
+ "partial": false,
  "period_start": "2022-09-16",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-176",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-176",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Eliminating Limits to Justice for Child Sex Abuse Victims Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Eliminating%20Limits%20to%20Justice%20for%20Child%20Sex%20Abuse%20Victims%20Act",
    "top": []
   }

@@ -1,11 +1,13 @@
 {
  "law": "117-212",
+ "partial": false,
  "period_start": "2022-10-17",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-212",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-212",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Planning for Animal Wellness Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Planning%20for%20Animal%20Wellness%20Act",
    "top": []
   }

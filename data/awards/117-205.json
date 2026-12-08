@@ -1,11 +1,13 @@
 {
  "law": "117-205",
+ "partial": false,
  "period_start": "2022-10-17",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-205",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-205",
    "top": []
   }

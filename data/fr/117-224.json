@@ -1,14 +1,34 @@
 {
- "agencies": [],
- "by_type": {},
- "by_year": {},
+ "agencies": [
+  [
+   "Personnel Management Office",
+   1
+  ]
+ ],
+ "by_type": {
+  "Notice": 1
+ },
+ "by_year": {
+  "2026": 1
+ },
  "complete": true,
- "first": "",
- "last": "",
- "latest": [],
+ "first": "2026-12-08",
+ "last": "2026-12-08",
+ "latest": [
+  {
+   "a": [
+    "Personnel Management Office"
+   ],
+   "d": "2026-12-08",
+   "k": "Notice",
+   "n": "2026-24894",
+   "t": "Acknowledgment and Certification of Federal Employee Nondisclosure Obligations",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24894/acknowledgment-and-certification-of-federal-employee-nondisclosure-obligations"
+  }
+ ],
  "law": "117-224",
  "rules": [],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-224%22+%7C+%22Pub.+L.+117-224%22+%7C+%22P.L.+117-224%22&order=newest",
  "term": "\"Public Law 117-224\" | \"Pub. L. 117-224\" | \"P.L. 117-224\"",
- "total": 0
+ "total": 1
 }

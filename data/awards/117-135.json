@@ -1,11 +1,13 @@
 {
  "law": "117-135",
+ "partial": false,
  "period_start": "2022-06-07",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-135",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-135",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Making Advances in Mammography and Medical Options for Veterans Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Making%20Advances%20in%20Mammography%20and%20Medical%20Options%20for%20Veterans%20Act",
    "top": []
   }

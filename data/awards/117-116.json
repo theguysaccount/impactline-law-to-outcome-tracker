@@ -1,11 +1,13 @@
 {
  "law": "117-116",
+ "partial": false,
  "period_start": "2022-05-05",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-116",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-116",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Better Cybercrime Metrics Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Better%20Cybercrime%20Metrics%20Act",
    "top": []
   }

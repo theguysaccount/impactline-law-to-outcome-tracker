@@ -1,11 +1,13 @@
 {
  "law": "117-162",
+ "partial": false,
  "period_start": "2022-08-03",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-162",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-162",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Greatest Generation Commemorative Coin Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Greatest%20Generation%20Commemorative%20Coin%20Act",
    "top": []
   }
