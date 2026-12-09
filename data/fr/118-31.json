@@ -53,17 +53,27 @@
   "Notice": 21,
   "Presidential Document": 9,
   "Proposed Rule": 14,
-  "Rule": 25
+  "Rule": 26
  },
  "by_year": {
   "2024": 37,
   "2025": 13,
-  "2026": 19
+  "2026": 20
  },
  "complete": true,
  "first": "2024-01-29",
- "last": "2026-12-04",
+ "last": "2026-12-08",
  "latest": [
+  {
+   "a": [
+    "Federal Acquisition Security Council"
+   ],
+   "d": "2026-12-08",
+   "k": "Rule",
+   "n": "2026-24845",
+   "t": "American Security Drone Act of 2023; Unmanned Aircraft System (UAS) List of Associated Elements",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -217,21 +227,20 @@
    "n": "2026-06728",
    "t": "World Trade Center Health Program; Petitions 029, 034, 035, and 062-Hepatic Steatosis; Finding of Insufficient Evidence",
    "u": "https://www.federalregister.gov/documents/2026/04/07/2026-06728/world-trade-center-health-program-petitions-029-034-035-and-062-hepatic-steatosis-finding-of"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Disease Control and Prevention"
-   ],
-   "d": "2026-03-19",
-   "k": "Notice",
-   "n": "2026-05421",
-   "t": "World Trade Center (WTC) Health Program; Petition 026-Anti-Glomerular Basement Membrane (Anti-GBM) Glomerulonephritis; Finding of Insufficient Evidence",
-   "u": "https://www.federalregister.gov/documents/2026/03/19/2026-05421/world-trade-center-wtc-health-program-petition-026-anti-glomerular-basement-membrane-anti-gbm"
   }
  ],
  "law": "118-31",
  "rules": [
+  {
+   "a": [
+    "Federal Acquisition Security Council"
+   ],
+   "d": "2026-12-08",
+   "k": "Rule",
+   "n": "2026-24845",
+   "t": "American Security Drone Act of 2023; Unmanned Aircraft System (UAS) List of Associated Elements",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24845/american-security-drone-act-of-2023-unmanned-aircraft-system-uas-list-of-associated-elements"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -382,19 +391,9 @@
    "n": "2025-16206",
    "t": "Defense Federal Acquisition Regulation Supplement: Preventing Conflicts of Interest for Certain Consulting Services (DFARS Case 2024-D007)",
    "u": "https://www.federalregister.gov/documents/2025/08/25/2025-16206/defense-federal-acquisition-regulation-supplement-preventing-conflicts-of-interest-for-certain"
-  },
-  {
-   "a": [
-    "State Department"
-   ],
-   "d": "2025-08-05",
-   "k": "Proposed Rule",
-   "n": "2025-14784",
-   "t": "Visas: Enhancing Vetting and Combatting Fraud in the Diversity Immigrant Visa Program",
-   "u": "https://www.federalregister.gov/documents/2025/08/05/2025-14784/visas-enhancing-vetting-and-combatting-fraud-in-the-diversity-immigrant-visa-program"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-31%22+%7C+%22Pub.+L.+118-31%22+%7C+%22P.L.+118-31%22&order=newest",
  "term": "\"Public Law 118-31\" | \"Pub. L. 118-31\" | \"P.L. 118-31\"",
- "total": 69
+ "total": 70
 }

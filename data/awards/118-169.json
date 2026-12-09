@@ -1,11 +1,13 @@
 {
  "law": "118-169",
+ "partial": false,
  "period_start": "2024-12-23",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-169",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-169",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Great Salt Lake Stewardship Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Great%20Salt%20Lake%20Stewardship%20Act",
    "top": []
   }

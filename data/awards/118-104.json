@@ -1,11 +1,13 @@
 {
  "law": "118-104",
+ "partial": false,
  "period_start": "2024-10-02",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-104",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-104",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Congressional Budget Office Data Access Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Congressional%20Budget%20Office%20Data%20Access%20Act",
    "top": []
   }

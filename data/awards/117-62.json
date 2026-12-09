@@ -1,11 +1,13 @@
 {
  "law": "117-62",
+ "partial": false,
  "period_start": "2021-11-22",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-62",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-62",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Veterans and Family Information Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Veterans%20and%20Family%20Information%20Act",
    "top": []
   }

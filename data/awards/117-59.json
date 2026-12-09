@@ -1,11 +1,13 @@
 {
  "law": "117-59",
+ "partial": false,
  "period_start": "2021-11-18",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-59",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-59",
    "top": []
   }

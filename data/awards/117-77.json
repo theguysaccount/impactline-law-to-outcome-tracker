@@ -1,11 +1,13 @@
 {
  "law": "117-77",
+ "partial": false,
  "period_start": "2021-12-22",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-77",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-77",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Capitol Police Emergency Assistance Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Capitol%20Police%20Emergency%20Assistance%20Act",
    "top": []
   }

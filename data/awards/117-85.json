@@ -1,11 +1,13 @@
 {
  "law": "117-85",
+ "partial": false,
  "period_start": "2022-02-01",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-85",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-85",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Ghost Army Congressional Gold Medal Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Ghost%20Army%20Congressional%20Gold%20Medal%20Act",
    "top": []
   }

@@ -1,11 +1,13 @@
 {
  "law": "118-145",
+ "partial": false,
  "period_start": "2024-12-11",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-145",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-145",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "FAFSA Deadline Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=FAFSA%20Deadline%20Act",
    "top": []
   }

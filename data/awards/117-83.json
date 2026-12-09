@@ -1,11 +1,13 @@
 {
  "law": "117-83",
+ "partial": false,
  "period_start": "2022-01-21",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-83",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-83",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Supplemental Impact Aid Flexibility Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Supplemental%20Impact%20Aid%20Flexibility%20Act",
    "top": []
   }

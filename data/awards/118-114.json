@@ -1,11 +1,13 @@
 {
  "law": "118-114",
+ "partial": false,
  "period_start": "2024-11-25",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-114",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-114",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Restoring Benefits to Defrauded Veterans Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Restoring%20Benefits%20to%20Defrauded%20Veterans%20Act",
    "top": []
   }

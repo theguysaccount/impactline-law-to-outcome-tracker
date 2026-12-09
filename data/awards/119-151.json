@@ -1,0 +1,24 @@
+{
+ "law": "119-151",
+ "partial": false,
+ "period_start": "2026-12-02",
+ "phrases": [
+  {
+   "counts": {},
+   "match": "citation",
+   "phrase": "Public Law 119-151",
+   "returned": {},
+   "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20119-151",
+   "top": []
+  },
+  {
+   "counts": {},
+   "match": "name",
+   "phrase": "Pit River Land Transfer Act",
+   "returned": {},
+   "search_url": "https://www.usaspending.gov/search/?keyword=Pit%20River%20Land%20Transfer%20Act",
+   "top": []
+  }
+ ],
+ "total": 0
+}

@@ -1,11 +1,13 @@
 {
  "law": "118-106",
+ "partial": false,
  "period_start": "2024-10-04",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-106",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-106",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Confirmation Of Congressional Observer Access Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Confirmation%20Of%20Congressional%20Observer%20Access%20Act",
    "top": []
   }

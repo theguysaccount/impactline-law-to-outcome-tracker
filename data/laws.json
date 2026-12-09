@@ -2,6 +2,68 @@
  "laws": [
   {
    "also_called": "",
+   "approved": "2026-12-02",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 2400",
+    "number": "2400",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2400"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-151",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ151",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ151/pdf/PLAW-119publ151.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ151/html/PLAW-119publ151.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ151.xml"
+   },
+   "number": 151,
+   "official_title": "To take certain Federal land in the State of California into trust for the benefit of the Pit River Tribe.",
+   "parts": [],
+   "sections": 2,
+   "short_title": "Pit River Land Transfer Act of 2026",
+   "stat": "139 Stat. 1131",
+   "title": "Pit River Land Transfer Act of 2026",
+   "title_source": "law text",
+   "xml_bytes": 12445,
+   "xml_sha256": "e1e885699f3b4c523e7d919c9f95a719a69531a63dd8407bdc40ffa0a5b4bd63"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-12-02",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 2302",
+    "number": "2302",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2302"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-150",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ150",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ150/pdf/PLAW-119publ150.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ150/html/PLAW-119publ150.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ150.xml"
+   },
+   "number": 150,
+   "official_title": "To take certain Federal land in the State of California into trust for the benefit of the Shingle Springs Band of Miwok Indians, and for other purposes.",
+   "parts": [],
+   "sections": 2,
+   "short_title": "Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
+   "stat": "139 Stat. 1129",
+   "title": "Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
+   "title_source": "law text",
+   "xml_bytes": 14702,
+   "xml_sha256": "45e1d173931ab36393ffa0d75dcdb646507272a34717573de8335dae91e2c975"
+  },
+  {
+   "also_called": "",
    "approved": "2026-11-23",
    "approved_from": "metadata",
    "bill": {
@@ -24458,8 +24520,8 @@
    "stat": "135 Stat. 277",
    "title": "Timely ReAuthorization of Necessary Stem-cell Programs Lends Access to Needed Therapies Act of 2021",
    "title_source": "law text",
-   "xml_bytes": 19239,
-   "xml_sha256": "bd1634ec0a928a65a424998d9313a11c8feb38cac501f94b95eed537e78759ca"
+   "xml_bytes": 19334,
+   "xml_sha256": "6c7cd69988e7b38f989a7818deeda53222a5acc6062106d908a3fbb022560345"
   },
   {
    "also_called": "",
@@ -24905,19 +24967,19 @@
  ],
  "sources": {
   "117": {
-   "bytes": 9490590,
-   "checked_at": "2026-12-09T01:27:45Z",
+   "bytes": 9490614,
+   "checked_at": "2026-12-09T22:24:05Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
-   "modified": "04-Nov-2026 16:03",
-   "retrieved_at": "2026-12-06T22:29:09Z",
-   "sha256": "d073d937a59fefc4cf2d6176212b698d468a959187828f302503e09f5b3abfb6",
-   "stamp": "04-Nov-2026 16:03|9490590",
+   "modified": "09-Dec-2026 17:36",
+   "retrieved_at": "2026-12-09T22:24:05Z",
+   "sha256": "f88b85fea13459629ab341464ae3517f8a4dc03b7aa53bf0e18ef25c587ada6a",
+   "stamp": "09-Dec-2026 17:36|9490614",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117-public.zip"
   },
   "118": {
    "bytes": 5016235,
-   "checked_at": "2026-12-09T01:27:45Z",
+   "checked_at": "2026-12-09T22:24:05Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
    "modified": "27-Oct-2026 16:44",
@@ -24927,18 +24989,18 @@
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/118/public/PLAW-118-public.zip"
   },
   "119": {
-   "bytes": 3432778,
-   "checked_at": "2026-12-09T01:27:45Z",
-   "laws": 149,
+   "bytes": 3440033,
+   "checked_at": "2026-12-09T22:24:05Z",
+   "laws": 151,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
-   "modified": "07-Dec-2026 21:03",
-   "retrieved_at": "2026-12-08T04:38:25Z",
-   "sha256": "2eb3ad7c421a633c8b971ded03dbebae6d20eca2323ebf399f30096b4f9be0ea",
-   "stamp": "07-Dec-2026 21:03|3432778",
+   "modified": "09-Dec-2026 19:32",
+   "retrieved_at": "2026-12-09T22:24:05Z",
+   "sha256": "eb3d8cb4342404b3deb87888f50fc9a3e1b60409a1553db1acba4660d0b72a9f",
+   "stamp": "09-Dec-2026 19:32|3440033",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
   }
  },
- "updated_at": "2026-12-08T04:38:25Z",
+ "updated_at": "2026-12-09T22:24:05Z",
  "window": {
   "congresses": [
    117,

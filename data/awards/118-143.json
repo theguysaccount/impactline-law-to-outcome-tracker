@@ -1,11 +1,13 @@
 {
  "law": "118-143",
+ "partial": false,
  "period_start": "2024-12-11",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-143",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-143",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "FIFA World Cup 2026 Commemorative Coin Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=FIFA%20World%20Cup%202026%20Commemorative%20Coin%20Act",
    "top": []
   }
