@@ -1,11 +1,13 @@
 {
  "law": "117-30",
+ "partial": false,
  "period_start": "2021-07-29",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-30",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-30",
    "top": []
   }

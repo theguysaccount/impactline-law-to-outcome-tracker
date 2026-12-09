@@ -66,7 +66,7 @@
    "description": "GY 2025 ORR REFUGEE CASH AND MEDICAL ASSISTANCE",
    "id": "2501FLRCMA",
    "kind": "grants",
-   "outlays": 104310986.9,
+   "outlays": 104852217.22,
    "recipient": "FLORIDA DEPARTMENT OF CHILDREN AND FAMILIES",
    "url": "https://www.usaspending.gov/award/ASST_NON_2501FLRCMA_075"
   },
@@ -86,7 +86,7 @@
    "description": "GY2023 REFUGEE SUPPORT SERVICES AND SET ASIDES",
    "id": "2301CARSSS",
    "kind": "grants",
-   "outlays": 213929094.41,
+   "outlays": 216835118.66,
    "recipient": "DEPARTMENT OF SOCIAL SERVICES CALIFORNIA",
    "url": "https://www.usaspending.gov/award/ASST_NON_2301CARSSS_075"
   },
@@ -96,7 +96,7 @@
    "description": "GY2023 REFUGEE SUPPORT SERVICES AND SET ASIDES",
    "id": "23ABTXRSSS",
    "kind": "grants",
-   "outlays": 184174923.1,
+   "outlays": 186572013.88,
    "recipient": "CATHOLIC CHARITIES DIOCESE OF FORT WORTH ENDOWMENT, INC.",
    "url": "https://www.usaspending.gov/award/ASST_NON_23ABTXRSSS_075"
   },
@@ -116,7 +116,7 @@
    "description": "GY2023 REFUGEE SUPPORT SERVICES AND SET ASIDES",
    "id": "2301NYRSSS",
    "kind": "grants",
-   "outlays": 109932685.75,
+   "outlays": 118158723.52,
    "recipient": "NEW YORK STATE OFFICE OF TEMPORARY & DISABILITY ASSISTANCE",
    "url": "https://www.usaspending.gov/award/ASST_NON_2301NYRSSS_075"
   },
@@ -126,7 +126,7 @@
    "description": "GY2023 REFUGEE SUPPORT SERVICES AND SET ASIDES",
    "id": "2301WARSSS",
    "kind": "grants",
-   "outlays": 107522463.78,
+   "outlays": 108884964.44,
    "recipient": "DEPARTMENT OF SOCIAL & HEALTH SERVICES",
    "url": "https://www.usaspending.gov/award/ASST_NON_2301WARSSS_075"
   },
@@ -142,7 +142,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 42970738616.89,
+   "amount": 43173025736.57,
    "description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY",
    "id": "DEAC0500OR22725",
    "kind": "contracts",
@@ -162,7 +162,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 36289094015.26,
+   "amount": 36344197729.47,
    "description": "IGF::CL::IGF COMPETITION FOR MANAGEMENT AND OPERATION OF LOS ALAMOS NATIONAL LABORATORY",
    "id": "89233218CNA000001",
    "kind": "contracts",
@@ -172,7 +172,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 31228812310.71,
+   "amount": 31261949828.83,
    "description": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "id": "DEAC0576RL01830",
    "kind": "contracts",

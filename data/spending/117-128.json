@@ -74,7 +74,7 @@
    "description": "GY2023 REFUGEE SUPPORT SERVICES AND SET ASIDES",
    "id": "2301CARSSS",
    "kind": "grants",
-   "outlays": 213929094.41,
+   "outlays": 216835118.66,
    "recipient": "DEPARTMENT OF SOCIAL SERVICES CALIFORNIA",
    "url": "https://www.usaspending.gov/award/ASST_NON_2301CARSSS_075"
   },
@@ -84,7 +84,7 @@
    "description": "GY2023 REFUGEE SUPPORT SERVICES AND SET ASIDES",
    "id": "23ABTXRSSS",
    "kind": "grants",
-   "outlays": 184174923.1,
+   "outlays": 186572013.88,
    "recipient": "CATHOLIC CHARITIES DIOCESE OF FORT WORTH ENDOWMENT, INC.",
    "url": "https://www.usaspending.gov/award/ASST_NON_23ABTXRSSS_075"
   },
@@ -120,7 +120,7 @@
   },
   {
    "agency": "Department of Defense",
-   "amount": 3974074221.15,
+   "amount": 3973851318.84,
    "description": "IGF::OT::IGF",
    "id": "M6785416C0006",
    "kind": "contracts",
@@ -140,7 +140,7 @@
   },
   {
    "agency": "Department of Defense",
-   "amount": 2318321852.92,
+   "amount": 2319333311.0,
    "description": "199812!2100!0747!AA09 !U.S. ARMY INDUSTRIAL OPERATIONS !DAAA0998E0006 !A!*!P00001 !19980929!19991231!289954943!770087872!217304393!N!40381!ROYAL ORDNANCE PLC !EUXTON LA !CHORLEY !UK!PR7 6!03000!013!51!ARLINGTON !ARLINGTON !VIRGINIA !0001!+0",
    "id": "DAAA0998E0006",
    "kind": "contracts",
@@ -179,6 +179,16 @@
    "url": "https://www.usaspending.gov/award/CONT_AWD_72012118C00003_7200_-NONE-_-NONE-"
   },
   {
+   "agency": "Department of Defense",
+   "amount": 900799125.86,
+   "description": "AWARD OF NITE TASK ORDER",
+   "id": "N6426720F3001",
+   "kind": "contracts",
+   "outlays": 344490531.17,
+   "recipient": "HII MISSION TECHNOLOGIES CORP",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_N6426720F3001_9700_N0017819D7088_9700"
+  },
+  {
    "agency": "Agency for International Development",
    "amount": 897326058.0,
    "description": "THE PRINCIPAL PURPOSE OF THIS CONTRACT IS TO PROVIDE STRATEGIC TECHNICAL AND PROCUREMENT ASSISTANCE TO THE GOVERNMENT OF UKRAINE (GOU), FOCUSING ON ENHANCING THE RESILIENCE, RELIABILITY, AFFORDABILITY, AND SECURITY OF THE ELECTRICITY, NATUR",
@@ -187,16 +197,6 @@
    "outlays": 147440933.88,
    "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
    "url": "https://www.usaspending.gov/award/CONT_AWD_72012124C00003_7200_-NONE-_-NONE-"
-  },
-  {
-   "agency": "Department of Defense",
-   "amount": 877210292.95,
-   "description": "AWARD OF NITE TASK ORDER",
-   "id": "N6426720F3001",
-   "kind": "contracts",
-   "outlays": 344490531.17,
-   "recipient": "HII MISSION TECHNOLOGIES CORP",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_N6426720F3001_9700_N0017819D7088_9700"
   }
  ],
  "codes": [

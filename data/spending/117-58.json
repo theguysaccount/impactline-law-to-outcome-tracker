@@ -184,7 +184,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 42970738616.89,
+   "amount": 43173025736.57,
    "description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY",
    "id": "DEAC0500OR22725",
    "kind": "contracts",
@@ -204,7 +204,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 36289094015.26,
+   "amount": 36344197729.47,
    "description": "IGF::CL::IGF COMPETITION FOR MANAGEMENT AND OPERATION OF LOS ALAMOS NATIONAL LABORATORY",
    "id": "89233218CNA000001",
    "kind": "contracts",
@@ -214,7 +214,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 31228812310.71,
+   "amount": 31261949828.83,
    "description": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "id": "DEAC0576RL01830",
    "kind": "contracts",
@@ -294,7 +294,7 @@
   {
    "listing": "66.468",
    "name": "Drinking Water State Revolving Fund",
-   "obligations": 24729991074.0
+   "obligations": 24743915574.0
   },
   {
    "listing": "20.315",
@@ -339,7 +339,7 @@
   {
    "listing": "66.458",
    "name": "Clean Water State Revolving Fund",
-   "obligations": 10845451646.0
+   "obligations": 10843365646.0
   },
   {
    "listing": "20.526",

@@ -1,11 +1,13 @@
 {
  "law": "117-261",
+ "partial": false,
  "period_start": "2022-12-21",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-261",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-261",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Klamath Tribe Judgment Fund Repeal Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Klamath%20Tribe%20Judgment%20Fund%20Repeal%20Act",
    "top": []
   }

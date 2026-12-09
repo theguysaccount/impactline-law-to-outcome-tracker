@@ -93,16 +93,6 @@
  ],
  "awards": [
   {
-   "agency": "Department of Homeland Security",
-   "amount": 1980374214.55,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4499DRORP00000001",
-   "kind": "grants",
-   "outlays": 1252852847.3,
-   "recipient": "OREGON MILITARY DEPARTMENT",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4499DRORP00000001_070"
-  },
-  {
    "agency": "Department of Housing and Urban Development",
    "amount": 1107881000.0,
    "description": "PURPOSE: COMMUNITY DEVELOPMENT BLOCK GRANT DISASTER RECOVERY (CDBG-DR) AND COMMUNITY DEVELOPMENT BLOCK GRANT MITIGATION (CDBG-MIT) GRANT FUNDS ARE APPROPRIATED BY CONGRESS AND ALLOCATED BY THE DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT (HU",
@@ -111,16 +101,6 @@
    "outlays": 221012971.73,
    "recipient": "COUNTY OF LEE",
    "url": "https://www.usaspending.gov/award/ASST_NON_B-23-UN-12-0002_086"
-  },
-  {
-   "agency": "Department of Homeland Security",
-   "amount": 1063462203.7,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4500DRCTP00000001",
-   "kind": "grants",
-   "outlays": 359763529.87,
-   "recipient": "EMERGENCY SERVICES AND PUBLIC PROTECTION, DEPARTMENT OF",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4500DRCTP00000001_070"
   },
   {
    "agency": "Department of Energy",
@@ -144,16 +124,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 554787734.86,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4531DRMNP00000001",
-   "kind": "grants",
-   "outlays": 184366399.73,
-   "recipient": "PUBLIC SAFETY, MINNESOTA DEPARTMENT OF",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4531DRMNP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 542881187.54,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4483DRIAP00000001",
@@ -173,6 +143,36 @@
    "url": "https://www.usaspending.gov/award/ASST_NON_1647375_049"
   },
   {
+   "agency": "Department of Homeland Security",
+   "amount": 470850100.11,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4533DRAKP00000001",
+   "kind": "grants",
+   "outlays": 319018303.61,
+   "recipient": "ALASKA DEPARTMENT OF MILITARY AND VETERAN'S AFFAIRS",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4533DRAKP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 444324190.87,
+   "description": "PROVIDE REIMBURSEMENT TO STATE, LOCAL, TRIBAL, AND TERRITORIAL GOVERNMENT ENTITIES AND CERTAIN PRIVATE NON-PROFIT ORGANIZATIONS FOR EMERGENCY PROTECTIVE MEASURES TAKEN DURING THE PANDEMIC. EMERGENCY PROTECTIVE MEASURES NECESSARY TO SAVE LIV",
+   "id": "4339DRPRP00100001",
+   "kind": "grants",
+   "outlays": 7525178.49,
+   "recipient": "GOVERNOR'S AUTHORIZED REPRESENTATIVE",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4339DRPRP00100001_070"
+  },
+  {
+   "agency": "Department of Health and Human Services",
+   "amount": 396528400.0,
+   "description": "LIHEAP-2024",
+   "id": "2403NYLIEA",
+   "kind": "grants",
+   "outlays": 396528399.26,
+   "recipient": "NEW YORK STATE OFFICE OF TEMPORARY & DISABILITY ASSISTANCE",
+   "url": "https://www.usaspending.gov/award/ASST_NON_2403NYLIEA_075"
+  },
+  {
    "agency": "Department of Energy",
    "amount": 44203520945.12,
    "description": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003525 TO THE NATIONAL TECHNOLOGY&ENGINEERING SOLUTIONS OF SANDIA, LLC (NTESS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY, NATIONAL NUCLEAR SECURITY ADMINISTRATION'S SANDIA NATIONAL LAB",
@@ -184,7 +184,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 42970738616.89,
+   "amount": 43173025736.57,
    "description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY",
    "id": "DEAC0500OR22725",
    "kind": "contracts",
@@ -204,7 +204,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 36289094015.26,
+   "amount": 36344197729.47,
    "description": "IGF::CL::IGF COMPETITION FOR MANAGEMENT AND OPERATION OF LOS ALAMOS NATIONAL LABORATORY",
    "id": "89233218CNA000001",
    "kind": "contracts",
@@ -224,7 +224,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 31228812310.71,
+   "amount": 31261949828.83,
    "description": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "id": "DEAC0576RL01830",
    "kind": "contracts",
@@ -284,7 +284,7 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 216122550473.93
+   "obligations": 216085083880.09
   },
   {
    "listing": "98.001",
@@ -294,12 +294,12 @@
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 15716949430.09
+   "obligations": 15727467768.04
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 11061095384.26
+   "obligations": 11171787103.57
   },
   {
    "listing": "93.568",
@@ -309,7 +309,7 @@
   {
    "listing": "14.195",
    "name": "Project-Based Rental Assistance (PBRA)",
-   "obligations": 7719887100.0
+   "obligations": 7723338379.0
   },
   {
    "listing": "93.566",
@@ -329,7 +329,7 @@
   {
    "listing": "10.703",
    "name": "Cooperative Fire Protection Agreement",
-   "obligations": 3248769197.58
+   "obligations": 3308987014.33
   },
   {
    "listing": "14.228",

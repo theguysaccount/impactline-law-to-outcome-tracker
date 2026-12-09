@@ -10,26 +10,6 @@
  "awards": [
   {
    "agency": "Department of Homeland Security",
-   "amount": 1980374214.55,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4499DRORP00000001",
-   "kind": "grants",
-   "outlays": 1252852847.3,
-   "recipient": "OREGON MILITARY DEPARTMENT",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4499DRORP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
-   "amount": 554787734.86,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4531DRMNP00000001",
-   "kind": "grants",
-   "outlays": 184366399.73,
-   "recipient": "PUBLIC SAFETY, MINNESOTA DEPARTMENT OF",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4531DRMNP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 542881187.54,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4483DRIAP00000001",
@@ -37,16 +17,6 @@
    "outlays": 290875101.07,
    "recipient": "IOWA HOMELAND SECURITY AND EMERGENCY MANAGEMENT DEPARTMENT",
    "url": "https://www.usaspending.gov/award/ASST_NON_4483DRIAP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
-   "amount": 445738691.09,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4525DRUTP00000001",
-   "kind": "grants",
-   "outlays": 60330895.07,
-   "recipient": "DEPARTMENT OF PUBLIC SAFETY STATE UTAH",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4525DRUTP00000001_070"
   },
   {
    "agency": "Department of Homeland Security",
@@ -70,16 +40,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 277684679.43,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4530DROKP00000001",
-   "kind": "grants",
-   "outlays": 213112802.83,
-   "recipient": "OK DEPT OF EMERGENCY MGMT",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4530DROKP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 241361836.95,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4286DRSCP0000001",
@@ -87,6 +47,46 @@
    "outlays": 8235925.59,
    "recipient": "ADJUTANT GENERAL SOUTH CAROLINA",
    "url": "https://www.usaspending.gov/award/ASST_NON_4286DRSCP0000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 221023520.71,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4086DRNJP0000005",
+   "kind": "grants",
+   "outlays": 23618030.23,
+   "recipient": "LAW & PUBLIC SAFETY, NEW JERSEY DEPARTMENT OF",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4086DRNJP0000005_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 104145124.29,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4503DRALP00000001",
+   "kind": "grants",
+   "outlays": 93026607.47,
+   "recipient": "ALA EMERGENCY MANAGEMENT AGENCY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4503DRALP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 93007426.11,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4284DRGAP0000001",
+   "kind": "grants",
+   "outlays": 1297533.25,
+   "recipient": "GEORGIA EMERGENCY MANAGEMENT AND HOMELAND SECURITY AGENCY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4284DRGAP0000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 78459720.55,
+   "description": "PROVIDE REIMBURSEMENT TO STATE, LOCAL, TRIBAL, AND TERRITORIAL GOVERNMENT ENTITIES AND CERTAIN PRIVATE NON-PROFIT ORGANIZATIONS FOR EMERGENCY PROTECTIVE MEASURES TAKEN DURING THE PANDEMIC. EMERGENCY PROTECTIVE MEASURES NECESSARY TO SAVE LIV",
+   "id": "4697DRMSP00000001",
+   "kind": "grants",
+   "outlays": 47756090.93,
+   "recipient": "MISSISSIPPI EMERGENCY MANAGEMENT AGENCY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4697DRMSP00000001_070"
   },
   {
    "agency": "Department of Homeland Security",
@@ -100,7 +100,7 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 103583334.12,
+   "amount": 103614901.55,
    "description": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE VOICE AND DATA (V&D) SERVICES FOR FEMA. THIS IS A FIRM FIXED PRICE TASK ORDER",
    "id": "70FA3021F00000470",
    "kind": "contracts",
@@ -190,17 +190,17 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 201461407137.13
+   "obligations": 201425531501.38
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 6813863055.22
+   "obligations": 6929185415.88
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 3141061685.31
+   "obligations": 3151794133.64
   },
   {
    "listing": "97.088",

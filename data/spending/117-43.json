@@ -103,16 +103,6 @@
    "url": "https://www.usaspending.gov/award/ASST_NON_B-21-DF-22-0001_086"
   },
   {
-   "agency": "Department of Homeland Security",
-   "amount": 1063462203.7,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4500DRCTP00000001",
-   "kind": "grants",
-   "outlays": 359763529.87,
-   "recipient": "EMERGENCY SERVICES AND PUBLIC PROTECTION, DEPARTMENT OF",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4500DRCTP00000001_070"
-  },
-  {
    "agency": "Department of Housing and Urban Development",
    "amount": 1050267000.0,
    "description": "COMMUNITY DEVELOPMENT BLOCK GRANTS/STATE'S PROGRAM AND NON-ENTITLEMENT GRANTS IN HAWAII",
@@ -121,16 +111,6 @@
    "outlays": 712276812.87,
    "recipient": "ADMINISTRATION, LOUISIANA DIVISION OF",
    "url": "https://www.usaspending.gov/award/ASST_NON_B-21-DZ-22-0001_086"
-  },
-  {
-   "agency": "Department of Homeland Security",
-   "amount": 554787734.86,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4531DRMNP00000001",
-   "kind": "grants",
-   "outlays": 184366399.73,
-   "recipient": "PUBLIC SAFETY, MINNESOTA DEPARTMENT OF",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4531DRMNP00000001_070"
   },
   {
    "agency": "Department of Housing and Urban Development",
@@ -163,14 +143,34 @@
    "url": "https://www.usaspending.gov/award/ASST_NON_90ZU0253_075"
   },
   {
-   "agency": "Department of Homeland Security",
-   "amount": 459186499.76,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4532DRVTP00000001",
+   "agency": "Department of Health and Human Services",
+   "amount": 438286807.14,
+   "description": "RESIDENTIAL (SHELTER) SERVICES FOR UNACCOMPANIED ALIEN CHILDREN",
+   "id": "90ZU0334",
    "kind": "grants",
-   "outlays": 72006669.01,
-   "recipient": "VERMONT DEPARTMENT OF PUBLIC SAFETY",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4532DRVTP00000001_070"
+   "outlays": 348845022.19,
+   "recipient": "BCFS HEALTH AND HUMAN SERVICES",
+   "url": "https://www.usaspending.gov/award/ASST_NON_90ZU0334_075"
+  },
+  {
+   "agency": "Department of Housing and Urban Development",
+   "amount": 422286000.0,
+   "description": "COMMUNITY DEVELOPMENT BLOCK GRANTS/STATE'S PROGRAM AND NON-ENTITLEMENT GRANTS IN HAWAII",
+   "id": "B-21-DZ-41-0001",
+   "kind": "grants",
+   "outlays": 141142952.89,
+   "recipient": "HOUSING & COMMUNITY SERVICES, OREGON DEPARTMENT OF",
+   "url": "https://www.usaspending.gov/award/ASST_NON_B-21-DZ-41-0001_086"
+  },
+  {
+   "agency": "National Science Foundation",
+   "amount": 399999980.0,
+   "description": "CONSTRUCTION OF UP TO THREE REGIONAL CLASS RESEARCH VESSELS (RCRVS) - PHASES III & IV",
+   "id": "1748726",
+   "kind": "grants",
+   "outlays": 147628024.63,
+   "recipient": "OREGON STATE UNIVERSITY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_1748726_049"
   },
   {
    "agency": "National Aeronautics and Space Administration",
@@ -194,7 +194,7 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 2844683081.0,
+   "amount": 3012749081.0,
    "description": "SPACE LAUNCH SYSTEM (SLS) STAGES PRODUCTION AND EVOLUTION CONTRACT (SPEC)",
    "id": "80MSFC20C0052",
    "kind": "contracts",
@@ -278,7 +278,7 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 33686478444.97
+   "obligations": 33617448465.96
   },
   {
    "listing": "93.323",
@@ -298,7 +298,7 @@
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 5295310346.03
+   "obligations": 5295309193.95
   },
   {
    "listing": "19.515",
@@ -333,7 +333,7 @@
   {
    "listing": "59.008",
    "name": "Disaster Assistance Loans",
-   "obligations": 631274558.13
+   "obligations": 631192323.17
   },
   {
    "listing": "10.148",
@@ -348,7 +348,7 @@
   {
    "listing": "10.703",
    "name": "Cooperative Fire Protection Agreement",
-   "obligations": 454786286.59
+   "obligations": 466192592.58
   }
  ],
  "shared_codes": [],

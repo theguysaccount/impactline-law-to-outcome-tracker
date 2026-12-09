@@ -1,11 +1,13 @@
 {
  "law": "117-322",
+ "partial": false,
  "period_start": "2022-12-27",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-322",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-322",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Countering Human Trafficking Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Countering%20Human%20Trafficking%20Act",
    "top": []
   }

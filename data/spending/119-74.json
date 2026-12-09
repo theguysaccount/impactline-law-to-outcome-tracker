@@ -30,7 +30,7 @@
    "description": "THIS AGREEMENT PROVIDES FOR NOXIOUS WEED DETECTION, TREATMENT, AND FIELD MONITORING ON THE BEAVERHEAD-DEERLODGE NATIONAL FOREST. FIELD CREWS WILL IMPLEMENT TARGETED HERBICIDE APPLICATION AND FOLLOW UP MONITORING ON PRIORITY AREAS ALONG KEY ",
    "id": "26GN11010200028",
    "kind": "grants",
-   "outlays": null,
+   "outlays": 0.0,
    "recipient": "COUNTY OF BEAVERHEAD",
    "url": "https://www.usaspending.gov/award/ASST_NON_26GN11010200028_012"
   },
@@ -136,7 +136,7 @@
   {
    "listing": "10.703",
    "name": "Cooperative Fire Protection Agreement",
-   "obligations": 2893555725.33
+   "obligations": 2952158761.37
   },
   {
    "listing": "10.699",

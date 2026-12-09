@@ -1,11 +1,13 @@
 {
  "law": "117-245",
+ "partial": false,
  "period_start": "2022-12-20",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-245",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-245",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Patents for Humanity Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Patents%20for%20Humanity%20Act",
    "top": []
   }

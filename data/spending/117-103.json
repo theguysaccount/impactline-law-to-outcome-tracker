@@ -69,16 +69,6 @@
  ],
  "awards": [
   {
-   "agency": "Department of Homeland Security",
-   "amount": 1980374214.55,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4499DRORP00000001",
-   "kind": "grants",
-   "outlays": 1252852847.3,
-   "recipient": "OREGON MILITARY DEPARTMENT",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4499DRORP00000001_070"
-  },
-  {
    "agency": "Department of Defense",
    "amount": 1457601224.03,
    "description": "THIS AWARD FUNDS RESEARCH FOR MAINTENANCE AND SUSTAINMENT OF MILITARY AND CIVILIAN EQUIPMENT.",
@@ -87,26 +77,6 @@
    "outlays": 59725101.91,
    "recipient": "NATIONAL CENTER FOR MANUFACTURING SCIENCES INC",
    "url": "https://www.usaspending.gov/award/ASST_NON_HQ00342420008_097"
-  },
-  {
-   "agency": "Department of Homeland Security",
-   "amount": 1063462203.7,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4500DRCTP00000001",
-   "kind": "grants",
-   "outlays": 359763529.87,
-   "recipient": "EMERGENCY SERVICES AND PUBLIC PROTECTION, DEPARTMENT OF",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4500DRCTP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
-   "amount": 554787734.86,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4531DRMNP00000001",
-   "kind": "grants",
-   "outlays": 184366399.73,
-   "recipient": "PUBLIC SAFETY, MINNESOTA DEPARTMENT OF",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4531DRMNP00000001_070"
   },
   {
    "agency": "Department of Homeland Security",
@@ -130,27 +100,57 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 459186499.76,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4532DRVTP00000001",
+   "amount": 444324190.87,
+   "description": "PROVIDE REIMBURSEMENT TO STATE, LOCAL, TRIBAL, AND TERRITORIAL GOVERNMENT ENTITIES AND CERTAIN PRIVATE NON-PROFIT ORGANIZATIONS FOR EMERGENCY PROTECTIVE MEASURES TAKEN DURING THE PANDEMIC. EMERGENCY PROTECTIVE MEASURES NECESSARY TO SAVE LIV",
+   "id": "4339DRPRP00100001",
    "kind": "grants",
-   "outlays": 72006669.01,
-   "recipient": "VERMONT DEPARTMENT OF PUBLIC SAFETY",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4532DRVTP00000001_070"
+   "outlays": 7525178.49,
+   "recipient": "GOVERNOR'S AUTHORIZED REPRESENTATIVE",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4339DRPRP00100001_070"
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 445738691.09,
+   "amount": 324565864.72,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4525DRUTP00000001",
+   "id": "4516DRNHP00000001",
    "kind": "grants",
-   "outlays": 60330895.07,
-   "recipient": "DEPARTMENT OF PUBLIC SAFETY STATE UTAH",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4525DRUTP00000001_070"
+   "outlays": 85064860.35,
+   "recipient": "NEW HAMPSHIRE DEPARTMENT OF SAFETY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4516DRNHP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 319350707.19,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4285DRNCP0000001",
+   "kind": "grants",
+   "outlays": 34092395.59,
+   "recipient": "NORTH CAROLINA DEPARTMENT OF PUBLIC SAFETY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4285DRNCP0000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 306030058.45,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4521DRNEP00000001",
+   "kind": "grants",
+   "outlays": 98009330.16,
+   "recipient": "DEPARTMENT OF MILITARY NEBRASKA",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4521DRNEP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 279772775.05,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4515DRINP00000001",
+   "kind": "grants",
+   "outlays": 152442859.51,
+   "recipient": "INDIANA DEPT OF HOMELAND SECURITY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4515DRINP00000001_070"
   },
   {
    "agency": "Department of Energy",
-   "amount": 31228812310.71,
+   "amount": 31261949828.83,
    "description": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "id": "DEAC0576RL01830",
    "kind": "contracts",
@@ -180,7 +180,7 @@
   },
   {
    "agency": "Department of Defense",
-   "amount": 2318321852.92,
+   "amount": 2319333311.0,
    "description": "199812!2100!0747!AA09 !U.S. ARMY INDUSTRIAL OPERATIONS !DAAA0998E0006 !A!*!P00001 !19980929!19991231!289954943!770087872!217304393!N!40381!ROYAL ORDNANCE PLC !EUXTON LA !CHORLEY !UK!PR7 6!03000!013!51!ARLINGTON !ARLINGTON !VIRGINIA !0001!+0",
    "id": "DAAA0998E0006",
    "kind": "contracts",
@@ -260,17 +260,17 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 215167672054.96
+   "obligations": 215096088293.08
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 15135735446.94
+   "obligations": 15137739363.51
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 10240299890.48
+   "obligations": 10323043380.18
   },
   {
    "listing": "98.001",
@@ -300,7 +300,7 @@
   {
    "listing": "97.046",
    "name": "Fire Management Assistance Grant",
-   "obligations": 775054003.18
+   "obligations": 775066601.53
   },
   {
    "listing": "97.088",

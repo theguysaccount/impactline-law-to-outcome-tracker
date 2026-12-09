@@ -1,11 +1,13 @@
 {
  "law": "117-254",
+ "partial": false,
  "period_start": "2022-12-20",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-254",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-254",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Preventing PFAS Runoff at Airports Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Preventing%20PFAS%20Runoff%20at%20Airports%20Act",
    "top": []
   }

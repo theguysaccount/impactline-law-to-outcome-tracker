@@ -10,36 +10,6 @@
  "awards": [
   {
    "agency": "Department of Homeland Security",
-   "amount": 1980374214.55,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4499DRORP00000001",
-   "kind": "grants",
-   "outlays": 1252852847.3,
-   "recipient": "OREGON MILITARY DEPARTMENT",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4499DRORP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
-   "amount": 1063462203.7,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4500DRCTP00000001",
-   "kind": "grants",
-   "outlays": 359763529.87,
-   "recipient": "EMERGENCY SERVICES AND PUBLIC PROTECTION, DEPARTMENT OF",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4500DRCTP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
-   "amount": 554787734.86,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4531DRMNP00000001",
-   "kind": "grants",
-   "outlays": 184366399.73,
-   "recipient": "PUBLIC SAFETY, MINNESOTA DEPARTMENT OF",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4531DRMNP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 542881187.54,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4483DRIAP00000001",
@@ -60,26 +30,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 459186499.76,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4532DRVTP00000001",
-   "kind": "grants",
-   "outlays": 72006669.01,
-   "recipient": "VERMONT DEPARTMENT OF PUBLIC SAFETY",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4532DRVTP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
-   "amount": 445738691.09,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4525DRUTP00000001",
-   "kind": "grants",
-   "outlays": 60330895.07,
-   "recipient": "DEPARTMENT OF PUBLIC SAFETY STATE UTAH",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4525DRUTP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 444324190.87,
    "description": "PROVIDE REIMBURSEMENT TO STATE, LOCAL, TRIBAL, AND TERRITORIAL GOVERNMENT ENTITIES AND CERTAIN PRIVATE NON-PROFIT ORGANIZATIONS FOR EMERGENCY PROTECTIVE MEASURES TAKEN DURING THE PANDEMIC. EMERGENCY PROTECTIVE MEASURES NECESSARY TO SAVE LIV",
    "id": "4339DRPRP00100001",
@@ -87,6 +37,56 @@
    "outlays": 7525178.49,
    "recipient": "GOVERNOR'S AUTHORIZED REPRESENTATIVE",
    "url": "https://www.usaspending.gov/award/ASST_NON_4339DRPRP00100001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 324565864.72,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4516DRNHP00000001",
+   "kind": "grants",
+   "outlays": 85064860.35,
+   "recipient": "NEW HAMPSHIRE DEPARTMENT OF SAFETY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4516DRNHP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 319350707.19,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4285DRNCP0000001",
+   "kind": "grants",
+   "outlays": 34092395.59,
+   "recipient": "NORTH CAROLINA DEPARTMENT OF PUBLIC SAFETY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4285DRNCP0000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 306030058.45,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4521DRNEP00000001",
+   "kind": "grants",
+   "outlays": 98009330.16,
+   "recipient": "DEPARTMENT OF MILITARY NEBRASKA",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4521DRNEP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 279772775.05,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4515DRINP00000001",
+   "kind": "grants",
+   "outlays": 152442859.51,
+   "recipient": "INDIANA DEPT OF HOMELAND SECURITY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4515DRINP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 273519077.74,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4526DRDEP00000001",
+   "kind": "grants",
+   "outlays": 61552502.58,
+   "recipient": "DEPARTMENT OF SAFETY & HOMELAND SECURITY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4526DRDEP00000001_070"
   },
   {
    "agency": "Department of Homeland Security",
@@ -120,7 +120,7 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 103583334.12,
+   "amount": 103614901.55,
    "description": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE VOICE AND DATA (V&D) SERVICES FOR FEMA. THIS IS A FIRM FIXED PRICE TASK ORDER",
    "id": "70FA3021F00000470",
    "kind": "contracts",
@@ -130,7 +130,7 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 67080464.81,
+   "amount": 67089603.19,
    "description": "THIS TASK ORDER 70FA3024F000000100 REPLACED TASK ORDER 70FA3024F0000001.",
    "id": "70FA3024F00000100",
    "kind": "contracts",
@@ -190,17 +190,17 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 205282127994.38
+   "obligations": 205140015847.38
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 9540274672.76
+   "obligations": 9540992898.84
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 9075503472.28
+   "obligations": 9161296186.65
   },
   {
    "listing": "97.047",
@@ -210,7 +210,7 @@
   {
    "listing": "97.046",
    "name": "Fire Management Assistance Grant",
-   "obligations": 214052365.21
+   "obligations": 214718432.45
   },
   {
    "listing": "97.088",

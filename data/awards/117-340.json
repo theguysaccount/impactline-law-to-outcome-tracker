@@ -1,11 +1,13 @@
 {
  "law": "117-340",
+ "partial": false,
  "period_start": "2023-01-05",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 117-340",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20117-340",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Equal Pay for Team USA Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Equal%20Pay%20for%20Team%20USA%20Act",
    "top": []
   }

@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Veterans Affairs Department",
-   14
+   15
   ],
   [
    "Management and Budget Office",
@@ -10,17 +10,27 @@
   ]
  ],
  "by_type": {
-  "Notice": 14,
+  "Notice": 15,
   "Proposed Rule": 1
  },
  "by_year": {
   "2025": 3,
-  "2026": 12
+  "2026": 13
  },
  "complete": true,
  "first": "2025-01-30",
- "last": "2026-11-16",
+ "last": "2026-12-08",
  "latest": [
+  {
+   "a": [
+    "Veterans Affairs Department"
+   ],
+   "d": "2026-12-08",
+   "k": "Notice",
+   "n": "2026-24857",
+   "t": "Agency Information Collection Activity Under OMB Review: VA Reimbursement Claim Forms",
+   "u": "https://www.federalregister.gov/documents/2026/12/08/2026-24857/agency-information-collection-activity-under-omb-review-va-reimbursement-claim-forms"
+  },
   {
    "a": [
     "Veterans Affairs Department"
@@ -160,16 +170,6 @@
    "n": "2025-19651",
    "t": "Annual Pay Ranges for Physicians, Dentists, Podiatrists, and Optometrists of the Veterans Health Administration (VHA)",
    "u": "https://www.federalregister.gov/documents/2025/10/24/2025-19651/annual-pay-ranges-for-physicians-dentists-podiatrists-and-optometrists-of-the-veterans-health"
-  },
-  {
-   "a": [
-    "Management and Budget Office"
-   ],
-   "d": "2025-01-30",
-   "k": "Notice",
-   "n": "2025-01937",
-   "t": "Notice; 2024 Statutory Pay-As-You-Go Act Annual Report",
-   "u": "https://www.federalregister.gov/documents/2025/01/30/2025-01937/notice-2024-statutory-pay-as-you-go-act-annual-report"
   }
  ],
  "law": "118-210",
@@ -187,5 +187,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-210%22+%7C+%22Pub.+L.+118-210%22+%7C+%22P.L.+118-210%22&order=newest",
  "term": "\"Public Law 118-210\" | \"Pub. L. 118-210\" | \"P.L. 118-210\"",
- "total": 15
+ "total": 16
 }
