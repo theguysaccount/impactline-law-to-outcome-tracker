@@ -1,11 +1,13 @@
 {
  "law": "118-189",
+ "partial": false,
  "period_start": "2024-12-23",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-189",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-189",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "A bill to amend the Controlled Substances Act to fix a technical error in the definitions.",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=A%20bill%20to%20amend%20the%20Controlled%20Substances%20Act%20to%20fix%20a%20technical%20error%20in%20the%20definitions.",
    "top": []
   }

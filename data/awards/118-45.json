@@ -1,11 +1,13 @@
 {
  "law": "118-45",
+ "partial": false,
  "period_start": "2024-03-22",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-45",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-45",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "I–27 Numbering Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=I–27%20Numbering%20Act",
    "top": []
   }

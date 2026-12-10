@@ -1,11 +1,13 @@
 {
  "law": "118-194",
+ "partial": false,
  "period_start": "2024-12-23",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-194",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-194",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Stop Institutional Child Abuse Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Stop%20Institutional%20Child%20Abuse%20Act",
    "top": []
   }

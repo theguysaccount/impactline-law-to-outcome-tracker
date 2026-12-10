@@ -1,11 +1,13 @@
 {
  "law": "118-179",
+ "partial": false,
  "period_start": "2024-12-23",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-179",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-179",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "To amend title 28, United States Code, to consolidate certain divisions in the Northern District of Alabama.",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=To%20amend%20title%2028,%20United%20States%20Code,%20to%20consolidate%20certain%20divisions%20in%20the%20Northern%20District%20of%20Alabama.",
    "top": []
   }

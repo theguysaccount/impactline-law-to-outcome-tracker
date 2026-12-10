@@ -1,11 +1,13 @@
 {
  "law": "118-232",
+ "partial": false,
  "period_start": "2025-01-04",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-232",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-232",
    "top": []
   }

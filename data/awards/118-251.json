@@ -1,11 +1,13 @@
 {
  "law": "118-251",
+ "partial": false,
  "period_start": "2025-01-04",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-251",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-251",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "To rename the community-based outpatient clinic of the Department of Veterans Affairs in Cadillac, Michigan, as the \"Duane E. Dewey VA Clinic\".",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=To%20rename%20the%20community-based%20outpatient%20clinic%20of%20the%20Department%20of%20Veterans%20Affairs%20in%20Cadillac,%20Michigan,%20as%20the%20\"Duane%20E.%20Dewey%20VA%20Clinic\".",
    "top": []
   }

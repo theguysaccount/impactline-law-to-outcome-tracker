@@ -1,11 +1,13 @@
 {
  "law": "118-29",
+ "partial": false,
  "period_start": "2023-12-21",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-29",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-29",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Providing for the appointment of Antoinette Bush as a citizen regent of the Board of Regents of the Smithsonian Institution.",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Providing%20for%20the%20appointment%20of%20Antoinette%20Bush%20as%20a%20citizen%20regent%20of%20the%20Board%20of%20Regents%20of%20the%20Smithsonian%20Institution.",
    "top": []
   }

@@ -1,11 +1,13 @@
 {
  "law": "118-247",
+ "partial": false,
  "period_start": "2025-01-04",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-247",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-247",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Jackie Robinson Ballpark National Commemorative Site Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Jackie%20Robinson%20Ballpark%20National%20Commemorative%20Site%20Act",
    "top": []
   }

@@ -1,11 +1,13 @@
 {
  "law": "118-205",
+ "partial": false,
  "period_start": "2024-12-23",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-205",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-205",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Think Differently Transportation Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Think%20Differently%20Transportation%20Act",
    "top": []
   }
