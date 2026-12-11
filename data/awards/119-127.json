@@ -1,11 +1,13 @@
 {
  "law": "119-127",
+ "partial": false,
  "period_start": "2026-10-20",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 119-127",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20119-127",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Critical Infrastructure Manufacturing Feasibility Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Critical%20Infrastructure%20Manufacturing%20Feasibility%20Act",
    "top": []
   }

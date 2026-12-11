@@ -1,11 +1,13 @@
 {
  "law": "118-88",
+ "partial": false,
  "period_start": "2024-09-26",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-88",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-88",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Billie Jean King Congressional Gold Medal Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Billie%20Jean%20King%20Congressional%20Gold%20Medal%20Act",
    "top": []
   }

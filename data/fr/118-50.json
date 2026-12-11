@@ -18,11 +18,11 @@
   ],
   [
    "Commerce Department",
-   3
+   4
   ],
   [
    "Industry and Security Bureau",
-   3
+   4
   ],
   [
    "United States Sentencing Commission",
@@ -53,17 +53,28 @@
   "Notice": 5,
   "Presidential Document": 10,
   "Proposed Rule": 3,
-  "Rule": 16
+  "Rule": 17
  },
  "by_year": {
   "2024": 12,
   "2025": 18,
-  "2026": 4
+  "2026": 5
  },
  "complete": true,
  "first": "2024-07-05",
- "last": "2026-09-30",
+ "last": "2026-12-10",
  "latest": [
+  {
+   "a": [
+    "Commerce Department",
+    "Industry and Security Bureau"
+   ],
+   "d": "2026-12-10",
+   "k": "Rule",
+   "n": "2026-25027",
+   "t": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
+  },
   {
    "a": [
     "Treasury Department",
@@ -210,21 +221,21 @@
    "n": "2025-11991",
    "t": "Imposition of Special Measure Prohibiting Certain Transmittals of Funds Involving Vector Casa de Bolsa, S.A. de C.V.",
    "u": "https://www.federalregister.gov/documents/2025/06/30/2025-11991/imposition-of-special-measure-prohibiting-certain-transmittals-of-funds-involving-vector-casa-de"
-  },
-  {
-   "a": [
-    "Treasury Department",
-    "Financial Crimes Enforcement Network"
-   ],
-   "d": "2025-06-30",
-   "k": "Rule",
-   "n": "2025-11990",
-   "t": "Imposition of Special Measure Prohibiting Certain Transmittals of Funds Involving Intercam Banco S.A., Institución de Banca Multiple",
-   "u": "https://www.federalregister.gov/documents/2025/06/30/2025-11990/imposition-of-special-measure-prohibiting-certain-transmittals-of-funds-involving-intercam-banco-sa"
   }
  ],
  "law": "118-50",
  "rules": [
+  {
+   "a": [
+    "Commerce Department",
+    "Industry and Security Bureau"
+   ],
+   "d": "2026-12-10",
+   "k": "Rule",
+   "n": "2026-25027",
+   "t": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"
+  },
   {
    "a": [
     "Treasury Department",
@@ -375,20 +386,9 @@
    "n": "2024-23217",
    "t": "Reporting, Procedures and Penalties Regulations",
    "u": "https://www.federalregister.gov/documents/2024/10/08/2024-23217/reporting-procedures-and-penalties-regulations"
-  },
-  {
-   "a": [
-    "Treasury Department",
-    "Foreign Assets Control Office"
-   ],
-   "d": "2024-09-13",
-   "k": "Rule",
-   "n": "2024-20674",
-   "t": "Reporting, Procedures and Penalties",
-   "u": "https://www.federalregister.gov/documents/2024/09/13/2024-20674/reporting-procedures-and-penalties"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-50%22+%7C+%22Pub.+L.+118-50%22+%7C+%22P.L.+118-50%22&order=newest",
  "term": "\"Public Law 118-50\" | \"Pub. L. 118-50\" | \"P.L. 118-50\"",
- "total": 34
+ "total": 35
 }

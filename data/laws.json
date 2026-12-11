@@ -5,6 +5,37 @@
    "approved": "2026-12-02",
    "approved_from": "metadata",
    "bill": {
+    "label": "H.R. 7834",
+    "number": "7834",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7834"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-153",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ153",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ153/pdf/PLAW-119publ153.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ153/html/PLAW-119publ153.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ153.xml"
+   },
+   "number": 153,
+   "official_title": "To limit liability for certain entities storing child sexual abuse material for law enforcement agencies, and for other purposes.",
+   "parts": [],
+   "sections": 2,
+   "short_title": "Safe Cloud Storage Act",
+   "stat": "140 Stat. 1136",
+   "title": "Safe Cloud Storage Act",
+   "title_source": "law text",
+   "xml_bytes": 27803,
+   "xml_sha256": "9ac8513e9a005af18210ef797976c59ce2dbd1146309c213670add4d388ce10f"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-12-02",
+   "approved_from": "metadata",
+   "bill": {
     "label": "H.R. 2400",
     "number": "2400",
     "type": "hr",
@@ -24968,7 +24999,7 @@
  "sources": {
   "117": {
    "bytes": 9490614,
-   "checked_at": "2026-12-10T05:57:33Z",
+   "checked_at": "2026-12-11T00:02:38Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
    "modified": "09-Dec-2026 17:36",
@@ -24979,7 +25010,7 @@
   },
   "118": {
    "bytes": 5016235,
-   "checked_at": "2026-12-10T05:57:33Z",
+   "checked_at": "2026-12-11T00:02:38Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
    "modified": "27-Oct-2026 16:44",
@@ -24989,18 +25020,18 @@
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/118/public/PLAW-118-public.zip"
   },
   "119": {
-   "bytes": 3440033,
-   "checked_at": "2026-12-10T05:57:33Z",
-   "laws": 151,
+   "bytes": 3446282,
+   "checked_at": "2026-12-11T00:02:38Z",
+   "laws": 152,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
-   "modified": "09-Dec-2026 19:32",
-   "retrieved_at": "2026-12-09T22:24:05Z",
-   "sha256": "eb3d8cb4342404b3deb87888f50fc9a3e1b60409a1553db1acba4660d0b72a9f",
-   "stamp": "09-Dec-2026 19:32|3440033",
+   "modified": "10-Dec-2026 14:35",
+   "retrieved_at": "2026-12-11T00:02:38Z",
+   "sha256": "a8f35b41466f537df0a95ace67bfde70d58c1bb2610cc3193a66778ea1ff73e8",
+   "stamp": "10-Dec-2026 14:35|3446282",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
   }
  },
- "updated_at": "2026-12-09T22:24:05Z",
+ "updated_at": "2026-12-11T00:02:38Z",
  "window": {
   "congresses": [
    117,

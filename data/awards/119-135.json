@@ -1,11 +1,13 @@
 {
  "law": "119-135",
+ "partial": false,
  "period_start": "2026-10-22",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 119-135",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20119-135",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Reversionary Interest Conveyance Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Reversionary%20Interest%20Conveyance%20Act",
    "top": []
   }

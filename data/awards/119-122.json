@@ -1,11 +1,13 @@
 {
  "law": "119-122",
+ "partial": false,
  "period_start": "2026-10-15",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 119-122",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20119-122",
    "top": []
   }

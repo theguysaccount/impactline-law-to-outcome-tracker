@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Federal Communications Commission",
-   150
+   152
   ],
   [
    "Securities and Exchange Commission",
@@ -39,19 +39,39 @@
  ],
  "by_type": {
   "Notice": 2,
-  "Proposed Rule": 152,
+  "Proposed Rule": 154,
   "Rule": 3
  },
  "by_year": {
   "2023": 9,
   "2024": 54,
   "2025": 54,
-  "2026": 40
+  "2026": 42
  },
  "complete": true,
  "first": "2023-10-30",
- "last": "2026-11-23",
+ "last": "2026-12-10",
  "latest": [
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-10",
+   "k": "Proposed Rule",
+   "n": "2026-25072",
+   "t": "Television Broadcasting Services Knoxville, Tennessee",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25072/television-broadcasting-services-knoxville-tennessee"
+  },
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-10",
+   "k": "Proposed Rule",
+   "n": "2026-25064",
+   "t": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25064/satellite-spectrum-abundance-spectrum-abundance-for-weird-space-stuff"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -181,26 +201,6 @@
    "n": "2026-16317",
    "t": "Television Broadcasting Services St. George, Utah",
    "u": "https://www.federalregister.gov/documents/2026/08/11/2026-16317/television-broadcasting-services-st-george-utah"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-08-10",
-   "k": "Proposed Rule",
-   "n": "2026-16268",
-   "t": "Television Broadcasting Services Elko, Nevada",
-   "u": "https://www.federalregister.gov/documents/2026/08/10/2026-16268/television-broadcasting-services-elko-nevada"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-08-07",
-   "k": "Proposed Rule",
-   "n": "2026-16196",
-   "t": "Build America: Eliminating Barriers to Wireline Deployments",
-   "u": "https://www.federalregister.gov/documents/2026/08/07/2026-16196/build-america-eliminating-barriers-to-wireline-deployments"
   }
  ],
  "law": "118-9",
@@ -209,6 +209,26 @@
    "a": [
     "Federal Communications Commission"
    ],
+   "d": "2026-12-10",
+   "k": "Proposed Rule",
+   "n": "2026-25072",
+   "t": "Television Broadcasting Services Knoxville, Tennessee",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25072/television-broadcasting-services-knoxville-tennessee"
+  },
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-10",
+   "k": "Proposed Rule",
+   "n": "2026-25064",
+   "t": "Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25064/satellite-spectrum-abundance-spectrum-abundance-for-weird-space-stuff"
+  },
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
    "d": "2026-11-23",
    "k": "Proposed Rule",
    "n": "2026-23830",
@@ -334,29 +354,9 @@
    "n": "2026-16317",
    "t": "Television Broadcasting Services St. George, Utah",
    "u": "https://www.federalregister.gov/documents/2026/08/11/2026-16317/television-broadcasting-services-st-george-utah"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-08-10",
-   "k": "Proposed Rule",
-   "n": "2026-16268",
-   "t": "Television Broadcasting Services Elko, Nevada",
-   "u": "https://www.federalregister.gov/documents/2026/08/10/2026-16268/television-broadcasting-services-elko-nevada"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-08-07",
-   "k": "Proposed Rule",
-   "n": "2026-16196",
-   "t": "Build America: Eliminating Barriers to Wireline Deployments",
-   "u": "https://www.federalregister.gov/documents/2026/08/07/2026-16196/build-america-eliminating-barriers-to-wireline-deployments"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-9%22+%7C+%22Pub.+L.+118-9%22+%7C+%22P.L.+118-9%22&order=newest",
  "term": "\"Public Law 118-9\" | \"Pub. L. 118-9\" | \"P.L. 118-9\"",
- "total": 157
+ "total": 159
 }

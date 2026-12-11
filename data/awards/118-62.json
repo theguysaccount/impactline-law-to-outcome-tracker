@@ -1,11 +1,13 @@
 {
  "law": "118-62",
+ "partial": false,
  "period_start": "2024-05-13",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-62",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-62",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Prohibiting Russian Uranium Imports Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Prohibiting%20Russian%20Uranium%20Imports%20Act",
    "top": []
   }

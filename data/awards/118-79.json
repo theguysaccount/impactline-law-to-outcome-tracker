@@ -1,11 +1,13 @@
 {
  "law": "118-79",
+ "partial": false,
  "period_start": "2024-09-13",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-79",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-79",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Preventing the Financing of Illegal Synthetic Drugs Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Preventing%20the%20Financing%20of%20Illegal%20Synthetic%20Drugs%20Act",
    "top": []
   }

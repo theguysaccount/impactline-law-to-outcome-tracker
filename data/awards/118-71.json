@@ -1,11 +1,13 @@
 {
  "law": "118-71",
+ "partial": false,
  "period_start": "2024-07-25",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-71",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-71",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Federal Prison Oversight Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Federal%20Prison%20Oversight%20Act",
    "top": []
   }

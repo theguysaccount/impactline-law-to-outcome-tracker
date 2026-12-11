@@ -1,11 +1,13 @@
 {
  "law": "119-37",
+ "partial": false,
  "period_start": "2025-11-12",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 119-37",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20119-37",
    "top": []
   }

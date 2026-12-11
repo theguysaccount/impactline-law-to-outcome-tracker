@@ -1,11 +1,13 @@
 {
  "law": "119-39",
+ "partial": false,
  "period_start": "2025-11-25",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 119-39",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20119-39",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Internal Revenue Service Math and Taxpayer Help Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Internal%20Revenue%20Service%20Math%20and%20Taxpayer%20Help%20Act",
    "top": []
   }

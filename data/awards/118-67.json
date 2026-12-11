@@ -1,11 +1,13 @@
 {
  "law": "118-67",
+ "partial": false,
  "period_start": "2024-07-09",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 118-67",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20118-67",
    "top": []
   }

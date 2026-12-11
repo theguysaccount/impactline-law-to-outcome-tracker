@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Transportation Department",
-   426
+   427
   ],
   [
    "Federal Communications Commission",
@@ -34,15 +34,15 @@
   ],
   [
    "Office of the Secretary",
-   50
+   51
   ],
   [
    "Federal Motor Carrier Safety Administration",
-   43
+   44
   ],
   [
    "Interior Department",
-   41
+   42
   ],
   [
    "Education Department",
@@ -50,9 +50,9 @@
   ]
  ],
  "by_type": {
-  "Notice": 614,
+  "Notice": 615,
   "Presidential Document": 6,
-  "Proposed Rule": 136,
+  "Proposed Rule": 137,
   "Rule": 158
  },
  "by_year": {
@@ -61,12 +61,34 @@
   "2023": 234,
   "2024": 235,
   "2025": 93,
-  "2026": 110
+  "2026": 112
  },
  "complete": true,
  "first": "2021-11-29",
- "last": "2026-12-08",
+ "last": "2026-12-10",
  "latest": [
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Motor Carrier Safety Administration"
+   ],
+   "d": "2026-12-10",
+   "k": "Proposed Rule",
+   "n": "2026-25048",
+   "t": "Transparency in Property Broker Transactions",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25048/transparency-in-property-broker-transactions"
+  },
+  {
+   "a": [
+    "Interior Department",
+    "Office of the Secretary"
+   ],
+   "d": "2026-12-10",
+   "k": "Notice",
+   "n": "2026-25036",
+   "t": "Agency Information Collection Activities; Application Requirements for States, Tribes and the Interstate Oil and Gas Compact Commission To Apply for Orphaned Well Site Plugging, Remediation, and Restoration Funding Consideration, and Ongoing Reporting Requirements for Funding Recipients",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25036/agency-information-collection-activities-application-requirements-for-states-tribes-and-the"
+  },
   {
    "a": [
     "Appalachian Regional Commission"
@@ -204,32 +226,21 @@
    "n": "2026-20231",
    "t": "21st Century Energy Workforce Advisory Board",
    "u": "https://www.federalregister.gov/documents/2026/10/02/2026-20231/21st-century-energy-workforce-advisory-board"
-  },
-  {
-   "a": [
-    "Transportation Department",
-    "Federal Transit Administration"
-   ],
-   "d": "2026-10-01",
-   "k": "Notice",
-   "n": "2026-20179",
-   "t": "Notice of Availability of Proposed Policy Guidance for the Capital Investment Grants Program",
-   "u": "https://www.federalregister.gov/documents/2026/10/01/2026-20179/notice-of-availability-of-proposed-policy-guidance-for-the-capital-investment-grants-program"
-  },
-  {
-   "a": [
-    "Transportation Department",
-    "Office of the Secretary"
-   ],
-   "d": "2026-09-25",
-   "k": "Rule",
-   "n": "2026-19688",
-   "t": "Disadvantaged Business Enterprise and Airport Concession Disadvantaged Business Enterprise Program Revisions",
-   "u": "https://www.federalregister.gov/documents/2026/09/25/2026-19688/disadvantaged-business-enterprise-and-airport-concession-disadvantaged-business-enterprise-program"
   }
  ],
  "law": "117-58",
  "rules": [
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Motor Carrier Safety Administration"
+   ],
+   "d": "2026-12-10",
+   "k": "Proposed Rule",
+   "n": "2026-25048",
+   "t": "Transparency in Property Broker Transactions",
+   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25048/transparency-in-property-broker-transactions"
+  },
   {
    "a": [
     "Transportation Department",
@@ -381,20 +392,9 @@
    "n": "2026-13392",
    "t": "EB-5 Reform and Integrity Act of 2022; Ensuring the Integrity of the EB-5 Program; Automatic Revocation of Petitions for Immigrant Classification",
    "u": "https://www.federalregister.gov/documents/2026/07/02/2026-13392/eb-5-reform-and-integrity-act-of-2022-ensuring-the-integrity-of-the-eb-5-program-automatic"
-  },
-  {
-   "a": [
-    "Transportation Department",
-    "Federal Transit Administration"
-   ],
-   "d": "2026-06-26",
-   "k": "Proposed Rule",
-   "n": "2026-12919",
-   "t": "Bus Testing: Updates to Bus Testing Program Procedures and Policies, Clarifications, Technical Adjustments, and Other Program Updates",
-   "u": "https://www.federalregister.gov/documents/2026/06/26/2026-12919/bus-testing-updates-to-bus-testing-program-procedures-and-policies-clarifications-technical"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-58%22+%7C+%22Pub.+L.+117-58%22+%7C+%22P.L.+117-58%22&order=newest",
  "term": "\"Public Law 117-58\" | \"Pub. L. 117-58\" | \"P.L. 117-58\"",
- "total": 914
+ "total": 916
 }
