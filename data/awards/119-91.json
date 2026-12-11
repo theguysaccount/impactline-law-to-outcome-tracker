@@ -1,11 +1,13 @@
 {
  "law": "119-91",
+ "partial": false,
  "period_start": "2026-05-19",
  "phrases": [
   {
    "counts": {},
    "match": "citation",
    "phrase": "Public Law 119-91",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20119-91",
    "top": []
   },
@@ -13,6 +15,7 @@
    "counts": {},
    "match": "name",
    "phrase": "Sloan Canyon Conservation and Lateral Pipeline Act",
+   "returned": {},
    "search_url": "https://www.usaspending.gov/search/?keyword=Sloan%20Canyon%20Conservation%20and%20Lateral%20Pipeline%20Act",
    "top": []
   }

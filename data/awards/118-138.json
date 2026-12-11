@@ -13,7 +13,7 @@
   },
   {
    "counts": {
-    "grants": 4
+    "grants": 3
    },
    "match": "name",
    "phrase": "Coastal Habitat Conservation Act",
@@ -44,16 +44,6 @@
     },
     {
      "agency": "Department of the Interior",
-     "amount": 50000.0,
-     "description": "THIS PROJECT WILL USE NOVEL TECHNOLOGY TO IMPLEMENT A STUDY ON MONARCH MOVEMENT AND MIGRATION. THE GOAL IS TO DEEPEN THE UNDERSTANDING OF MONARCH BUTTERFLY USE OF OVERWINTERING HABITAT USING RADIO TELEMETRY TAG TECHNOLOGY. MONARCHS WILL BE ",
-     "id": "F25AC01988",
-     "kind": "grants",
-     "outlays": null,
-     "recipient": "ALTHOUSE & MEADE, INC",
-     "url": "https://www.usaspending.gov/award/ASST_NON_F25AC01988_014"
-    },
-    {
-     "agency": "Department of the Interior",
      "amount": 35000.0,
      "description": "THE PROJECT WILL TAKE PLACE AT A MONARCH BUTTERFLY OVERWINTERING GROVE IN LOS ANGELES COUNTY, CALIFORNIA. THE MONARCH BUTTERFLY OVERWINTERING SITE IS DEGRADED AND WAS FURTHER IMPACTED BY THE 2025 PALISADES FIRE WHICH BURNED EUCALYPTUS TREES",
      "id": "F25AC02525",
@@ -65,5 +55,5 @@
    ]
   }
  ],
- "total": 4
+ "total": 3
 }

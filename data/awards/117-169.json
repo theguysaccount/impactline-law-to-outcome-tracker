@@ -6,7 +6,7 @@
   {
    "counts": {
     "direct_payments": 215,
-    "grants": 78
+    "grants": 77
    },
    "match": "citation",
    "phrase": "Public Law 117-169",
@@ -92,7 +92,7 @@
    "returned": {
     "contracts": 93,
     "direct_payments": 42165,
-    "grants": 1707,
+    "grants": 1708,
     "idvs": 1,
     "other": 11
    },
@@ -161,5 +161,5 @@
    ]
   }
  ],
- "total": 1394
+ "total": 1393
 }
