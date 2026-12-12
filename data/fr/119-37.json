@@ -21,15 +21,19 @@
    4
   ],
   [
-   "Justice Department",
+   "Homeland Security Department",
    3
   ],
   [
    "Labor Department",
-   2
+   3
   ],
   [
-   "Homeland Security Department",
+   "Justice Department",
+   3
+  ],
+  [
+   "Employment and Training Administration",
    2
   ],
   [
@@ -43,26 +47,34 @@
   [
    "Food and Nutrition Administration",
    1
-  ],
-  [
-   "Social Security Administration",
-   1
   ]
  ],
  "by_type": {
   "Notice": 12,
   "Presidential Document": 1,
   "Proposed Rule": 6,
-  "Rule": 9
+  "Rule": 10
  },
  "by_year": {
   "2025": 2,
-  "2026": 26
+  "2026": 27
  },
  "complete": true,
  "first": "2025-12-23",
- "last": "2026-11-09",
+ "last": "2026-12-11",
  "latest": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -214,21 +226,22 @@
    "n": "2026-10880",
    "t": "Poultry Grower Payment Systems and Capital Improvement Systems; Delay of Effective Date",
    "u": "https://www.federalregister.gov/documents/2026/06/01/2026-10880/poultry-grower-payment-systems-and-capital-improvement-systems-delay-of-effective-date"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Food and Drug Administration"
-   ],
-   "d": "2026-05-28",
-   "k": "Notice",
-   "n": "2026-10603",
-   "t": "Challenges and Solutions in Lot-Level Food Traceability; Public Meeting and Request for Comments",
-   "u": "https://www.federalregister.gov/documents/2026/05/28/2026-10603/challenges-and-solutions-in-lot-level-food-traceability-public-meeting-and-request-for-comments"
   }
  ],
  "law": "119-37",
  "rules": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -382,21 +395,9 @@
    "n": "2026-03985",
    "t": "Reauthorization of Dairy Forward Pricing Program",
    "u": "https://www.federalregister.gov/documents/2026/02/27/2026-03985/reauthorization-of-dairy-forward-pricing-program"
-  },
-  {
-   "a": [
-    "Homeland Security Department",
-    "Labor Department",
-    "Employment and Training Administration"
-   ],
-   "d": "2026-02-03",
-   "k": "Rule",
-   "n": "2026-02131",
-   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2026 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
-   "u": "https://www.federalregister.gov/documents/2026/02/03/2026-02131/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2026-numerical-limitation-for-the"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-37%22+%7C+%22Pub.+L.+119-37%22+%7C+%22P.L.+119-37%22&order=newest",
  "term": "\"Public Law 119-37\" | \"Pub. L. 119-37\" | \"P.L. 119-37\"",
- "total": 28
+ "total": 29
 }

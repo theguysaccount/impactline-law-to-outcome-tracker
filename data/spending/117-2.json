@@ -238,7 +238,7 @@
    "description": "NCI OPERATIONAL TASK ORDER",
    "id": "75N91020F00003",
    "kind": "contracts",
-   "outlays": 1313701746.05,
+   "outlays": 1314728245.59,
    "recipient": "LEIDOS BIOMEDICAL RESEARCH INC",
    "url": "https://www.usaspending.gov/award/CONT_AWD_75N91020F00003_7529_75N91019D00024_7529"
   },
@@ -299,7 +299,7 @@
   {
    "listing": "93.575",
    "name": "Child Care and Development Block Grant",
-   "obligations": 38978479824.76
+   "obligations": 38920047804.36
   },
   {
    "listing": "59.078",
@@ -309,7 +309,7 @@
   {
    "listing": "20.507",
    "name": "Federal Transit Formula Grants",
-   "obligations": 28287538623.54
+   "obligations": 28287538378.54
   },
   {
    "listing": "93.498",
@@ -344,7 +344,7 @@
   {
    "listing": "20.106",
    "name": "Airport Improvement Program, Infrastructure Investment and Jobs Act Programs, and COVID-19 Airports Programs",
-   "obligations": 11409225224.21
+   "obligations": 11408409444.78
   }
  ],
  "shared_codes": [

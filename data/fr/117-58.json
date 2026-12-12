@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Transportation Department",
-   427
+   428
   ],
   [
    "Federal Communications Commission",
@@ -26,7 +26,7 @@
   ],
   [
    "Federal Railroad Administration",
-   57
+   58
   ],
   [
    "Agriculture Department",
@@ -52,7 +52,7 @@
  "by_type": {
   "Notice": 615,
   "Presidential Document": 6,
-  "Proposed Rule": 137,
+  "Proposed Rule": 138,
   "Rule": 158
  },
  "by_year": {
@@ -61,12 +61,23 @@
   "2023": 234,
   "2024": 235,
   "2025": 93,
-  "2026": 112
+  "2026": 113
  },
  "complete": true,
  "first": "2021-11-29",
- "last": "2026-12-10",
+ "last": "2026-12-11",
  "latest": [
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Railroad Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Proposed Rule",
+   "n": "2026-25228",
+   "t": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25228/litigation-protections-for-system-safety-program-ssp-and-risk-reduction-program-rrp-information"
+  },
   {
    "a": [
     "Transportation Department",
@@ -216,20 +227,21 @@
    "n": "2026-20358",
    "t": "Notice of Buy America Waiver for North County Transit District DMU Replacement Parts",
    "u": "https://www.federalregister.gov/documents/2026/10/05/2026-20358/notice-of-buy-america-waiver-for-north-county-transit-district-dmu-replacement-parts"
-  },
-  {
-   "a": [
-    "Energy Department"
-   ],
-   "d": "2026-10-02",
-   "k": "Notice",
-   "n": "2026-20231",
-   "t": "21st Century Energy Workforce Advisory Board",
-   "u": "https://www.federalregister.gov/documents/2026/10/02/2026-20231/21st-century-energy-workforce-advisory-board"
   }
  ],
  "law": "117-58",
  "rules": [
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Railroad Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Proposed Rule",
+   "n": "2026-25228",
+   "t": "Litigation Protections for System Safety Program (SSP) and Risk Reduction Program (RRP) Information",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25228/litigation-protections-for-system-safety-program-ssp-and-risk-reduction-program-rrp-information"
+  },
   {
    "a": [
     "Transportation Department",
@@ -382,19 +394,9 @@
    "n": "2026-13656",
    "t": "Medicare Program: Hospital Outpatient Prospective Payment and Ambulatory Surgical Center Payment Systems; and Quality Reporting Programs; Including the Hospital Outpatient Quality Reporting Program and Ambulatory Surgical Center Quality Program; Request for Information on Strengthening the Standardi",
    "u": "https://www.federalregister.gov/documents/2026/07/07/2026-13656/medicare-program-hospital-outpatient-prospective-payment-and-ambulatory-surgical-center-payment"
-  },
-  {
-   "a": [
-    "Homeland Security Department"
-   ],
-   "d": "2026-07-02",
-   "k": "Proposed Rule",
-   "n": "2026-13392",
-   "t": "EB-5 Reform and Integrity Act of 2022; Ensuring the Integrity of the EB-5 Program; Automatic Revocation of Petitions for Immigrant Classification",
-   "u": "https://www.federalregister.gov/documents/2026/07/02/2026-13392/eb-5-reform-and-integrity-act-of-2022-ensuring-the-integrity-of-the-eb-5-program-automatic"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-58%22+%7C+%22Pub.+L.+117-58%22+%7C+%22P.L.+117-58%22&order=newest",
  "term": "\"Public Law 117-58\" | \"Pub. L. 117-58\" | \"P.L. 117-58\"",
- "total": 916
+ "total": 917
 }

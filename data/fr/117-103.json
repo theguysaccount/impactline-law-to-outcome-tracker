@@ -10,7 +10,7 @@
   ],
   [
    "Homeland Security Department",
-   31
+   32
   ],
   [
    "Centers for Medicare & Medicaid Services",
@@ -30,7 +30,7 @@
   ],
   [
    "Labor Department",
-   14
+   15
   ],
   [
    "Food and Drug Administration",
@@ -41,31 +41,43 @@
    11
   ],
   [
-   "Office of the Secretary",
+   "Employment and Training Administration",
    9
   ],
   [
-   "Employment and Training Administration",
-   8
+   "Office of the Secretary",
+   9
   ]
  ],
  "by_type": {
   "Notice": 135,
   "Presidential Document": 3,
   "Proposed Rule": 55,
-  "Rule": 55
+  "Rule": 56
  },
  "by_year": {
   "2022": 91,
   "2023": 69,
   "2024": 46,
   "2025": 19,
-  "2026": 23
+  "2026": 24
  },
  "complete": true,
  "first": "2022-04-06",
- "last": "2026-12-04",
+ "last": "2026-12-11",
  "latest": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -216,21 +228,22 @@
    "n": "2026-10817",
    "t": "Regulation for Federal Financial Assistance",
    "u": "https://www.federalregister.gov/documents/2026/05/29/2026-10817/regulation-for-federal-financial-assistance"
-  },
-  {
-   "a": [
-    "Justice Department",
-    "Alcohol, Tobacco, Firearms, and Explosives Bureau"
-   ],
-   "d": "2026-05-08",
-   "k": "Proposed Rule",
-   "n": "2026-09182",
-   "t": "Revising Firearms Transaction Record, “Form 4473”",
-   "u": "https://www.federalregister.gov/documents/2026/05/08/2026-09182/revising-firearms-transaction-record-form-4473"
   }
  ],
  "law": "117-103",
  "rules": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -383,21 +396,9 @@
    "n": "2026-03065",
    "t": "Federal Acquisition Regulation: Prohibition on Certain Semiconductor Products and Services",
    "u": "https://www.federalregister.gov/documents/2026/02/17/2026-03065/federal-acquisition-regulation-prohibition-on-certain-semiconductor-products-and-services"
-  },
-  {
-   "a": [
-    "Homeland Security Department",
-    "Labor Department",
-    "Employment and Training Administration"
-   ],
-   "d": "2026-02-03",
-   "k": "Rule",
-   "n": "2026-02131",
-   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2026 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
-   "u": "https://www.federalregister.gov/documents/2026/02/03/2026-02131/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2026-numerical-limitation-for-the"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-103%22+%7C+%22Pub.+L.+117-103%22+%7C+%22P.L.+117-103%22&order=newest",
  "term": "\"Public Law 117-103\" | \"Pub. L. 117-103\" | \"P.L. 117-103\"",
- "total": 248
+ "total": 249
 }

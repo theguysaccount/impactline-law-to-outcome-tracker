@@ -6,27 +6,27 @@
   ],
   [
    "Health and Human Services Department",
-   18
+   19
   ],
   [
    "Labor Department",
-   15
+   16
   ],
   [
    "State Department",
    11
   ],
   [
-   "Health Resources and Services Administration",
+   "Homeland Security Department",
    9
   ],
   [
-   "Homeland Security Department",
-   8
+   "Employment and Training Administration",
+   9
   ],
   [
-   "Employment and Training Administration",
-   8
+   "Health Resources and Services Administration",
+   9
   ],
   [
    "Agriculture Department",
@@ -41,11 +41,11 @@
    4
   ],
   [
-   "Rural Housing Service",
+   "Children and Families Administration",
    3
   ],
   [
-   "Personnel Management Office",
+   "Rural Housing Service",
    3
   ]
  ],
@@ -53,17 +53,40 @@
   "Notice": 61,
   "Presidential Document": 4,
   "Proposed Rule": 13,
-  "Rule": 17
+  "Rule": 19
  },
  "by_year": {
   "2024": 62,
   "2025": 22,
-  "2026": 11
+  "2026": 13
  },
  "complete": true,
  "first": "2024-04-02",
- "last": "2026-09-18",
+ "last": "2026-12-11",
  "latest": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
+  {
+   "a": [
+    "Health and Human Services Department",
+    "Children and Families Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25172",
+   "t": "Reducing Federal Burden for Head Start Programs",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -201,30 +224,33 @@
    "n": "2025-18336",
    "t": "Semiannual Agenda of Regulations",
    "u": "https://www.federalregister.gov/documents/2025/09/22/2025-18336/semiannual-agenda-of-regulations"
-  },
-  {
-   "a": [
-    "Executive Office of the President"
-   ],
-   "d": "2025-09-10",
-   "k": "Presidential Document",
-   "n": "2025-17509",
-   "t": "Strengthening Efforts To Protect U.S. Nationals From Wrongful Detention Abroad",
-   "u": "https://www.federalregister.gov/documents/2025/09/10/2025-17509/strengthening-efforts-to-protect-us-nationals-from-wrongful-detention-abroad"
-  },
-  {
-   "a": [
-    "Millennium Challenge Corporation"
-   ],
-   "d": "2025-09-03",
-   "k": "Notice",
-   "n": "2025-16827",
-   "t": "Millennium Challenge Corporation Candidate Country Report for Fiscal Year 2026",
-   "u": "https://www.federalregister.gov/documents/2025/09/03/2025-16827/millennium-challenge-corporation-candidate-country-report-for-fiscal-year-2026"
   }
  ],
  "law": "118-47",
  "rules": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
+  {
+   "a": [
+    "Health and Human Services Department",
+    "Children and Families Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25172",
+   "t": "Reducing Federal Burden for Head Start Programs",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -361,30 +387,9 @@
    "n": "2024-26909",
    "t": "Increase Flexibility for Tribes in Child Care and Development Fund (CCDF) Eligibility",
    "u": "https://www.federalregister.gov/documents/2024/11/18/2024-26909/increase-flexibility-for-tribes-in-child-care-and-development-fund-ccdf-eligibility"
-  },
-  {
-   "a": [
-    "Labor Department",
-    "Employment and Training Administration"
-   ],
-   "d": "2024-11-18",
-   "k": "Proposed Rule",
-   "n": "2024-26481",
-   "t": "Employer-Provided Survey Wage Methodology for the Temporary Non-Agricultural Employment H-2B Program",
-   "u": "https://www.federalregister.gov/documents/2024/11/18/2024-26481/employer-provided-survey-wage-methodology-for-the-temporary-non-agricultural-employment-h-2b-program"
-  },
-  {
-   "a": [
-    "Energy Department"
-   ],
-   "d": "2024-11-13",
-   "k": "Rule",
-   "n": "2024-23817",
-   "t": "Department of Energy Acquisition Regulation (DEAR)",
-   "u": "https://www.federalregister.gov/documents/2024/11/13/2024-23817/department-of-energy-acquisition-regulation-dear"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-47%22+%7C+%22Pub.+L.+118-47%22+%7C+%22P.L.+118-47%22&order=newest",
  "term": "\"Public Law 118-47\" | \"Pub. L. 118-47\" | \"P.L. 118-47\"",
- "total": 95
+ "total": 97
 }

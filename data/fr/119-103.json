@@ -1,20 +1,45 @@
 {
  "agencies": [
   [
+   "Homeland Security Department",
+   1
+  ],
+  [
+   "Labor Department",
+   1
+  ],
+  [
+   "Employment and Training Administration",
+   1
+  ],
+  [
    "Committee for the Implementation of Textile Agreements",
    1
   ]
  ],
  "by_type": {
-  "Notice": 1
+  "Notice": 1,
+  "Rule": 1
  },
  "by_year": {
-  "2026": 1
+  "2026": 2
  },
  "complete": true,
  "first": "2026-09-18",
- "last": "2026-09-18",
+ "last": "2026-12-11",
  "latest": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Committee for the Implementation of Textile Agreements"
@@ -27,8 +52,21 @@
   }
  ],
  "law": "119-103",
- "rules": [],
+ "rules": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  }
+ ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-103%22+%7C+%22Pub.+L.+119-103%22+%7C+%22P.L.+119-103%22&order=newest",
  "term": "\"Public Law 119-103\" | \"Pub. L. 119-103\" | \"P.L. 119-103\"",
- "total": 1
+ "total": 2
 }

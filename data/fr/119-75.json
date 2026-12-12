@@ -25,6 +25,10 @@
    6
   ],
   [
+   "Labor Department",
+   4
+  ],
+  [
    "State Department",
    4
   ],
@@ -33,19 +37,15 @@
    3
   ],
   [
-   "Labor Department",
-   3
+   "Homeland Security Department",
+   2
+  ],
+  [
+   "Employment and Training Administration",
+   2
   ],
   [
    "Trade Representative, Office of United States",
-   2
-  ],
-  [
-   "United States Sentencing Commission",
-   2
-  ],
-  [
-   "Committee for the Implementation of Textile Agreements",
    2
   ]
  ],
@@ -53,15 +53,27 @@
   "Notice": 43,
   "Presidential Document": 1,
   "Proposed Rule": 13,
-  "Rule": 7
+  "Rule": 8
  },
  "by_year": {
-  "2026": 64
+  "2026": 65
  },
  "complete": true,
  "first": "2026-02-12",
- "last": "2026-12-04",
+ "last": "2026-12-11",
  "latest": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Trade Representative, Office of United States"
@@ -208,21 +220,22 @@
    "n": "2026-20821",
    "t": "Fiscal Year List of Requests From States or Tribes for a Small Business Administration Disaster Declaration",
    "u": "https://www.federalregister.gov/documents/2026/10/13/2026-20821/fiscal-year-list-of-requests-from-states-or-tribes-for-a-small-business-administration-disaster"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Health Resources and Services Administration"
-   ],
-   "d": "2026-09-29",
-   "k": "Notice",
-   "n": "2026-19911",
-   "t": "Modification of Living Organ Donation Reimbursement Program Eligibility Guidelines in Response To Honor Our Living Donors Act",
-   "u": "https://www.federalregister.gov/documents/2026/09/29/2026-19911/modification-of-living-organ-donation-reimbursement-program-eligibility-guidelines-in-response-to"
   }
  ],
  "law": "119-75",
  "rules": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -375,20 +388,9 @@
    "n": "2026-13656",
    "t": "Medicare Program: Hospital Outpatient Prospective Payment and Ambulatory Surgical Center Payment Systems; and Quality Reporting Programs; Including the Hospital Outpatient Quality Reporting Program and Ambulatory Surgical Center Quality Program; Request for Information on Strengthening the Standardi",
    "u": "https://www.federalregister.gov/documents/2026/07/07/2026-13656/medicare-program-hospital-outpatient-prospective-payment-and-ambulatory-surgical-center-payment"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Medicare & Medicaid Services"
-   ],
-   "d": "2026-07-06",
-   "k": "Proposed Rule",
-   "n": "2026-13602",
-   "t": "Calendar Year 2027 Home Health Prospective Payment System (HH PPS) Rate Update; Requirements for the HH Quality Reporting Program and the Expanded HH Value-Based Purchasing Model; Medicare Provider Enrollment, Durable Medical Equipment (DME), and DME, Prosthetics, Orthotics, and Supplies (DMEPOS) Po",
-   "u": "https://www.federalregister.gov/documents/2026/07/06/2026-13602/calendar-year-2027-home-health-prospective-payment-system-hh-pps-rate-update-requirements-for-the-hh"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-75%22+%7C+%22Pub.+L.+119-75%22+%7C+%22P.L.+119-75%22&order=newest",
  "term": "\"Public Law 119-75\" | \"Pub. L. 119-75\" | \"P.L. 119-75\"",
- "total": 64
+ "total": 65
 }

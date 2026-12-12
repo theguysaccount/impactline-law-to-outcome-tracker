@@ -22,7 +22,7 @@
   ],
   [
    "Homeland Security Department",
-   29
+   30
   ],
   [
    "Centers for Medicare & Medicaid Services",
@@ -50,18 +50,29 @@
   ]
  ],
  "by_type": {
-  "Notice": 125,
+  "Notice": 126,
   "Proposed Rule": 63,
   "Rule": 62
  },
  "by_year": {
   "2025": 49,
-  "2026": 201
+  "2026": 202
  },
  "complete": true,
  "first": "2025-07-22",
- "last": "2026-12-10",
+ "last": "2026-12-11",
  "latest": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "U.S. Citizenship and Immigration Services"
+   ],
+   "d": "2026-12-11",
+   "k": "Notice",
+   "n": "2026-25224",
+   "t": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans"
+  },
   {
    "a": [
     "Energy Department",
@@ -213,16 +224,6 @@
    "n": "2026-22615",
    "t": "Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions",
    "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22615/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-10-29",
-   "k": "Rule",
-   "n": "2026-22037",
-   "t": "Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band",
-   "u": "https://www.federalregister.gov/documents/2026/10/29/2026-22037/upper-c-band-398-42-ghz-expanding-flexible-use-of-the-37-to-42-ghz-band"
   }
  ],
  "law": "119-21",
@@ -391,5 +392,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-21%22+%7C+%22Pub.+L.+119-21%22+%7C+%22P.L.+119-21%22&order=newest",
  "term": "\"Public Law 119-21\" | \"Pub. L. 119-21\" | \"P.L. 119-21\"",
- "total": 250
+ "total": 251
 }

@@ -25,12 +25,12 @@
    29
   ],
   [
-   "Education Department",
+   "Labor Department",
    28
   ],
   [
-   "Labor Department",
-   27
+   "Education Department",
+   28
   ],
   [
    "Office of the Secretary",
@@ -42,7 +42,7 @@
   ],
   [
    "Homeland Security Department",
-   20
+   21
   ],
   [
    "Transportation Department",
@@ -53,18 +53,30 @@
   "Notice": 284,
   "Presidential Document": 6,
   "Proposed Rule": 108,
-  "Rule": 136
+  "Rule": 137
  },
  "by_year": {
   "2023": 214,
   "2024": 163,
   "2025": 76,
-  "2026": 81
+  "2026": 82
  },
  "complete": true,
  "first": "2023-01-11",
- "last": "2026-12-04",
+ "last": "2026-12-11",
  "latest": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -217,21 +229,22 @@
    "n": "2026-19349",
    "t": "Nonclinical Testing Terminology",
    "u": "https://www.federalregister.gov/documents/2026/09/22/2026-19349/nonclinical-testing-terminology"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Disease Control and Prevention"
-   ],
-   "d": "2026-09-15",
-   "k": "Notice",
-   "n": "2026-18901",
-   "t": "World Trade Center Health Program; Petition 048a-Peripheral Artery Disease; Finding of Insufficient Evidence",
-   "u": "https://www.federalregister.gov/documents/2026/09/15/2026-18901/world-trade-center-health-program-petition-048a-peripheral-artery-disease-finding-of-insufficient"
   }
  ],
  "law": "117-328",
  "rules": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -385,20 +398,9 @@
    "n": "2026-16728",
    "t": "Gastroenterology-Urology Devices; Reclassification of Diagnostic Endoscopic Light Source Systems To Be Renamed Cystoscopic Systems Intended as an Aid for Detection of Bladder Cancer",
    "u": "https://www.federalregister.gov/documents/2026/08/17/2026-16728/gastroenterology-urology-devices-reclassification-of-diagnostic-endoscopic-light-source-systems-to"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Food and Drug Administration"
-   ],
-   "d": "2026-08-10",
-   "k": "Proposed Rule",
-   "n": "2026-16209",
-   "t": "Radiology Devices; Reclassification of Digital Breast Tomosynthesis System",
-   "u": "https://www.federalregister.gov/documents/2026/08/10/2026-16209/radiology-devices-reclassification-of-digital-breast-tomosynthesis-system"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-328%22+%7C+%22Pub.+L.+117-328%22+%7C+%22P.L.+117-328%22&order=newest",
  "term": "\"Public Law 117-328\" | \"Pub. L. 117-328\" | \"P.L. 117-328\"",
- "total": 534
+ "total": 535
 }

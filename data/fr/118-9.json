@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Federal Communications Commission",
-   152
+   153
   ],
   [
    "Securities and Exchange Commission",
@@ -39,19 +39,29 @@
  ],
  "by_type": {
   "Notice": 2,
-  "Proposed Rule": 154,
+  "Proposed Rule": 155,
   "Rule": 3
  },
  "by_year": {
   "2023": 9,
   "2024": 54,
   "2025": 54,
-  "2026": 42
+  "2026": 43
  },
  "complete": true,
  "first": "2023-10-30",
- "last": "2026-12-10",
+ "last": "2026-12-11",
  "latest": [
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-11",
+   "k": "Proposed Rule",
+   "n": "2026-25281",
+   "t": "Eliminating Accessibility Barriers",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25281/eliminating-accessibility-barriers"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -191,16 +201,6 @@
    "n": "2026-16590",
    "t": "FCC To Review E-Rate Program To Ensure Congress's Vision",
    "u": "https://www.federalregister.gov/documents/2026/08/14/2026-16590/fcc-to-review-e-rate-program-to-ensure-congresss-vision"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-08-11",
-   "k": "Proposed Rule",
-   "n": "2026-16317",
-   "t": "Television Broadcasting Services St. George, Utah",
-   "u": "https://www.federalregister.gov/documents/2026/08/11/2026-16317/television-broadcasting-services-st-george-utah"
   }
  ],
  "law": "118-9",
@@ -209,6 +209,16 @@
    "a": [
     "Federal Communications Commission"
    ],
+   "d": "2026-12-11",
+   "k": "Proposed Rule",
+   "n": "2026-25281",
+   "t": "Eliminating Accessibility Barriers",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25281/eliminating-accessibility-barriers"
+  },
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
    "d": "2026-12-10",
    "k": "Proposed Rule",
    "n": "2026-25072",
@@ -344,19 +354,9 @@
    "n": "2026-16590",
    "t": "FCC To Review E-Rate Program To Ensure Congress's Vision",
    "u": "https://www.federalregister.gov/documents/2026/08/14/2026-16590/fcc-to-review-e-rate-program-to-ensure-congresss-vision"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-08-11",
-   "k": "Proposed Rule",
-   "n": "2026-16317",
-   "t": "Television Broadcasting Services St. George, Utah",
-   "u": "https://www.federalregister.gov/documents/2026/08/11/2026-16317/television-broadcasting-services-st-george-utah"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-9%22+%7C+%22Pub.+L.+118-9%22+%7C+%22P.L.+118-9%22&order=newest",
  "term": "\"Public Law 118-9\" | \"Pub. L. 118-9\" | \"P.L. 118-9\"",
- "total": 159
+ "total": 160
 }

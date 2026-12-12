@@ -9,24 +9,24 @@
    21
   ],
   [
+   "Homeland Security Department",
+   16
+  ],
+  [
    "Farm Service Agency",
    16
   ],
   [
-   "Homeland Security Department",
-   15
+   "Labor Department",
+   7
+  ],
+  [
+   "Employment and Training Administration",
+   7
   ],
   [
    "Health and Human Services Department",
    7
-  ],
-  [
-   "Labor Department",
-   6
-  ],
-  [
-   "Employment and Training Administration",
-   6
   ],
   [
    "Children and Families Administration",
@@ -52,19 +52,31 @@
  "by_type": {
   "Notice": 39,
   "Proposed Rule": 6,
-  "Rule": 24
+  "Rule": 25
  },
  "by_year": {
   "2022": 24,
   "2023": 17,
   "2024": 6,
   "2025": 13,
-  "2026": 9
+  "2026": 10
  },
  "complete": true,
  "first": "2022-01-26",
- "last": "2026-11-20",
+ "last": "2026-12-11",
  "latest": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Housing and Urban Development Department"
@@ -213,20 +225,22 @@
    "n": "2025-17742",
    "t": "Emergency Livestock Relief Programs",
    "u": "https://www.federalregister.gov/documents/2025/09/15/2025-17742/emergency-livestock-relief-programs"
-  },
-  {
-   "a": [
-    "Housing and Urban Development Department"
-   ],
-   "d": "2025-08-05",
-   "k": "Notice",
-   "n": "2025-14742",
-   "t": "Waivers and Alternative Requirements for Community Development Block Grant Disaster Recovery (CDBG-DR) and Community Development Block Grant Mitigation (CDBG-MIT) Grantees",
-   "u": "https://www.federalregister.gov/documents/2025/08/05/2025-14742/waivers-and-alternative-requirements-for-community-development-block-grant-disaster-recovery-cdbg-dr"
   }
  ],
  "law": "117-43",
  "rules": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Agriculture Department",
@@ -383,19 +397,9 @@
    "n": "2024-09661",
    "t": "Clarifying the Eligibility of Deferred Action for Childhood Arrivals (DACA) Recipients and Certain Other Noncitizens for a Qualified Health Plan through an Exchange, Advance Payments of the Premium Tax Credit, Cost-Sharing Reductions, and a Basic Health Program",
    "u": "https://www.federalregister.gov/documents/2024/05/08/2024-09661/clarifying-the-eligibility-of-deferred-action-for-childhood-arrivals-daca-recipients-and-certain"
-  },
-  {
-   "a": [
-    "Homeland Security Department"
-   ],
-   "d": "2024-01-31",
-   "k": "Rule",
-   "n": "2024-01427",
-   "t": "U.S. Citizenship and Immigration Services Fee Schedule and Changes to Certain Other Immigration Benefit Request Requirements",
-   "u": "https://www.federalregister.gov/documents/2024/01/31/2024-01427/us-citizenship-and-immigration-services-fee-schedule-and-changes-to-certain-other-immigration"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-43%22+%7C+%22Pub.+L.+117-43%22+%7C+%22P.L.+117-43%22&order=newest",
  "term": "\"Public Law 117-43\" | \"Pub. L. 117-43\" | \"P.L. 117-43\"",
- "total": 69
+ "total": 70
 }
