@@ -6,11 +6,11 @@
   ],
   [
    "Securities and Exchange Commission",
-   7
+   8
   ],
   [
    "Federal Deposit Insurance Corporation",
-   6
+   8
   ],
   [
    "Financial Crimes Enforcement Network",
@@ -46,18 +46,48 @@
   ]
  ],
  "by_type": {
-  "Notice": 7,
-  "Proposed Rule": 18,
-  "Rule": 4
+  "Notice": 8,
+  "Proposed Rule": 19,
+  "Rule": 5
  },
  "by_year": {
   "2025": 3,
-  "2026": 26
+  "2026": 29
  },
  "complete": true,
  "first": "2025-08-18",
- "last": "2026-11-27",
+ "last": "2026-12-14",
  "latest": [
+  {
+   "a": [
+    "Securities and Exchange Commission"
+   ],
+   "d": "2026-12-14",
+   "k": "Proposed Rule",
+   "n": "2026-25395",
+   "t": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap"
+  },
+  {
+   "a": [
+    "Federal Deposit Insurance Corporation"
+   ],
+   "d": "2026-12-14",
+   "k": "Notice",
+   "n": "2026-25362",
+   "t": "Reporting Forms and Instructions Associated with Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25362/reporting-forms-and-instructions-associated-with-requirements-and-standards-for-fdic-supervised"
+  },
+  {
+   "a": [
+    "Federal Deposit Insurance Corporation"
+   ],
+   "d": "2026-12-14",
+   "k": "Rule",
+   "n": "2026-25361",
+   "t": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured"
+  },
   {
    "a": [
     "Federal Deposit Insurance Corporation"
@@ -179,41 +209,30 @@
    "n": "2026-16796",
    "t": "GENIUS Act Regulations on Payment Stablecoin Issuance, Offer, and Sale",
    "u": "https://www.federalregister.gov/documents/2026/08/18/2026-16796/genius-act-regulations-on-payment-stablecoin-issuance-offer-and-sale"
-  },
-  {
-   "a": [
-    "Regulatory Information Service Center"
-   ],
-   "d": "2026-08-14",
-   "k": "Notice",
-   "n": "2026-16603",
-   "t": "Introduction to the Unified Agenda of Federal Regulatory and Deregulatory Actions-2026",
-   "u": "https://www.federalregister.gov/documents/2026/08/14/2026-16603/introduction-to-the-unified-agenda-of-federal-regulatory-and-deregulatory-actions-2026"
-  },
-  {
-   "a": [
-    "Federal Reserve System"
-   ],
-   "d": "2026-07-09",
-   "k": "Proposed Rule",
-   "n": "2026-13919",
-   "t": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
-   "u": "https://www.federalregister.gov/documents/2026/07/09/2026-13919/anti-money-laundering-and-countering-the-financing-of-terrorism-programs"
-  },
-  {
-   "a": [
-    "Treasury Department",
-    "Financial Crimes Enforcement Network"
-   ],
-   "d": "2026-06-22",
-   "k": "Proposed Rule",
-   "n": "2026-12460",
-   "t": "Permitted Payment Stablecoin Issuer Customer Identification Program",
-   "u": "https://www.federalregister.gov/documents/2026/06/22/2026-12460/permitted-payment-stablecoin-issuer-customer-identification-program"
   }
  ],
  "law": "119-27",
  "rules": [
+  {
+   "a": [
+    "Securities and Exchange Commission"
+   ],
+   "d": "2026-12-14",
+   "k": "Proposed Rule",
+   "n": "2026-25395",
+   "t": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap"
+  },
+  {
+   "a": [
+    "Federal Deposit Insurance Corporation"
+   ],
+   "d": "2026-12-14",
+   "k": "Rule",
+   "n": "2026-25361",
+   "t": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25361/approval-requirements-for-issuance-of-payment-stablecoins-by-subsidiaries-of-fdic-supervised-insured"
+  },
   {
    "a": [
     "Treasury Department",
@@ -348,31 +367,9 @@
    "n": "2026-07033",
    "t": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
    "u": "https://www.federalregister.gov/documents/2026/04/10/2026-07033/anti-money-laundering-and-countering-the-financing-of-terrorism-programs"
-  },
-  {
-   "a": [
-    "Federal Deposit Insurance Corporation"
-   ],
-   "d": "2026-04-10",
-   "k": "Proposed Rule",
-   "n": "2026-06974",
-   "t": "GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
-   "u": "https://www.federalregister.gov/documents/2026/04/10/2026-06974/genius-act-requirements-and-standards-for-fdic-supervised-permitted-payment-stablecoin-issuers-and"
-  },
-  {
-   "a": [
-    "Treasury Department",
-    "Foreign Assets Control Office",
-    "Financial Crimes Enforcement Network"
-   ],
-   "d": "2026-04-10",
-   "k": "Proposed Rule",
-   "n": "2026-06963",
-   "t": "Permitted Payment Stablecoin Issuer Anti-Money Laundering/Countering the Financing of Terrorism Program and Sanctions Compliance Program Requirements",
-   "u": "https://www.federalregister.gov/documents/2026/04/10/2026-06963/permitted-payment-stablecoin-issuer-anti-money-launderingcountering-the-financing-of-terrorism"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-27%22+%7C+%22Pub.+L.+119-27%22+%7C+%22P.L.+119-27%22&order=newest",
  "term": "\"Public Law 119-27\" | \"Pub. L. 119-27\" | \"P.L. 119-27\"",
- "total": 29
+ "total": 32
 }
