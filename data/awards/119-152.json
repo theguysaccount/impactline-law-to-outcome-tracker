@@ -1,0 +1,24 @@
+{
+ "law": "119-152",
+ "partial": false,
+ "period_start": "2026-12-02",
+ "phrases": [
+  {
+   "counts": {},
+   "match": "citation",
+   "phrase": "Public Law 119-152",
+   "returned": {},
+   "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20119-152",
+   "top": []
+  },
+  {
+   "counts": {},
+   "match": "name",
+   "phrase": "Gateway Partnership Act",
+   "returned": {},
+   "search_url": "https://www.usaspending.gov/search/?keyword=Gateway%20Partnership%20Act",
+   "top": []
+  }
+ ],
+ "total": 0
+}

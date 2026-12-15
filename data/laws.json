@@ -5,6 +5,37 @@
    "approved": "2026-12-02",
    "approved_from": "metadata",
    "bill": {
+    "label": "H.R. 8454",
+    "number": "8454",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8454"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-154",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ154",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ154/pdf/PLAW-119publ154.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ154/html/PLAW-119publ154.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ154.xml"
+   },
+   "number": 154,
+   "official_title": "To provide for the transfer of administrative jurisdiction over certain Federal land in the State of California, and for other purposes.",
+   "parts": [],
+   "sections": 1,
+   "short_title": "",
+   "stat": "140 Stat. 1140",
+   "title": "To provide for the transfer of administrative jurisdiction over certain Federal land in the State of California, and for other purposes.",
+   "title_source": "official title",
+   "xml_bytes": 9598,
+   "xml_sha256": "3cbaca0989ec496735b5b09021d5dcb6204a6d5e65e7984d6a44a525c43b6315"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-12-02",
+   "approved_from": "metadata",
+   "bill": {
     "label": "H.R. 7834",
     "number": "7834",
     "type": "hr",
@@ -30,6 +61,37 @@
    "title_source": "law text",
    "xml_bytes": 27803,
    "xml_sha256": "9ac8513e9a005af18210ef797976c59ce2dbd1146309c213670add4d388ce10f"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-12-02",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 5254",
+    "number": "5254",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5254"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-152",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ152",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ152/pdf/PLAW-119publ152.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ152/html/PLAW-119publ152.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ152.xml"
+   },
+   "number": 152,
+   "official_title": "To authorize the Secretary of the Interior to enter into an agreement with the Gateway Arch Park Foundation to host private events in Gateway Arch National Park buildings, and for other purposes.",
+   "parts": [],
+   "sections": 3,
+   "short_title": "Gateway Partnership Act",
+   "stat": "140 Stat. 1133",
+   "title": "Gateway Partnership Act",
+   "title_source": "law text",
+   "xml_bytes": 19111,
+   "xml_sha256": "b102ec82391f3de6c5dcd0f7dbc139627832de4b3a667475adb6115cba9a5065"
   },
   {
    "also_called": "",
@@ -24999,7 +25061,7 @@
  "sources": {
   "117": {
    "bytes": 9490614,
-   "checked_at": "2026-12-14T05:54:57Z",
+   "checked_at": "2026-12-15T03:33:23Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
    "modified": "09-Dec-2026 17:36",
@@ -25010,7 +25072,7 @@
   },
   "118": {
    "bytes": 5016235,
-   "checked_at": "2026-12-14T05:54:57Z",
+   "checked_at": "2026-12-15T03:33:23Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
    "modified": "27-Oct-2026 16:44",
@@ -25020,18 +25082,18 @@
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/118/public/PLAW-118-public.zip"
   },
   "119": {
-   "bytes": 3446282,
-   "checked_at": "2026-12-14T05:54:57Z",
-   "laws": 152,
+   "bytes": 3453808,
+   "checked_at": "2026-12-15T03:33:23Z",
+   "laws": 154,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
-   "modified": "10-Dec-2026 14:35",
-   "retrieved_at": "2026-12-11T00:02:38Z",
-   "sha256": "a8f35b41466f537df0a95ace67bfde70d58c1bb2610cc3193a66778ea1ff73e8",
-   "stamp": "10-Dec-2026 14:35|3446282",
+   "modified": "14-Dec-2026 13:26",
+   "retrieved_at": "2026-12-15T03:33:23Z",
+   "sha256": "6d7125944d3864469c31adf097b4e9fc767fa35f8fad6545bf95085384c93031",
+   "stamp": "14-Dec-2026 13:26|3453808",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
   }
  },
- "updated_at": "2026-12-11T00:02:38Z",
+ "updated_at": "2026-12-15T03:33:23Z",
  "window": {
   "congresses": [
    117,
