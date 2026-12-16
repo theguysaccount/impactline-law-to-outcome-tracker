@@ -1,6 +1,10 @@
 {
  "agencies": [
   [
+   "Consumer Financial Protection Bureau",
+   2
+  ],
+  [
    "Health and Human Services Department",
    2
   ],
@@ -29,10 +33,6 @@
    1
   ],
   [
-   "Consumer Financial Protection Bureau",
-   1
-  ],
-  [
    "Library of Congress",
    1
   ],
@@ -44,18 +44,28 @@
  "by_type": {
   "Notice": 1,
   "Proposed Rule": 1,
-  "Rule": 6
+  "Rule": 7
  },
  "by_year": {
   "2023": 3,
   "2024": 1,
   "2025": 2,
-  "2026": 2
+  "2026": 3
  },
  "complete": true,
  "first": "2023-06-01",
- "last": "2026-10-13",
+ "last": "2026-12-14",
  "latest": [
+  {
+   "a": [
+    "Consumer Financial Protection Bureau"
+   ],
+   "d": "2026-12-14",
+   "k": "Rule",
+   "n": "2026-25387",
+   "t": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x"
+  },
   {
    "a": [
     "Homeland Security Department",
@@ -147,6 +157,16 @@
  "rules": [
   {
    "a": [
+    "Consumer Financial Protection Bureau"
+   ],
+   "d": "2026-12-14",
+   "k": "Rule",
+   "n": "2026-25387",
+   "t": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+   "u": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x"
+  },
+  {
+   "a": [
     "Homeland Security Department",
     "U.S. Customs and Border Protection"
    ],
@@ -223,5 +243,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-3%22+%7C+%22Pub.+L.+118-3%22+%7C+%22P.L.+118-3%22&order=newest",
  "term": "\"Public Law 118-3\" | \"Pub. L. 118-3\" | \"P.L. 118-3\"",
- "total": 8
+ "total": 9
 }

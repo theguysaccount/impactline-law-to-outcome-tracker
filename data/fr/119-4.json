@@ -13,6 +13,10 @@
    7
   ],
   [
+   "Transportation Department",
+   3
+  ],
+  [
    "Housing and Urban Development Department",
    3
   ],
@@ -23,6 +27,10 @@
   [
    "Employment and Training Administration",
    3
+  ],
+  [
+   "Federal Highway Administration",
+   2
   ],
   [
    "Homeland Security Department",
@@ -39,30 +47,33 @@
   [
    "Office of the Secretary",
    2
-  ],
-  [
-   "Treasury Department",
-   2
-  ],
-  [
-   "Community Development Financial Institutions Fund",
-   2
   ]
  ],
  "by_type": {
-  "Notice": 26,
+  "Notice": 27,
   "Presidential Document": 1,
   "Proposed Rule": 7,
   "Rule": 9
  },
  "by_year": {
   "2025": 25,
-  "2026": 18
+  "2026": 19
  },
  "complete": true,
  "first": "2025-04-11",
- "last": "2026-12-04",
+ "last": "2026-12-15",
  "latest": [
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Highway Administration"
+   ],
+   "d": "2026-12-15",
+   "k": "Notice",
+   "n": "2026-25408",
+   "t": "Agency Information Collection Activities: Notice of Request for Revision of a Currently Approved Information Collection",
+   "u": "https://www.federalregister.gov/documents/2026/12/15/2026-25408/agency-information-collection-activities-notice-of-request-for-revision-of-a-currently-approved"
+  },
   {
    "a": [
     "Agriculture Department",
@@ -213,17 +224,6 @@
    "n": "2026-07203",
    "t": "Medicare Program; Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals (IPPS) and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year (FY) 2027 Rates; Requirements for Quality Programs; and Other Policy Changes",
    "u": "https://www.federalregister.gov/documents/2026/04/14/2026-07203/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and"
-  },
-  {
-   "a": [
-    "Agriculture Department",
-    "Farm Service Agency"
-   ],
-   "d": "2026-03-09",
-   "k": "Notice",
-   "n": "2026-04511",
-   "t": "Information Collection Request; Emergency Relief Program (ERP) 2022",
-   "u": "https://www.federalregister.gov/documents/2026/03/09/2026-04511/information-collection-request-emergency-relief-program-erp-2022"
   }
  ],
  "law": "119-4",
@@ -397,5 +397,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-4%22+%7C+%22Pub.+L.+119-4%22+%7C+%22P.L.+119-4%22&order=newest",
  "term": "\"Public Law 119-4\" | \"Pub. L. 119-4\" | \"P.L. 119-4\"",
- "total": 43
+ "total": 44
 }

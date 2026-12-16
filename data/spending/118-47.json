@@ -76,16 +76,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 279772775.05,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4515DRINP00000001",
-   "kind": "grants",
-   "outlays": 152442859.51,
-   "recipient": "INDIANA DEPT OF HOMELAND SECURITY",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4515DRINP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 273519077.74,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4526DRDEP00000001",
@@ -93,6 +83,16 @@
    "outlays": 61552502.58,
    "recipient": "DEPARTMENT OF SAFETY & HOMELAND SECURITY",
    "url": "https://www.usaspending.gov/award/ASST_NON_4526DRDEP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 241361836.95,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4286DRSCP0000001",
+   "kind": "grants",
+   "outlays": 8235925.59,
+   "recipient": "ADJUTANT GENERAL SOUTH CAROLINA",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4286DRSCP0000001_070"
   },
   {
    "agency": "Department of Homeland Security",
@@ -200,17 +200,17 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 214246776931.94
+   "obligations": 214354152875.54
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 12550212433.11
+   "obligations": 12551525261.83
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 10778774681.18
+   "obligations": 10909574497.69
   },
   {
    "listing": "97.050",

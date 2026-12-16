@@ -75,8 +75,8 @@
   {
    "budgetary_resources": 350000000.0,
    "name": "Federal Permitting Improvement Steering Council",
-   "obligations": 195713845.63,
-   "outlays": 44646581.16
+   "obligations": 145639575.18,
+   "outlays": 75790341.65
   },
   {
    "budgetary_resources": 0.0,
@@ -174,7 +174,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 44203520945.12,
+   "amount": 44431535000.68,
    "description": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003525 TO THE NATIONAL TECHNOLOGY&ENGINEERING SOLUTIONS OF SANDIA, LLC (NTESS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY, NATIONAL NUCLEAR SECURITY ADMINISTRATION'S SANDIA NATIONAL LAB",
    "id": "DENA0003525",
    "kind": "contracts",
@@ -184,7 +184,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 43173025736.57,
+   "amount": 43313645445.15,
    "description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY",
    "id": "DEAC0500OR22725",
    "kind": "contracts",
@@ -194,7 +194,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 42238286341.01,
+   "amount": 42293581258.01,
    "description": "TAS::89 0240::TAS THIS PERFORMANCE-BASED MANAGEMENT CONTRACT (PBMC) IS FOR THE MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY (LLNL). THE CONTRACTOR SHALL, IN ACCORDANCE WITH THE PROVISIONS OF THIS CONTRACT, ACCOMPLI",
    "id": "DEAC5207NA27344",
    "kind": "contracts",
@@ -204,7 +204,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 36344197729.47,
+   "amount": 36360269104.86,
    "description": "IGF::CL::IGF COMPETITION FOR MANAGEMENT AND OPERATION OF LOS ALAMOS NATIONAL LABORATORY",
    "id": "89233218CNA000001",
    "kind": "contracts",
@@ -214,7 +214,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 31261949828.83,
+   "amount": 31300120218.35,
    "description": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "id": "DEAC0576RL01830",
    "kind": "contracts",
@@ -224,7 +224,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 27187610809.83,
+   "amount": 27269745652.11,
    "description": "MANAGEMENT AND OPERATIONS OF THE INL",
    "id": "DEAC0705ID14517",
    "kind": "contracts",
@@ -234,7 +234,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 20193200569.07,
+   "amount": 20232232655.79,
    "description": "THIS PERFORMANCE-BASED MANAGEMENT CONTRACT (PBMC) IS FOR THE MANAGEMENT AND OPERATION OF THE ERNEST ORLANDO LAWRENCE BERKELEY NATIONAL LABORATORY (LBNL). THE CONTRACTOR SHALL, IN ACCORDANCE WITH THE PROVISIONS OF THIS CONTRACT, ACCOMPLISH T",
    "id": "DEAC0205CH11231",
    "kind": "contracts",
@@ -244,7 +244,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 17752289339.85,
+   "amount": 17776211778.83,
    "description": "PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF ARGONNE NATIONAL LABORATORY",
    "id": "DEAC0206CH11357",
    "kind": "contracts",
@@ -279,7 +279,7 @@
   {
    "listing": "20.205",
    "name": "Highway Planning and Construction",
-   "obligations": 236826810205.22
+   "obligations": 236877938360.26
   },
   {
    "listing": "11.035",
@@ -289,7 +289,7 @@
   {
    "listing": "20.507",
    "name": "Federal Transit Formula Grants",
-   "obligations": 32999977231.01
+   "obligations": 32999975520.01
   },
   {
    "listing": "66.468",
@@ -314,17 +314,17 @@
   {
    "listing": "20.279",
    "name": "National Highway Performance Program (NHPP)",
-   "obligations": 16441038470.94
+   "obligations": 16453943157.74
   },
   {
    "listing": "20.287",
    "name": "Surface Transportation Block Grant Program",
-   "obligations": 14116934670.5
+   "obligations": 14121631806.11
   },
   {
    "listing": "32.008",
    "name": "Affordable Connectivity Program",
-   "obligations": 13570098185.56
+   "obligations": 13570098365.56
   },
   {
    "listing": "20.500",
@@ -334,7 +334,7 @@
   {
    "listing": "20.106",
    "name": "Airport Improvement Program, Infrastructure Investment and Jobs Act Programs, and COVID-19 Airports Programs",
-   "obligations": 11357958152.56
+   "obligations": 11356235247.63
   },
   {
    "listing": "66.458",

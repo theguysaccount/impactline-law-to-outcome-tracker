@@ -140,17 +140,17 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 279772775.05,
+   "amount": 273519077.74,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4515DRINP00000001",
+   "id": "4526DRDEP00000001",
    "kind": "grants",
-   "outlays": 152442859.51,
-   "recipient": "INDIANA DEPT OF HOMELAND SECURITY",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4515DRINP00000001_070"
+   "outlays": 61552502.58,
+   "recipient": "DEPARTMENT OF SAFETY & HOMELAND SECURITY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4526DRDEP00000001_070"
   },
   {
    "agency": "Department of Energy",
-   "amount": 31261949828.83,
+   "amount": 31300120218.35,
    "description": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "id": "DEAC0576RL01830",
    "kind": "contracts",
@@ -160,7 +160,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 27187610809.83,
+   "amount": 27269745652.11,
    "description": "MANAGEMENT AND OPERATIONS OF THE INL",
    "id": "DEAC0705ID14517",
    "kind": "contracts",
@@ -170,7 +170,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 17752289339.85,
+   "amount": 17776211778.83,
    "description": "PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF ARGONNE NATIONAL LABORATORY",
    "id": "DEAC0206CH11357",
    "kind": "contracts",
@@ -260,17 +260,17 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 215096088293.08
+   "obligations": 215200449802.34
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 15137739363.51
+   "obligations": 15138932592.23
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 10323043380.18
+   "obligations": 10361253636.21
   },
   {
    "listing": "98.001",

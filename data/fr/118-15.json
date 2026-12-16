@@ -6,19 +6,19 @@
   ],
   [
    "Labor Department",
-   6
+   7
+  ],
+  [
+   "Homeland Security Department",
+   5
+  ],
+  [
+   "Employment and Training Administration",
+   4
   ],
   [
    "Food and Drug Administration",
    4
-  ],
-  [
-   "Homeland Security Department",
-   4
-  ],
-  [
-   "Employment and Training Administration",
-   3
   ],
   [
    "Office of the Secretary",
@@ -52,18 +52,30 @@
  "by_type": {
   "Notice": 10,
   "Proposed Rule": 5,
-  "Rule": 6
+  "Rule": 7
  },
  "by_year": {
   "2023": 6,
   "2024": 10,
   "2025": 2,
-  "2026": 3
+  "2026": 4
  },
  "complete": true,
  "first": "2023-06-16",
- "last": "2026-05-11",
+ "last": "2026-12-11",
  "latest": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -216,21 +228,22 @@
    "n": "2024-01706",
    "t": "Notice; 2023 Statutory Pay-As-You-Go Act Annual Report",
    "u": "https://www.federalregister.gov/documents/2024/01/29/2024-01706/notice-2023-statutory-pay-as-you-go-act-annual-report"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Indian Health Service"
-   ],
-   "d": "2024-01-08",
-   "k": "Proposed Rule",
-   "n": "2023-28948",
-   "t": "Removal of Outdated Regulations",
-   "u": "https://www.federalregister.gov/documents/2024/01/08/2023-28948/removal-of-outdated-regulations"
   }
  ],
  "law": "118-15",
  "rules": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Homeland Security Department",
@@ -356,5 +369,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-15%22+%7C+%22Pub.+L.+118-15%22+%7C+%22P.L.+118-15%22&order=newest",
  "term": "\"Public Law 118-15\" | \"Pub. L. 118-15\" | \"P.L. 118-15\"",
- "total": 21
+ "total": 22
 }

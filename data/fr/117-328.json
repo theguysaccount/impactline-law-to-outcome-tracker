@@ -22,7 +22,7 @@
   ],
   [
    "Housing and Urban Development Department",
-   29
+   30
   ],
   [
    "Labor Department",
@@ -50,7 +50,7 @@
   ]
  ],
  "by_type": {
-  "Notice": 284,
+  "Notice": 285,
   "Presidential Document": 6,
   "Proposed Rule": 108,
   "Rule": 137
@@ -59,12 +59,22 @@
   "2023": 214,
   "2024": 163,
   "2025": 76,
-  "2026": 82
+  "2026": 83
  },
  "complete": true,
  "first": "2023-01-11",
- "last": "2026-12-11",
+ "last": "2026-12-15",
  "latest": [
+  {
+   "a": [
+    "Housing and Urban Development Department"
+   ],
+   "d": "2026-12-15",
+   "k": "Notice",
+   "n": "2026-25438",
+   "t": "Notice of Regulatory Waiver Requests Granted for the Second Quarter of Calendar Year 2026",
+   "u": "https://www.federalregister.gov/documents/2026/12/15/2026-25438/notice-of-regulatory-waiver-requests-granted-for-the-second-quarter-of-calendar-year-2026"
+  },
   {
    "a": [
     "Homeland Security Department",
@@ -218,17 +228,6 @@
    "n": "2026-19350",
    "t": "Nonclinical Testing Terminology",
    "u": "https://www.federalregister.gov/documents/2026/09/22/2026-19350/nonclinical-testing-terminology"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Food and Drug Administration"
-   ],
-   "d": "2026-09-22",
-   "k": "Proposed Rule",
-   "n": "2026-19349",
-   "t": "Nonclinical Testing Terminology",
-   "u": "https://www.federalregister.gov/documents/2026/09/22/2026-19349/nonclinical-testing-terminology"
   }
  ],
  "law": "117-328",
@@ -402,5 +401,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-328%22+%7C+%22Pub.+L.+117-328%22+%7C+%22P.L.+117-328%22&order=newest",
  "term": "\"Public Law 117-328\" | \"Pub. L. 117-328\" | \"P.L. 117-328\"",
- "total": 535
+ "total": 536
 }

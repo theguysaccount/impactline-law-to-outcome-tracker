@@ -13,16 +13,16 @@
    8
   ],
   [
+   "Small Business Administration",
+   7
+  ],
+  [
    "Centers for Disease Control and Prevention",
    7
   ],
   [
    "Health Resources and Services Administration",
    7
-  ],
-  [
-   "Small Business Administration",
-   6
   ],
   [
    "Labor Department",
@@ -50,18 +50,39 @@
   ]
  ],
  "by_type": {
-  "Notice": 43,
+  "Notice": 45,
   "Presidential Document": 1,
   "Proposed Rule": 13,
   "Rule": 8
  },
  "by_year": {
-  "2026": 65
+  "2026": 67
  },
  "complete": true,
  "first": "2026-02-12",
- "last": "2026-12-11",
+ "last": "2026-12-15",
  "latest": [
+  {
+   "a": [
+    "Small Business Administration"
+   ],
+   "d": "2026-12-15",
+   "k": "Notice",
+   "n": "2026-25452",
+   "t": "Fiscal Year List of Requests From States or Tribes for a Small Business Administration Disaster Declaration",
+   "u": "https://www.federalregister.gov/documents/2026/12/15/2026-25452/fiscal-year-list-of-requests-from-states-or-tribes-for-a-small-business-administration-disaster"
+  },
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Highway Administration"
+   ],
+   "d": "2026-12-15",
+   "k": "Notice",
+   "n": "2026-25408",
+   "t": "Agency Information Collection Activities: Notice of Request for Revision of a Currently Approved Information Collection",
+   "u": "https://www.federalregister.gov/documents/2026/12/15/2026-25408/agency-information-collection-activities-notice-of-request-for-revision-of-a-currently-approved"
+  },
   {
    "a": [
     "Homeland Security Department",
@@ -199,27 +220,6 @@
    "n": "2026-22380",
    "t": "Nondiscrimination on the Basis of Disability in Programs or Activities Receiving Federal Financial Assistance",
    "u": "https://www.federalregister.gov/documents/2026/11/03/2026-22380/nondiscrimination-on-the-basis-of-disability-in-programs-or-activities-receiving-federal-financial"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Medicare & Medicaid Services"
-   ],
-   "d": "2026-10-20",
-   "k": "Proposed Rule",
-   "n": "2026-21420",
-   "t": "Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026",
-   "u": "https://www.federalregister.gov/documents/2026/10/20/2026-21420/medicare-program-implementation-of-sections-6219-6220-and-6224-of-the-consolidated-appropriations"
-  },
-  {
-   "a": [
-    "Small Business Administration"
-   ],
-   "d": "2026-10-13",
-   "k": "Notice",
-   "n": "2026-20821",
-   "t": "Fiscal Year List of Requests From States or Tribes for a Small Business Administration Disaster Declaration",
-   "u": "https://www.federalregister.gov/documents/2026/10/13/2026-20821/fiscal-year-list-of-requests-from-states-or-tribes-for-a-small-business-administration-disaster"
   }
  ],
  "law": "119-75",
@@ -392,5 +392,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-75%22+%7C+%22Pub.+L.+119-75%22+%7C+%22P.L.+119-75%22&order=newest",
  "term": "\"Public Law 119-75\" | \"Pub. L. 119-75\" | \"P.L. 119-75\"",
- "total": 65
+ "total": 67
 }

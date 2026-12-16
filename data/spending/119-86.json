@@ -30,16 +30,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 279772775.05,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4515DRINP00000001",
-   "kind": "grants",
-   "outlays": 152442859.51,
-   "recipient": "INDIANA DEPT OF HOMELAND SECURITY",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4515DRINP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 241361836.95,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4286DRSCP0000001",
@@ -47,16 +37,6 @@
    "outlays": 8235925.59,
    "recipient": "ADJUTANT GENERAL SOUTH CAROLINA",
    "url": "https://www.usaspending.gov/award/ASST_NON_4286DRSCP0000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
-   "amount": 221023520.71,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4086DRNJP0000005",
-   "kind": "grants",
-   "outlays": 23618030.23,
-   "recipient": "LAW & PUBLIC SAFETY, NEW JERSEY DEPARTMENT OF",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4086DRNJP0000005_070"
   },
   {
    "agency": "Department of Homeland Security",
@@ -87,6 +67,26 @@
    "outlays": 47756090.93,
    "recipient": "MISSISSIPPI EMERGENCY MANAGEMENT AGENCY",
    "url": "https://www.usaspending.gov/award/ASST_NON_4697DRMSP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 63442143.73,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4465DRNCP00000001",
+   "kind": "grants",
+   "outlays": 15420483.3,
+   "recipient": "NORTH CAROLINA DEPARTMENT OF PUBLIC SAFETY",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4465DRNCP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 62634287.27,
+   "description": "PROVIDE REIMBURSEMENT TO STATE, LOCAL, TRIBAL, AND TERRITORIAL GOVERNMENT ENTITIES AND CERTAIN PRIVATE NON-PROFIT ORGANIZATIONS FOR EMERGENCY PROTECTIVE MEASURES TAKEN DURING THE PANDEMIC. EMERGENCY PROTECTIVE MEASURES NECESSARY TO SAVE LIV",
+   "id": "4602DRVAP00000001",
+   "kind": "grants",
+   "outlays": 51312125.37,
+   "recipient": "EMERGENCY MGMT DEPARTMENT OF",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4602DRVAP00000001_070"
   },
   {
    "agency": "Department of Homeland Security",
@@ -130,7 +130,7 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 30905280.0,
+   "amount": 33885432.0,
    "description": "LABOR HOUR CALL ORDER 20 AGAINST OUTSOURCED CONTACT CENTER.",
    "id": "70FBTX26F00000003",
    "kind": "contracts",
@@ -160,13 +160,13 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 26212319.8,
-   "description": "INFORMATION TECHNOLOGY ENTERPRISE OPERATING ENVIRONMENT - SUPPORTING EIGHTEEN (18) PRIMARY OPERATIONS AND MAINTENANCE OBJECTIVES.",
-   "id": "70FA3125F00000039",
+   "amount": 26947182.54,
+   "description": "THE PURPOSE OF THIS BPA CALL IS TO PROCURE MICROSOFT LICENSES AND AZURE SUBSCRIPTIONS FOR THE FEMA ENTERPRISE FOR A TOTAL OF $22,370,644.63 IN ACCORDANCE WITH QUOTE#MASXCL60126FEMA-YR3H. ALL CLAUSES, TERMS AND CONDITIONS FLOW DOWN FROM THE ",
+   "id": "70FA3026F00000044",
    "kind": "contracts",
-   "outlays": 20292524.07,
-   "recipient": "BAE SYSTEMS TECHNOLOGY SOLUTIONS & SERVICES INC.",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70FA3125F00000039_7022_70FA3019D00000003_7022"
+   "outlays": 19903189.05,
+   "recipient": "DELL FEDERAL SYSTEMS L.P",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FA3026F00000044_7022_70RTAC24A00000001_7001"
   }
  ],
  "codes": [
@@ -190,17 +190,17 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 201425531501.38
+   "obligations": 201538337450.95
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 6929185415.88
+   "obligations": 7052617012.95
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 3151794133.64
+   "obligations": 3155036773.57
   },
   {
    "listing": "97.088",

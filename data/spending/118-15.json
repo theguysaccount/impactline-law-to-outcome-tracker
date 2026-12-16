@@ -70,16 +70,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 279772775.05,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4515DRINP00000001",
-   "kind": "grants",
-   "outlays": 152442859.51,
-   "recipient": "INDIANA DEPT OF HOMELAND SECURITY",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4515DRINP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 273519077.74,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4526DRDEP00000001",
@@ -87,6 +77,16 @@
    "outlays": 61552502.58,
    "recipient": "DEPARTMENT OF SAFETY & HOMELAND SECURITY",
    "url": "https://www.usaspending.gov/award/ASST_NON_4526DRDEP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 225600905.72,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4534DRIDP00000001",
+   "kind": "grants",
+   "outlays": 31446821.47,
+   "recipient": "STATE OF IDAHO MILITARY DIVISION",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4534DRIDP00000001_070"
   },
   {
    "agency": "Department of Homeland Security",
@@ -130,7 +130,7 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 67089603.19,
+   "amount": 67217821.95,
    "description": "THIS TASK ORDER 70FA3024F000000100 REPLACED TASK ORDER 70FA3024F0000001.",
    "id": "70FA3024F00000100",
    "kind": "contracts",
@@ -190,17 +190,17 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 205140015847.38
+   "obligations": 205233022855.77
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 9540992898.84
+   "obligations": 9541177962.98
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 9161296186.65
+   "obligations": 9204093326.06
   },
   {
    "listing": "97.047",
@@ -210,7 +210,7 @@
   {
    "listing": "97.046",
    "name": "Fire Management Assistance Grant",
-   "obligations": 214718432.45
+   "obligations": 215227073.42
   },
   {
    "listing": "97.088",

@@ -2,21 +2,31 @@
  "agencies": [
   [
    "Federal Communications Commission",
-   7
+   8
   ]
  ],
  "by_type": {
   "Notice": 6,
-  "Rule": 1
+  "Rule": 2
  },
  "by_year": {
   "2025": 2,
-  "2026": 5
+  "2026": 6
  },
  "complete": true,
  "first": "2025-03-07",
- "last": "2026-10-26",
+ "last": "2026-12-11",
  "latest": [
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25272",
+   "t": "Partitioning, Disaggregation, and Leasing of Spectrum; Review of the Commission's Rules Governing the 896-901/935-940 MHz Band; Use of the 5.850-5.925 GHz Band; Transforming the 2.5 GHz Band",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25272/partitioning-disaggregation-and-leasing-of-spectrum-review-of-the-commissions-rules-governing-the"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -94,6 +104,16 @@
    "a": [
     "Federal Communications Commission"
    ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25272",
+   "t": "Partitioning, Disaggregation, and Leasing of Spectrum; Review of the Commission's Rules Governing the 896-901/935-940 MHz Band; Use of the 5.850-5.925 GHz Band; Transforming the 2.5 GHz Band",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25272/partitioning-disaggregation-and-leasing-of-spectrum-review-of-the-commissions-rules-governing-the"
+  },
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
    "d": "2025-03-07",
    "k": "Rule",
    "n": "2025-02961",
@@ -103,5 +123,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-85%22+%7C+%22Pub.+L.+118-85%22+%7C+%22P.L.+118-85%22&order=newest",
  "term": "\"Public Law 118-85\" | \"Pub. L. 118-85\" | \"P.L. 118-85\"",
- "total": 7
+ "total": 8
 }

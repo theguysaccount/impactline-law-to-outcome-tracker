@@ -174,7 +174,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 44203520945.12,
+   "amount": 44431535000.68,
    "description": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003525 TO THE NATIONAL TECHNOLOGY&ENGINEERING SOLUTIONS OF SANDIA, LLC (NTESS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY, NATIONAL NUCLEAR SECURITY ADMINISTRATION'S SANDIA NATIONAL LAB",
    "id": "DENA0003525",
    "kind": "contracts",
@@ -184,7 +184,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 43173025736.57,
+   "amount": 43313645445.15,
    "description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY",
    "id": "DEAC0500OR22725",
    "kind": "contracts",
@@ -194,7 +194,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 42238286341.01,
+   "amount": 42293581258.01,
    "description": "TAS::89 0240::TAS THIS PERFORMANCE-BASED MANAGEMENT CONTRACT (PBMC) IS FOR THE MANAGEMENT AND OPERATION OF THE LAWRENCE LIVERMORE NATIONAL LABORATORY (LLNL). THE CONTRACTOR SHALL, IN ACCORDANCE WITH THE PROVISIONS OF THIS CONTRACT, ACCOMPLI",
    "id": "DEAC5207NA27344",
    "kind": "contracts",
@@ -204,7 +204,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 36344197729.47,
+   "amount": 36360269104.86,
    "description": "IGF::CL::IGF COMPETITION FOR MANAGEMENT AND OPERATION OF LOS ALAMOS NATIONAL LABORATORY",
    "id": "89233218CNA000001",
    "kind": "contracts",
@@ -214,7 +214,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 35106991746.75,
+   "amount": 35110839165.4,
    "description": "IGF::CL,CT::IGF MANAGEMENT AND OPERATING CONTRACT FOR Y-12 NATIONAL SECURITY COMPLEX, PANTEX PLANT, WITH AN OPTION FOR SAVANNAH RIVER TRITIUM OPERATIONS",
    "id": "DENA0001942",
    "kind": "contracts",
@@ -224,7 +224,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 31261949828.83,
+   "amount": 31300120218.35,
    "description": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "id": "DEAC0576RL01830",
    "kind": "contracts",
@@ -234,7 +234,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 28070772602.28,
+   "amount": 28106486555.93,
    "description": "MANAGEMENT AND OPERATING CONTRACT FOR THE SAVANNAH RIVER SITE.",
    "id": "DEAC0908SR22470",
    "kind": "contracts",
@@ -244,7 +244,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 27187610809.83,
+   "amount": 27269745652.11,
    "description": "MANAGEMENT AND OPERATIONS OF THE INL",
    "id": "DEAC0705ID14517",
    "kind": "contracts",
@@ -284,7 +284,7 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 216085083880.09
+   "obligations": 216193806515.56
   },
   {
    "listing": "98.001",
@@ -294,17 +294,17 @@
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 15727467768.04
+   "obligations": 15730147236.22
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 11171787103.57
+   "obligations": 11272829302.54
   },
   {
    "listing": "93.568",
    "name": "Low-Income Home Energy Assistance",
-   "obligations": 9879788108.55
+   "obligations": 9879771609.33
   },
   {
    "listing": "14.195",
@@ -314,7 +314,7 @@
   {
    "listing": "93.566",
    "name": "Refugee and Entrant Assistance State/Replacement Designee Administered Programs",
-   "obligations": 5776722029.99
+   "obligations": 5743939076.13
   },
   {
    "listing": "14.871",

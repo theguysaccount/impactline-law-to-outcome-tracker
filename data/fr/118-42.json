@@ -5,6 +5,10 @@
    22
   ],
   [
+   "Transportation Department",
+   20
+  ],
+  [
    "Centers for Medicare & Medicaid Services",
    20
   ],
@@ -13,12 +17,12 @@
    19
   ],
   [
-   "Transportation Department",
-   19
-  ],
-  [
    "Housing and Urban Development Department",
    11
+  ],
+  [
+   "Federal Highway Administration",
+   7
   ],
   [
    "Rural Housing Service",
@@ -26,10 +30,6 @@
   ],
   [
    "Justice Department",
-   6
-  ],
-  [
-   "Federal Highway Administration",
    6
   ],
   [
@@ -50,19 +50,30 @@
   ]
  ],
  "by_type": {
-  "Notice": 52,
+  "Notice": 53,
   "Proposed Rule": 16,
   "Rule": 24
  },
  "by_year": {
   "2024": 59,
   "2025": 18,
-  "2026": 15
+  "2026": 16
  },
  "complete": true,
  "first": "2024-03-29",
- "last": "2026-11-09",
+ "last": "2026-12-15",
  "latest": [
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Highway Administration"
+   ],
+   "d": "2026-12-15",
+   "k": "Notice",
+   "n": "2026-25408",
+   "t": "Agency Information Collection Activities: Notice of Request for Revision of a Currently Approved Information Collection",
+   "u": "https://www.federalregister.gov/documents/2026/12/15/2026-25408/agency-information-collection-activities-notice-of-request-for-revision-of-a-currently-approved"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -210,17 +221,6 @@
    "n": "2026-06604",
    "t": "Medicare Program; FY 2027 Hospice Wage Index and Payment Rate Update and Hospice Quality Reporting Program Requirements",
    "u": "https://www.federalregister.gov/documents/2026/04/06/2026-06604/medicare-program-fy-2027-hospice-wage-index-and-payment-rate-update-and-hospice-quality-reporting"
-  },
-  {
-   "a": [
-    "Transportation Department",
-    "Federal Highway Administration"
-   ],
-   "d": "2026-02-06",
-   "k": "Notice",
-   "n": "2026-02332",
-   "t": "Buy America Waiver Notification",
-   "u": "https://www.federalregister.gov/documents/2026/02/06/2026-02332/buy-america-waiver-notification"
   }
  ],
  "law": "118-42",
@@ -389,5 +389,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-42%22+%7C+%22Pub.+L.+118-42%22+%7C+%22P.L.+118-42%22&order=newest",
  "term": "\"Public Law 118-42\" | \"Pub. L. 118-42\" | \"P.L. 118-42\"",
- "total": 92
+ "total": 93
 }

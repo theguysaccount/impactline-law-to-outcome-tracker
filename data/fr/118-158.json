@@ -9,12 +9,12 @@
    8
   ],
   [
-   "Health and Human Services Department",
+   "Housing and Urban Development Department",
    6
   ],
   [
-   "Housing and Urban Development Department",
-   5
+   "Health and Human Services Department",
+   6
   ],
   [
    "Centers for Medicare & Medicaid Services",
@@ -50,19 +50,29 @@
   ]
  ],
  "by_type": {
-  "Notice": 12,
+  "Notice": 13,
   "Presidential Document": 1,
   "Proposed Rule": 2,
   "Rule": 14
  },
  "by_year": {
   "2025": 22,
-  "2026": 7
+  "2026": 8
  },
  "complete": true,
  "first": "2025-01-16",
- "last": "2026-10-27",
+ "last": "2026-12-15",
  "latest": [
+  {
+   "a": [
+    "Housing and Urban Development Department"
+   ],
+   "d": "2026-12-15",
+   "k": "Notice",
+   "n": "2026-25438",
+   "t": "Notice of Regulatory Waiver Requests Granted for the Second Quarter of Calendar Year 2026",
+   "u": "https://www.federalregister.gov/documents/2026/12/15/2026-25438/notice-of-regulatory-waiver-requests-granted-for-the-second-quarter-of-calendar-year-2026"
+  },
   {
    "a": [
     "Housing and Urban Development Department"
@@ -214,18 +224,6 @@
    "n": "2025-13271",
    "t": "Medicare and Medicaid Programs; CY 2026 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
    "u": "https://www.federalregister.gov/documents/2025/07/16/2025-13271/medicare-and-medicaid-programs-cy-2026-payment-policies-under-the-physician-fee-schedule-and-other"
-  },
-  {
-   "a": [
-    "Agriculture Department",
-    "Office of the Secretary",
-    "Federal Crop Insurance Corporation"
-   ],
-   "d": "2025-07-10",
-   "k": "Rule",
-   "n": "2025-12877",
-   "t": "Removal of Unconstitutional Preferences Based on Race and Sex in Response to Court Ruling",
-   "u": "https://www.federalregister.gov/documents/2025/07/10/2025-12877/removal-of-unconstitutional-preferences-based-on-race-and-sex-in-response-to-court-ruling"
   }
  ],
  "law": "118-158",
@@ -401,5 +399,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-158%22+%7C+%22Pub.+L.+118-158%22+%7C+%22P.L.+118-158%22&order=newest",
  "term": "\"Public Law 118-158\" | \"Pub. L. 118-158\" | \"P.L. 118-158\"",
- "total": 29
+ "total": 30
 }

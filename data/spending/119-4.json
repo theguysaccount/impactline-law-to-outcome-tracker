@@ -84,16 +84,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 279772775.05,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4515DRINP00000001",
-   "kind": "grants",
-   "outlays": 152442859.51,
-   "recipient": "INDIANA DEPT OF HOMELAND SECURITY",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4515DRINP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 273519077.74,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4526DRDEP00000001",
@@ -113,6 +103,16 @@
    "url": "https://www.usaspending.gov/award/ASST_NON_4286DRSCP0000001_070"
   },
   {
+   "agency": "Department of Homeland Security",
+   "amount": 225600905.72,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4534DRIDP00000001",
+   "kind": "grants",
+   "outlays": 31446821.47,
+   "recipient": "STATE OF IDAHO MILITARY DIVISION",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4534DRIDP00000001_070"
+  },
+  {
    "agency": "National Aeronautics and Space Administration",
    "amount": 3229285063.07,
    "description": "WORK REQUIRED FOR THE DESIGN, DEVELOPMENT, MANUFACTURE, TEST, LAUNCH, DEMONSTRATION, AND ENGINEERING SUPPORT OF THE HUMAN LANDING SYSTEM (HLS) INTEGRATED LANDER.",
@@ -124,7 +124,7 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 2192010424.8,
+   "amount": 2591867378.8,
    "description": "RAPID DDT&E AND DEMONSTRATION OF S SUSTAINABLE HUMAN LANDING SYSTEM INTEGRATED LANDER.",
    "id": "80MSFC23CA014",
    "kind": "contracts",
@@ -134,7 +134,7 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 1780030031.31,
+   "amount": 1795030031.31,
    "description": "IGF::OT::IGF NEXTSTEP NRA AWARD. THIS NEXTSTEP CONTRACT BUILDS UPON THE SUCCESS OF COMMERCIAL ORBITAL TRANSPORTATION SERVICES SPACE ACT AGREEMENT DEVELOPMENT PROGRAM AND AN EXISTING INTERNATIONAL SPACE STATION (ISS) COMMERCIAL RESUPPLY SERV",
    "id": "NNH15CN76C",
    "kind": "contracts",
@@ -154,7 +154,7 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 672702242.41,
+   "amount": 673742474.04,
    "description": "BASE OPERATIONS AND SPACEPORT SERVICES (BOSS) CONTRACT",
    "id": "80KSC018C0017",
    "kind": "contracts",
@@ -164,7 +164,7 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 317431333.42,
+   "amount": 320893441.06,
    "description": "NASA CONSOLIDATED APPLICATION AND PLATFORM SERVICES (NCAPS)",
    "id": "80TECH24CA002",
    "kind": "contracts",
@@ -184,7 +184,7 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 262273383.09,
+   "amount": 268300317.45,
    "description": "THE PURPOSE OF THIS CONTRACT IS TO ACQUIRE REPAIRS, OPERATIONS & MAINTENANCE, AND ENGINEERING (ROME) AND RELATED SERVICES FOR THE GODDARD SPACE FLIGHT CENTER (GREENBELT AND WALLOPS FLIGHT FACILITY).",
    "id": "80GSFC23CA052",
    "kind": "contracts",
@@ -214,7 +214,7 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 211840999724.14
+   "obligations": 211947755159.99
   },
   {
    "listing": "14.195",
@@ -224,12 +224,12 @@
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 12533137563.12
+   "obligations": 12535890791.84
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 9958311966.62
+   "obligations": 10041221242.68
   },
   {
    "listing": "14.871",

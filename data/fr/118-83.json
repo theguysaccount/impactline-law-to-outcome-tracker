@@ -1,24 +1,24 @@
 {
  "agencies": [
   [
+   "Homeland Security Department",
+   4
+  ],
+  [
+   "Labor Department",
+   4
+  ],
+  [
+   "Employment and Training Administration",
+   3
+  ],
+  [
    "Health and Human Services Department",
    3
   ],
   [
    "Centers for Medicare & Medicaid Services",
    3
-  ],
-  [
-   "Homeland Security Department",
-   3
-  ],
-  [
-   "Labor Department",
-   3
-  ],
-  [
-   "Employment and Training Administration",
-   2
   ],
   [
    "Treasury Department",
@@ -44,17 +44,29 @@
  "by_type": {
   "Notice": 5,
   "Proposed Rule": 1,
-  "Rule": 5
+  "Rule": 6
  },
  "by_year": {
   "2024": 4,
   "2025": 4,
-  "2026": 3
+  "2026": 4
  },
  "complete": true,
  "first": "2024-12-02",
- "last": "2026-11-09",
+ "last": "2026-12-11",
  "latest": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -180,6 +192,18 @@
  "rules": [
   {
    "a": [
+    "Homeland Security Department",
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "d": "2026-12-11",
+   "k": "Rule",
+   "n": "2026-25257",
+   "t": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
+  },
+  {
+   "a": [
     "Health and Human Services Department",
     "Centers for Medicare & Medicaid Services"
    ],
@@ -248,5 +272,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-83%22+%7C+%22Pub.+L.+118-83%22+%7C+%22P.L.+118-83%22&order=newest",
  "term": "\"Public Law 118-83\" | \"Pub. L. 118-83\" | \"P.L. 118-83\"",
- "total": 11
+ "total": 12
 }
