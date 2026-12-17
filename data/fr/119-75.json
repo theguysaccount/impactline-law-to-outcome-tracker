@@ -50,18 +50,28 @@
   ]
  ],
  "by_type": {
-  "Notice": 45,
+  "Notice": 46,
   "Presidential Document": 1,
   "Proposed Rule": 13,
   "Rule": 8
  },
  "by_year": {
-  "2026": 67
+  "2026": 68
  },
  "complete": true,
  "first": "2026-02-12",
- "last": "2026-12-15",
+ "last": "2026-12-17",
  "latest": [
+  {
+   "a": [
+    "Housing and Urban Development Department"
+   ],
+   "d": "2026-12-17",
+   "k": "Notice",
+   "n": "2026-25674",
+   "t": "Notice of Annual Factors for Determining Administrative Fees for the Section 8 Housing Choice Voucher, Mainstream, and Moderate Rehabilitation Programs",
+   "u": "https://www.federalregister.gov/documents/2026/12/17/2026-25674/notice-of-annual-factors-for-determining-administrative-fees-for-the-section-8-housing-choice"
+  },
   {
    "a": [
     "Small Business Administration"
@@ -209,17 +219,6 @@
    "n": "2026-22471",
    "t": "Determination With Respect to Syria",
    "u": "https://www.federalregister.gov/documents/2026/11/04/2026-22471/determination-with-respect-to-syria"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Office of the Secretary"
-   ],
-   "d": "2026-11-03",
-   "k": "Rule",
-   "n": "2026-22380",
-   "t": "Nondiscrimination on the Basis of Disability in Programs or Activities Receiving Federal Financial Assistance",
-   "u": "https://www.federalregister.gov/documents/2026/11/03/2026-22380/nondiscrimination-on-the-basis-of-disability-in-programs-or-activities-receiving-federal-financial"
   }
  ],
  "law": "119-75",
@@ -392,5 +391,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-75%22+%7C+%22Pub.+L.+119-75%22+%7C+%22P.L.+119-75%22&order=newest",
  "term": "\"Public Law 119-75\" | \"Pub. L. 119-75\" | \"P.L. 119-75\"",
- "total": 67
+ "total": 68
 }

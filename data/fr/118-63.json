@@ -2,11 +2,11 @@
  "agencies": [
   [
    "Transportation Department",
-   79
+   80
   ],
   [
    "Federal Aviation Administration",
-   64
+   65
   ],
   [
    "Office of the Secretary",
@@ -50,19 +50,30 @@
   ]
  ],
  "by_type": {
-  "Notice": 34,
+  "Notice": 35,
   "Proposed Rule": 22,
   "Rule": 28
  },
  "by_year": {
   "2024": 20,
   "2025": 23,
-  "2026": 41
+  "2026": 42
  },
  "complete": true,
  "first": "2024-06-11",
- "last": "2026-11-23",
+ "last": "2026-12-16",
  "latest": [
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Aviation Administration"
+   ],
+   "d": "2026-12-16",
+   "k": "Notice",
+   "n": "2026-25553",
+   "t": "Aviation Rulemaking Advisory Committee; Re-Establishment",
+   "u": "https://www.federalregister.gov/documents/2026/12/16/2026-25553/aviation-rulemaking-advisory-committee-re-establishment"
+  },
   {
    "a": [
     "Transportation Department",
@@ -215,17 +226,6 @@
    "n": "2026-13546",
    "t": "Ensuring Passenger Safety by Preempting Duty and Rest Requirements",
    "u": "https://www.federalregister.gov/documents/2026/07/06/2026-13546/ensuring-passenger-safety-by-preempting-duty-and-rest-requirements"
-  },
-  {
-   "a": [
-    "Transportation Department",
-    "Office of the Secretary"
-   ],
-   "d": "2026-07-02",
-   "k": "Rule",
-   "n": "2026-13450",
-   "t": "Increasing Flexibility on Disclosure of Airline Ancillary Fees",
-   "u": "https://www.federalregister.gov/documents/2026/07/02/2026-13450/increasing-flexibility-on-disclosure-of-airline-ancillary-fees"
   }
  ],
  "law": "118-63",
@@ -398,5 +398,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-63%22+%7C+%22Pub.+L.+118-63%22+%7C+%22P.L.+118-63%22&order=newest",
  "term": "\"Public Law 118-63\" | \"Pub. L. 118-63\" | \"P.L. 118-63\"",
- "total": 84
+ "total": 85
 }

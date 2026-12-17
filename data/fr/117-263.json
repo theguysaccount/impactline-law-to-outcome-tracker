@@ -21,6 +21,10 @@
    12
   ],
   [
+   "Securities and Exchange Commission",
+   10
+  ],
+  [
    "National Oceanic and Atmospheric Administration",
    10
   ],
@@ -37,10 +41,6 @@
    10
   ],
   [
-   "Securities and Exchange Commission",
-   9
-  ],
-  [
    "State Department",
    8
   ],
@@ -52,19 +52,29 @@
  "by_type": {
   "Notice": 27,
   "Presidential Document": 10,
-  "Proposed Rule": 45,
+  "Proposed Rule": 46,
   "Rule": 55
  },
  "by_year": {
   "2023": 53,
   "2024": 55,
   "2025": 8,
-  "2026": 21
+  "2026": 22
  },
  "complete": true,
  "first": "2023-01-06",
- "last": "2026-12-14",
+ "last": "2026-12-17",
  "latest": [
+  {
+   "a": [
+    "Securities and Exchange Commission"
+   ],
+   "d": "2026-12-17",
+   "k": "Proposed Rule",
+   "n": "2026-25756",
+   "t": "Short Position and Short Activity Reporting",
+   "u": "https://www.federalregister.gov/documents/2026/12/17/2026-25756/short-position-and-short-activity-reporting"
+  },
   {
    "a": [
     "Federal Deposit Insurance Corporation"
@@ -214,20 +224,20 @@
    "n": "2026-08997",
    "t": "Self-Regulatory Organizations; Municipal Securities Rulemaking Board; Notice of Filing of a Proposed Rule Change To Amend MSRB Rule G-12(c) To Codify and Retire or Revise Certain Existing Interpretive Guidance on Confirmation Requirements for Those Inter-Dealer Municipal Securities Transactions That",
    "u": "https://www.federalregister.gov/documents/2026/05/07/2026-08997/self-regulatory-organizations-municipal-securities-rulemaking-board-notice-of-filing-of-a-proposed"
-  },
-  {
-   "a": [
-    "State Department"
-   ],
-   "d": "2026-04-27",
-   "k": "Rule",
-   "n": "2026-08148",
-   "t": "Security Review Committee",
-   "u": "https://www.federalregister.gov/documents/2026/04/27/2026-08148/security-review-committee"
   }
  ],
  "law": "117-263",
  "rules": [
+  {
+   "a": [
+    "Securities and Exchange Commission"
+   ],
+   "d": "2026-12-17",
+   "k": "Proposed Rule",
+   "n": "2026-25756",
+   "t": "Short Position and Short Activity Reporting",
+   "u": "https://www.federalregister.gov/documents/2026/12/17/2026-25756/short-position-and-short-activity-reporting"
+  },
   {
    "a": [
     "Treasury Department",
@@ -378,20 +388,9 @@
    "n": "2026-00178",
    "t": "Removal of National Environmental Policy Act Implementing Regulations",
    "u": "https://www.federalregister.gov/documents/2026/01/08/2026-00178/removal-of-national-environmental-policy-act-implementing-regulations"
-  },
-  {
-   "a": [
-    "Commerce Department",
-    "National Oceanic and Atmospheric Administration"
-   ],
-   "d": "2026-01-05",
-   "k": "Proposed Rule",
-   "n": "2025-24264",
-   "t": "Atlantic Highly Migratory Species; Revisions to Commercial Atlantic Blacknose and Recreational Atlantic Shark Fisheries Management Measures",
-   "u": "https://www.federalregister.gov/documents/2026/01/05/2025-24264/atlantic-highly-migratory-species-revisions-to-commercial-atlantic-blacknose-and-recreational"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-263%22+%7C+%22Pub.+L.+117-263%22+%7C+%22P.L.+117-263%22&order=newest",
  "term": "\"Public Law 117-263\" | \"Pub. L. 117-263\" | \"P.L. 117-263\"",
- "total": 137
+ "total": 138
 }

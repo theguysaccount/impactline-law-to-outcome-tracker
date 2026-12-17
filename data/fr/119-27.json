@@ -6,7 +6,7 @@
   ],
   [
    "Securities and Exchange Commission",
-   8
+   9
   ],
   [
    "Federal Deposit Insurance Corporation",
@@ -47,17 +47,27 @@
  ],
  "by_type": {
   "Notice": 8,
-  "Proposed Rule": 19,
+  "Proposed Rule": 20,
   "Rule": 5
  },
  "by_year": {
   "2025": 3,
-  "2026": 29
+  "2026": 30
  },
  "complete": true,
  "first": "2025-08-18",
- "last": "2026-12-14",
+ "last": "2026-12-17",
  "latest": [
+  {
+   "a": [
+    "Securities and Exchange Commission"
+   ],
+   "d": "2026-12-17",
+   "k": "Proposed Rule",
+   "n": "2026-25711",
+   "t": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+   "u": "https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security"
+  },
   {
    "a": [
     "Securities and Exchange Commission"
@@ -199,20 +209,20 @@
    "n": "2026-17183",
    "t": "Regulation Crypto Assets",
    "u": "https://www.federalregister.gov/documents/2026/08/21/2026-17183/regulation-crypto-assets"
-  },
-  {
-   "a": [
-    "Treasury Department"
-   ],
-   "d": "2026-08-18",
-   "k": "Proposed Rule",
-   "n": "2026-16796",
-   "t": "GENIUS Act Regulations on Payment Stablecoin Issuance, Offer, and Sale",
-   "u": "https://www.federalregister.gov/documents/2026/08/18/2026-16796/genius-act-regulations-on-payment-stablecoin-issuance-offer-and-sale"
   }
  ],
  "law": "119-27",
  "rules": [
+  {
+   "a": [
+    "Securities and Exchange Commission"
+   ],
+   "d": "2026-12-17",
+   "k": "Proposed Rule",
+   "n": "2026-25711",
+   "t": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+   "u": "https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security"
+  },
   {
    "a": [
     "Securities and Exchange Commission"
@@ -356,20 +366,9 @@
    "n": "2026-07104",
    "t": "Occupations That Customarily and Regularly Received Tips; Definition of Qualified Tips",
    "u": "https://www.federalregister.gov/documents/2026/04/13/2026-07104/occupations-that-customarily-and-regularly-received-tips-definition-of-qualified-tips"
-  },
-  {
-   "a": [
-    "Treasury Department",
-    "Financial Crimes Enforcement Network"
-   ],
-   "d": "2026-04-10",
-   "k": "Proposed Rule",
-   "n": "2026-07033",
-   "t": "Anti-Money Laundering and Countering the Financing of Terrorism Programs",
-   "u": "https://www.federalregister.gov/documents/2026/04/10/2026-07033/anti-money-laundering-and-countering-the-financing-of-terrorism-programs"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-27%22+%7C+%22Pub.+L.+119-27%22+%7C+%22P.L.+119-27%22&order=newest",
  "term": "\"Public Law 119-27\" | \"Pub. L. 119-27\" | \"P.L. 119-27\"",
- "total": 32
+ "total": 33
 }

@@ -2,11 +2,11 @@
  "agencies": [
   [
    "Justice Department",
-   54
+   55
   ],
   [
    "Drug Enforcement Administration",
-   54
+   55
   ],
   [
    "Health and Human Services Department",
@@ -18,19 +18,30 @@
   ]
  ],
  "by_type": {
-  "Notice": 54,
+  "Notice": 55,
   "Proposed Rule": 1
  },
  "by_year": {
   "2023": 34,
   "2024": 9,
   "2025": 5,
-  "2026": 7
+  "2026": 8
  },
  "complete": true,
  "first": "2023-02-02",
- "last": "2026-10-19",
+ "last": "2026-12-17",
  "latest": [
+  {
+   "a": [
+    "Justice Department",
+    "Drug Enforcement Administration"
+   ],
+   "d": "2026-12-17",
+   "k": "Notice",
+   "n": "2026-25683",
+   "t": "Thomas Sharon, N.P.; Decision and Order",
+   "u": "https://www.federalregister.gov/documents/2026/12/17/2026-25683/thomas-sharon-np-decision-and-order"
+  },
   {
    "a": [
     "Justice Department",
@@ -184,17 +195,6 @@
    "n": "2024-23482",
    "t": "Midtown Specialty RX; Decision and Order",
    "u": "https://www.federalregister.gov/documents/2024/10/10/2024-23482/midtown-specialty-rx-decision-and-order"
-  },
-  {
-   "a": [
-    "Justice Department",
-    "Drug Enforcement Administration"
-   ],
-   "d": "2024-07-24",
-   "k": "Notice",
-   "n": "2024-16213",
-   "t": "Carrie L. Madej, DO; Decision and Order",
-   "u": "https://www.federalregister.gov/documents/2024/07/24/2024-16213/carrie-l-madej-do-decision-and-order"
   }
  ],
  "law": "117-215",
@@ -213,5 +213,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-215%22+%7C+%22Pub.+L.+117-215%22+%7C+%22P.L.+117-215%22&order=newest",
  "term": "\"Public Law 117-215\" | \"Pub. L. 117-215\" | \"P.L. 117-215\"",
- "total": 55
+ "total": 56
 }

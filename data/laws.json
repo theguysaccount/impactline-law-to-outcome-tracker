@@ -13321,7 +13321,7 @@
    "title": "Changing Age-Determined Eligibility To Student Incentive Payments Act",
    "title_source": "law text",
    "xml_bytes": 5828,
-   "xml_sha256": "420a46959538f977c4c76e7821b5264f651e9f7afbc3e956d589f95397e28a13"
+   "xml_sha256": "857bc313e35bafc2f5a4438aaeea206b5ee01579ddf363a9d23a6e387952fa78"
   },
   {
    "also_called": "",
@@ -13511,7 +13511,7 @@
    "title": "Disapproving the action of the District of Columbia Council in approving the Revised Criminal Code Act of 2022.",
    "title_source": "Congress.gov",
    "xml_bytes": 4205,
-   "xml_sha256": "4d534310af2e97818dead7c7907404ef597d86c47f94841d4a0ae1cb0ece91cb"
+   "xml_sha256": "fc7be7d206f22387154444ed9e8a7ddaed4c23c9cc19ef9748b98021716b786a"
   },
   {
    "also_called": "",
@@ -25061,7 +25061,7 @@
  "sources": {
   "117": {
    "bytes": 9490614,
-   "checked_at": "2026-12-16T22:47:09Z",
+   "checked_at": "2026-12-17T14:18:22Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
    "modified": "09-Dec-2026 17:36",
@@ -25071,19 +25071,19 @@
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117-public.zip"
   },
   "118": {
-   "bytes": 5016235,
-   "checked_at": "2026-12-16T22:47:09Z",
+   "bytes": 5016237,
+   "checked_at": "2026-12-17T14:18:22Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
-   "modified": "27-Oct-2026 16:44",
-   "retrieved_at": "2026-11-10T08:56:30Z",
-   "sha256": "92192f2582a8a30d59dcd2204c1f25d7fc6d0ea384ace3ae36848e1cd71a2542",
-   "stamp": "27-Oct-2026 16:44|5016235",
+   "modified": "17-Dec-2026 00:56",
+   "retrieved_at": "2026-12-17T14:18:22Z",
+   "sha256": "4d1f9261760333e9ff9f6d88185010e475d7d5fcce9609b28d394037eab8ed33",
+   "stamp": "17-Dec-2026 00:56|5016237",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/118/public/PLAW-118-public.zip"
   },
   "119": {
    "bytes": 3453808,
-   "checked_at": "2026-12-16T22:47:09Z",
+   "checked_at": "2026-12-17T14:18:22Z",
    "laws": 154,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
    "modified": "14-Dec-2026 13:26",
@@ -25093,7 +25093,7 @@
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
   }
  },
- "updated_at": "2026-12-15T03:33:23Z",
+ "updated_at": "2026-12-17T14:18:22Z",
  "window": {
   "congresses": [
    117,
