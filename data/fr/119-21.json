@@ -46,22 +46,32 @@
   ],
   [
    "Federal Communications Commission",
-   10
+   11
   ]
  ],
  "by_type": {
   "Notice": 126,
   "Proposed Rule": 63,
-  "Rule": 62
+  "Rule": 63
  },
  "by_year": {
   "2025": 49,
-  "2026": 202
+  "2026": 203
  },
  "complete": true,
  "first": "2025-07-22",
- "last": "2026-12-11",
+ "last": "2026-12-18",
  "latest": [
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-18",
+   "k": "Rule",
+   "n": "2026-25772",
+   "t": "Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band",
+   "u": "https://www.federalregister.gov/documents/2026/12/18/2026-25772/upper-c-band-398-42-ghz-expanding-flexible-use-of-the-37-to-42-ghz-band"
+  },
   {
    "a": [
     "Homeland Security Department",
@@ -214,20 +224,20 @@
    "n": "2026-22743",
    "t": "Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
    "u": "https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other"
-  },
-  {
-   "a": [
-    "Education Department"
-   ],
-   "d": "2026-11-05",
-   "k": "Proposed Rule",
-   "n": "2026-22615",
-   "t": "Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions",
-   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22615/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions"
   }
  ],
  "law": "119-21",
  "rules": [
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-18",
+   "k": "Rule",
+   "n": "2026-25772",
+   "t": "Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band",
+   "u": "https://www.federalregister.gov/documents/2026/12/18/2026-25772/upper-c-band-398-42-ghz-expanding-flexible-use-of-the-37-to-42-ghz-band"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -378,19 +388,9 @@
    "n": "2026-21024",
    "t": "Imposition and Collection of Civil Penalties for Certain Immigration-Related Violations",
    "u": "https://www.federalregister.gov/documents/2026/10/14/2026-21024/imposition-and-collection-of-civil-penalties-for-certain-immigration-related-violations"
-  },
-  {
-   "a": [
-    "Homeland Security Department"
-   ],
-   "d": "2026-10-14",
-   "k": "Rule",
-   "n": "2026-20955",
-   "t": "Removal of Automatic Extensions for Certain Employment Authorization Documents",
-   "u": "https://www.federalregister.gov/documents/2026/10/14/2026-20955/removal-of-automatic-extensions-for-certain-employment-authorization-documents"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-21%22+%7C+%22Pub.+L.+119-21%22+%7C+%22P.L.+119-21%22&order=newest",
  "term": "\"Public Law 119-21\" | \"Pub. L. 119-21\" | \"P.L. 119-21\"",
- "total": 251
+ "total": 252
 }

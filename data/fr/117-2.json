@@ -53,7 +53,7 @@
   "Notice": 242,
   "Presidential Document": 4,
   "Proposed Rule": 42,
-  "Rule": 62
+  "Rule": 63
  },
  "by_year": {
   "2021": 121,
@@ -61,12 +61,22 @@
   "2023": 46,
   "2024": 50,
   "2025": 21,
-  "2026": 14
+  "2026": 15
  },
  "complete": true,
  "first": "2021-03-22",
- "last": "2026-11-25",
+ "last": "2026-12-18",
  "latest": [
+  {
+   "a": [
+    "National Credit Union Administration"
+   ],
+   "d": "2026-12-18",
+   "k": "Rule",
+   "n": "2026-25860",
+   "t": "Treatment of Certain Emergency Amendments in the Capital Adequacy Rule",
+   "u": "https://www.federalregister.gov/documents/2026/12/18/2026-25860/treatment-of-certain-emergency-amendments-in-the-capital-adequacy-rule"
+  },
   {
    "a": [
     "Treasury Department"
@@ -215,21 +225,20 @@
    "n": "2026-00254",
    "t": "Backup Withholding on Third Party Network Transactions",
    "u": "https://www.federalregister.gov/documents/2026/01/09/2026-00254/backup-withholding-on-third-party-network-transactions"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Office of the Secretary"
-   ],
-   "d": "2025-11-28",
-   "k": "Notice",
-   "n": "2025-21332",
-   "t": "Federal Financial Participation in State Assistance Expenditures; Federal Matching Shares for Medicaid, the Children's Health Insurance Program, and Aid to Needy Aged, Blind, or Disabled Persons for October 1, 2026, Through September 30, 2027",
-   "u": "https://www.federalregister.gov/documents/2025/11/28/2025-21332/federal-financial-participation-in-state-assistance-expenditures-federal-matching-shares-for"
   }
  ],
  "law": "117-2",
  "rules": [
+  {
+   "a": [
+    "National Credit Union Administration"
+   ],
+   "d": "2026-12-18",
+   "k": "Rule",
+   "n": "2026-25860",
+   "t": "Treatment of Certain Emergency Amendments in the Capital Adequacy Rule",
+   "u": "https://www.federalregister.gov/documents/2026/12/18/2026-25860/treatment-of-certain-emergency-amendments-in-the-capital-adequacy-rule"
+  },
   {
    "a": [
     "Agriculture Department",
@@ -380,20 +389,9 @@
    "n": "2025-00728",
    "t": "Certain Employee Remuneration in Excess of $1,000,000 Under Internal Revenue Code Section 162(m)",
    "u": "https://www.federalregister.gov/documents/2025/01/16/2025-00728/certain-employee-remuneration-in-excess-of-1000000-under-internal-revenue-code-section-162m"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Office of the Secretary"
-   ],
-   "d": "2025-01-15",
-   "k": "Rule",
-   "n": "2025-00640",
-   "t": "Patient Protection and Affordable Care Act; HHS Notice of Benefit and Payment Parameters for 2026; and Basic Health Program",
-   "u": "https://www.federalregister.gov/documents/2025/01/15/2025-00640/patient-protection-and-affordable-care-act-hhs-notice-of-benefit-and-payment-parameters-for-2026-and"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-2%22+%7C+%22Pub.+L.+117-2%22+%7C+%22P.L.+117-2%22&order=newest",
  "term": "\"Public Law 117-2\" | \"Pub. L. 117-2\" | \"P.L. 117-2\"",
- "total": 350
+ "total": 351
 }

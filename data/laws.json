@@ -118,11 +118,11 @@
    "parts": [],
    "sections": 2,
    "short_title": "Pit River Land Transfer Act of 2026",
-   "stat": "139 Stat. 1131",
+   "stat": "140 Stat. 1131",
    "title": "Pit River Land Transfer Act of 2026",
    "title_source": "law text",
    "xml_bytes": 12445,
-   "xml_sha256": "e1e885699f3b4c523e7d919c9f95a719a69531a63dd8407bdc40ffa0a5b4bd63"
+   "xml_sha256": "2435b8b356e013760e8bf6dde4e370be5b7aea718374794cc55ea0f7138536e0"
   },
   {
    "also_called": "",
@@ -149,11 +149,11 @@
    "parts": [],
    "sections": 2,
    "short_title": "Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
-   "stat": "139 Stat. 1129",
+   "stat": "140 Stat. 1129",
    "title": "Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
    "title_source": "law text",
    "xml_bytes": 14702,
-   "xml_sha256": "45e1d173931ab36393ffa0d75dcdb646507272a34717573de8335dae91e2c975"
+   "xml_sha256": "57bd97f73fba9745b44824a68713b974723a7f065ef706259b57f24f14d5f022"
   },
   {
    "also_called": "",
@@ -25061,7 +25061,7 @@
  "sources": {
   "117": {
    "bytes": 9490614,
-   "checked_at": "2026-12-17T19:59:44Z",
+   "checked_at": "2026-12-18T13:48:45Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
    "modified": "09-Dec-2026 17:36",
@@ -25072,7 +25072,7 @@
   },
   "118": {
    "bytes": 5016237,
-   "checked_at": "2026-12-17T19:59:44Z",
+   "checked_at": "2026-12-18T13:48:45Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
    "modified": "17-Dec-2026 00:56",
@@ -25082,18 +25082,18 @@
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/118/public/PLAW-118-public.zip"
   },
   "119": {
-   "bytes": 3453808,
-   "checked_at": "2026-12-17T19:59:44Z",
+   "bytes": 3453783,
+   "checked_at": "2026-12-18T13:48:45Z",
    "laws": 154,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
-   "modified": "14-Dec-2026 13:26",
-   "retrieved_at": "2026-12-15T03:33:23Z",
-   "sha256": "6d7125944d3864469c31adf097b4e9fc767fa35f8fad6545bf95085384c93031",
-   "stamp": "14-Dec-2026 13:26|3453808",
+   "modified": "17-Dec-2026 21:55",
+   "retrieved_at": "2026-12-18T13:48:45Z",
+   "sha256": "68ac4da862c5dc8ce563c732f470e7ba029ce322f42fca1d19204257d2959e4e",
+   "stamp": "17-Dec-2026 21:55|3453783",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
   }
  },
- "updated_at": "2026-12-17T14:18:22Z",
+ "updated_at": "2026-12-18T13:48:45Z",
  "window": {
   "congresses": [
    117,
