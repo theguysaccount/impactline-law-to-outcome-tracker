@@ -29,12 +29,12 @@
    22
   ],
   [
-   "Interior Department",
+   "Agriculture Department",
    20
   ],
   [
-   "Agriculture Department",
-   19
+   "Interior Department",
+   20
   ],
   [
    "Land Management Bureau",
@@ -52,16 +52,27 @@
  "by_type": {
   "Notice": 126,
   "Proposed Rule": 63,
-  "Rule": 63
+  "Rule": 64
  },
  "by_year": {
   "2025": 49,
-  "2026": 203
+  "2026": 204
  },
  "complete": true,
  "first": "2025-07-22",
- "last": "2026-12-18",
+ "last": "2026-12-21",
  "latest": [
+  {
+   "a": [
+    "Agriculture Department",
+    "Commodity Credit Corporation"
+   ],
+   "d": "2026-12-21",
+   "k": "Rule",
+   "n": "2026-25913",
+   "t": "Organic Certification Cost Share Program (OCCSP); Extension of Application Deadline",
+   "u": "https://www.federalregister.gov/documents/2026/12/21/2026-25913/organic-certification-cost-share-program-occsp-extension-of-application-deadline"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -213,21 +224,21 @@
    "n": "2026-22781",
    "t": "Technical Corrections of Commercial Space Transportation Regulations",
    "u": "https://www.federalregister.gov/documents/2026/11/09/2026-22781/technical-corrections-of-commercial-space-transportation-regulations"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Medicare & Medicaid Services"
-   ],
-   "d": "2026-11-09",
-   "k": "Rule",
-   "n": "2026-22743",
-   "t": "Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
-   "u": "https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other"
   }
  ],
  "law": "119-21",
  "rules": [
+  {
+   "a": [
+    "Agriculture Department",
+    "Commodity Credit Corporation"
+   ],
+   "d": "2026-12-21",
+   "k": "Rule",
+   "n": "2026-25913",
+   "t": "Organic Certification Cost Share Program (OCCSP); Extension of Application Deadline",
+   "u": "https://www.federalregister.gov/documents/2026/12/21/2026-25913/organic-certification-cost-share-program-occsp-extension-of-application-deadline"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -376,21 +387,9 @@
    "n": "2026-21056",
    "t": "Premium Tax Credit",
    "u": "https://www.federalregister.gov/documents/2026/10/15/2026-21056/premium-tax-credit"
-  },
-  {
-   "a": [
-    "Homeland Security Department",
-    "Justice Department",
-    "Executive Office for Immigration Review"
-   ],
-   "d": "2026-10-14",
-   "k": "Rule",
-   "n": "2026-21024",
-   "t": "Imposition and Collection of Civil Penalties for Certain Immigration-Related Violations",
-   "u": "https://www.federalregister.gov/documents/2026/10/14/2026-21024/imposition-and-collection-of-civil-penalties-for-certain-immigration-related-violations"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-21%22+%7C+%22Pub.+L.+119-21%22+%7C+%22P.L.+119-21%22&order=newest",
  "term": "\"Public Law 119-21\" | \"Pub. L. 119-21\" | \"P.L. 119-21\"",
- "total": 252
+ "total": 253
 }

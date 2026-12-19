@@ -2,6 +2,99 @@
  "laws": [
   {
    "also_called": "",
+   "approved": "2026-12-09",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 5235",
+    "number": "5235",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5235"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-160",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ160",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ160/pdf/PLAW-119publ160.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ160/html/PLAW-119publ160.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ160.xml"
+   },
+   "number": 160,
+   "official_title": "To amend title 41, United States Code, to prohibit minimum educational requirements for proposed contractor personnel in certain contract solicitations, and for other purposes.",
+   "parts": [],
+   "sections": 2,
+   "short_title": "Skills-Based Federal Contracting Act of 2025",
+   "stat": "140 Stat. 1333",
+   "title": "Skills-Based Federal Contracting Act of 2025",
+   "title_source": "law text",
+   "xml_bytes": 15737,
+   "xml_sha256": "dfa52274affc80f421f239286edd72279608642ea58521984d8ce4efd1442527"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-12-09",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 1190",
+    "number": "1190",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1190"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-158",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ158",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ158/pdf/PLAW-119publ158.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ158/html/PLAW-119publ158.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ158.xml"
+   },
+   "number": 158,
+   "official_title": "To amend the Securities Exchange Act of 1934 to expand access to capital for rural-area small businesses, and for other purposes.",
+   "parts": [],
+   "sections": 2,
+   "short_title": "Expanding Access to Capital for Rural Job Creators Act",
+   "stat": "140 Stat. 1327",
+   "title": "Expanding Access to Capital for Rural Job Creators Act",
+   "title_source": "law text",
+   "xml_bytes": 6150,
+   "xml_sha256": "5f810b42de8f6d573273105c451be052601af3b112172257fa52ee9be1fb6333"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-12-09",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 1155",
+    "number": "1155",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1155"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-157",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ157",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ157/pdf/PLAW-119publ157.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ157/html/PLAW-119publ157.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ157.xml"
+   },
+   "number": 157,
+   "official_title": "To amend the Internal Revenue Code of 1986 to allow taxpayers to elect to receive certain replacement refunds electronically.",
+   "parts": [],
+   "sections": 2,
+   "short_title": "Recovery of Stolen Checks Act",
+   "stat": "140 Stat. 1326",
+   "title": "Recovery of Stolen Checks Act",
+   "title_source": "law text",
+   "xml_bytes": 7516,
+   "xml_sha256": "420163938eca8cdcd80d46b1d1c46178fca997a5973a211ac43c4fe4b54bd820"
+  },
+  {
+   "also_called": "",
    "approved": "2026-12-02",
    "approved_from": "metadata",
    "bill": {
@@ -25061,7 +25154,7 @@
  "sources": {
   "117": {
    "bytes": 9490614,
-   "checked_at": "2026-12-18T13:48:45Z",
+   "checked_at": "2026-12-19T13:12:16Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
    "modified": "09-Dec-2026 17:36",
@@ -25072,7 +25165,7 @@
   },
   "118": {
    "bytes": 5016237,
-   "checked_at": "2026-12-18T13:48:45Z",
+   "checked_at": "2026-12-19T13:12:16Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
    "modified": "17-Dec-2026 00:56",
@@ -25082,18 +25175,18 @@
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/118/public/PLAW-118-public.zip"
   },
   "119": {
-   "bytes": 3453783,
-   "checked_at": "2026-12-18T13:48:45Z",
-   "laws": 154,
+   "bytes": 3462885,
+   "checked_at": "2026-12-19T13:12:16Z",
+   "laws": 157,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
-   "modified": "17-Dec-2026 21:55",
-   "retrieved_at": "2026-12-18T13:48:45Z",
-   "sha256": "68ac4da862c5dc8ce563c732f470e7ba029ce322f42fca1d19204257d2959e4e",
-   "stamp": "17-Dec-2026 21:55|3453783",
+   "modified": "18-Dec-2026 20:25",
+   "retrieved_at": "2026-12-19T13:12:16Z",
+   "sha256": "8e6bfb6aba92e95b26c3e3a950d9a9fdac404fb30388bfb5c6f4808f3d52ab22",
+   "stamp": "18-Dec-2026 20:25|3462885",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
   }
  },
- "updated_at": "2026-12-18T13:48:45Z",
+ "updated_at": "2026-12-19T13:12:16Z",
  "window": {
   "congresses": [
    117,

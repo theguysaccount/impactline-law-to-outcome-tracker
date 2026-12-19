@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Federal Communications Commission",
-   153
+   155
   ],
   [
    "Securities and Exchange Commission",
@@ -39,19 +39,39 @@
  ],
  "by_type": {
   "Notice": 2,
-  "Proposed Rule": 155,
+  "Proposed Rule": 157,
   "Rule": 3
  },
  "by_year": {
   "2023": 9,
   "2024": 54,
   "2025": 54,
-  "2026": 43
+  "2026": 45
  },
  "complete": true,
  "first": "2023-10-30",
- "last": "2026-12-11",
+ "last": "2026-12-21",
  "latest": [
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-21",
+   "k": "Proposed Rule",
+   "n": "2026-25976",
+   "t": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
+   "u": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz"
+  },
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-21",
+   "k": "Proposed Rule",
+   "n": "2026-25973",
+   "t": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
+   "u": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -181,26 +201,6 @@
    "n": "2026-17767",
    "t": "Promoting Telehealth in Rural America",
    "u": "https://www.federalregister.gov/documents/2026/08/31/2026-17767/promoting-telehealth-in-rural-america"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-08-31",
-   "k": "Proposed Rule",
-   "n": "2026-17761",
-   "t": "Maximizing Efficiencies in Universal Service Administration",
-   "u": "https://www.federalregister.gov/documents/2026/08/31/2026-17761/maximizing-efficiencies-in-universal-service-administration"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-08-14",
-   "k": "Proposed Rule",
-   "n": "2026-16590",
-   "t": "FCC To Review E-Rate Program To Ensure Congress's Vision",
-   "u": "https://www.federalregister.gov/documents/2026/08/14/2026-16590/fcc-to-review-e-rate-program-to-ensure-congresss-vision"
   }
  ],
  "law": "118-9",
@@ -209,6 +209,26 @@
    "a": [
     "Federal Communications Commission"
    ],
+   "d": "2026-12-21",
+   "k": "Proposed Rule",
+   "n": "2026-25976",
+   "t": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
+   "u": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz"
+  },
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-21",
+   "k": "Proposed Rule",
+   "n": "2026-25973",
+   "t": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
+   "u": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from"
+  },
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
    "d": "2026-12-11",
    "k": "Proposed Rule",
    "n": "2026-25281",
@@ -334,29 +354,9 @@
    "n": "2026-17767",
    "t": "Promoting Telehealth in Rural America",
    "u": "https://www.federalregister.gov/documents/2026/08/31/2026-17767/promoting-telehealth-in-rural-america"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-08-31",
-   "k": "Proposed Rule",
-   "n": "2026-17761",
-   "t": "Maximizing Efficiencies in Universal Service Administration",
-   "u": "https://www.federalregister.gov/documents/2026/08/31/2026-17761/maximizing-efficiencies-in-universal-service-administration"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-08-14",
-   "k": "Proposed Rule",
-   "n": "2026-16590",
-   "t": "FCC To Review E-Rate Program To Ensure Congress's Vision",
-   "u": "https://www.federalregister.gov/documents/2026/08/14/2026-16590/fcc-to-review-e-rate-program-to-ensure-congresss-vision"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-9%22+%7C+%22Pub.+L.+118-9%22+%7C+%22P.L.+118-9%22&order=newest",
  "term": "\"Public Law 118-9\" | \"Pub. L. 118-9\" | \"P.L. 118-9\"",
- "total": 160
+ "total": 162
 }

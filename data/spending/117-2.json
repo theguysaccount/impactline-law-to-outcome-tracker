@@ -174,7 +174,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 44203520945.12,
+   "amount": 44431535000.68,
    "description": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003525 TO THE NATIONAL TECHNOLOGY&ENGINEERING SOLUTIONS OF SANDIA, LLC (NTESS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY, NATIONAL NUCLEAR SECURITY ADMINISTRATION'S SANDIA NATIONAL LAB",
    "id": "DENA0003525",
    "kind": "contracts",
@@ -184,7 +184,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 31261949828.83,
+   "amount": 31300120218.35,
    "description": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "id": "DEAC0576RL01830",
    "kind": "contracts",
@@ -194,7 +194,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 7953671773.86,
+   "amount": 7971263190.74,
    "description": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003624 TO THE MISSION SUPPORT AND TEST SERVICES LLC (MSTS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY NATIONAL NUCLEAR SECURITY ADMINISTRATION'S NEVADA NATIONAL SECURITY SITE.",
    "id": "DENA0003624",
    "kind": "contracts",
@@ -274,7 +274,7 @@
   {
    "listing": "21.027",
    "name": "CORONAVIRUS STATE AND LOCAL FISCAL RECOVERY FUNDS",
-   "obligations": 349729415642.84
+   "obligations": 349729202939.81
   },
   {
    "listing": "10.551",
@@ -284,12 +284,12 @@
   {
    "listing": "84.425",
    "name": "Education Stabilization Fund",
-   "obligations": 168014276319.82
+   "obligations": 167998256475.7
   },
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 153682699752.31
+   "obligations": 153720397419.36
   },
   {
    "listing": "86.001",
@@ -329,7 +329,7 @@
   {
    "listing": "21.023",
    "name": "Emergency Rental Assistance Program",
-   "obligations": 21206433107.96
+   "obligations": 21194403857.32
   },
   {
    "listing": "93.461",
@@ -339,12 +339,12 @@
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 12760924408.85
+   "obligations": 12762042019.2
   },
   {
    "listing": "20.106",
    "name": "Airport Improvement Program, Infrastructure Investment and Jobs Act Programs, and COVID-19 Airports Programs",
-   "obligations": 11408409444.78
+   "obligations": 11407426627.8
   }
  ],
  "shared_codes": [

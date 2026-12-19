@@ -2,19 +2,19 @@
  "agencies": [
   [
    "Health and Human Services Department",
-   191
+   192
   ],
   [
    "Centers for Medicare & Medicaid Services",
    59
   ],
   [
-   "Agriculture Department",
+   "Food and Drug Administration",
    53
   ],
   [
-   "Food and Drug Administration",
-   52
+   "Agriculture Department",
+   53
   ],
   [
    "Treasury Department",
@@ -52,19 +52,30 @@
  "by_type": {
   "Notice": 285,
   "Presidential Document": 6,
-  "Proposed Rule": 108,
+  "Proposed Rule": 109,
   "Rule": 137
  },
  "by_year": {
   "2023": 214,
   "2024": 163,
   "2025": 76,
-  "2026": 83
+  "2026": 84
  },
  "complete": true,
  "first": "2023-01-11",
- "last": "2026-12-15",
+ "last": "2026-12-21",
  "latest": [
+  {
+   "a": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "d": "2026-12-21",
+   "k": "Proposed Rule",
+   "n": "2026-25972",
+   "t": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
+   "u": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
+  },
   {
    "a": [
     "Housing and Urban Development Department"
@@ -217,21 +228,21 @@
    "n": "2026-20428",
    "t": "Privacy Act of 1974; System of Records",
    "u": "https://www.federalregister.gov/documents/2026/10/06/2026-20428/privacy-act-of-1974-system-of-records"
-  },
+  }
+ ],
+ "law": "117-328",
+ "rules": [
   {
    "a": [
     "Health and Human Services Department",
     "Food and Drug Administration"
    ],
-   "d": "2026-09-22",
-   "k": "Rule",
-   "n": "2026-19350",
-   "t": "Nonclinical Testing Terminology",
-   "u": "https://www.federalregister.gov/documents/2026/09/22/2026-19350/nonclinical-testing-terminology"
-  }
- ],
- "law": "117-328",
- "rules": [
+   "d": "2026-12-21",
+   "k": "Proposed Rule",
+   "n": "2026-25972",
+   "t": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
+   "u": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological"
+  },
   {
    "a": [
     "Homeland Security Department",
@@ -386,20 +397,9 @@
    "n": "2026-17021",
    "t": "Determination of Target Normal Cost and Funding Target for Single-Employer Defined Benefit Plans",
    "u": "https://www.federalregister.gov/documents/2026/08/20/2026-17021/determination-of-target-normal-cost-and-funding-target-for-single-employer-defined-benefit-plans"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Food and Drug Administration"
-   ],
-   "d": "2026-08-17",
-   "k": "Proposed Rule",
-   "n": "2026-16728",
-   "t": "Gastroenterology-Urology Devices; Reclassification of Diagnostic Endoscopic Light Source Systems To Be Renamed Cystoscopic Systems Intended as an Aid for Detection of Bladder Cancer",
-   "u": "https://www.federalregister.gov/documents/2026/08/17/2026-16728/gastroenterology-urology-devices-reclassification-of-diagnostic-endoscopic-light-source-systems-to"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-328%22+%7C+%22Pub.+L.+117-328%22+%7C+%22P.L.+117-328%22&order=newest",
  "term": "\"Public Law 117-328\" | \"Pub. L. 117-328\" | \"P.L. 117-328\"",
- "total": 536
+ "total": 537
 }

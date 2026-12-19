@@ -2,11 +2,11 @@
  "agencies": [
   [
    "Health and Human Services Department",
-   82
+   83
   ],
   [
    "Centers for Medicare & Medicaid Services",
-   71
+   72
   ],
   [
    "Treasury Department",
@@ -50,7 +50,7 @@
   ]
  ],
  "by_type": {
-  "Notice": 129,
+  "Notice": 130,
   "Presidential Document": 7,
   "Proposed Rule": 71,
   "Rule": 76
@@ -60,12 +60,23 @@
   "2023": 91,
   "2024": 85,
   "2025": 44,
-  "2026": 32
+  "2026": 33
  },
  "complete": true,
  "first": "2022-09-07",
- "last": "2026-12-04",
+ "last": "2026-12-21",
  "latest": [
+  {
+   "a": [
+    "Health and Human Services Department",
+    "Centers for Medicare & Medicaid Services"
+   ],
+   "d": "2026-12-21",
+   "k": "Notice",
+   "n": "2026-25858",
+   "t": "Medicare Program; Inflation Reduction Act of 2022 (IRA) Medicare Drug Price Negotiation Program Final Guidance",
+   "u": "https://www.federalregister.gov/documents/2026/12/21/2026-25858/medicare-program-inflation-reduction-act-of-2022-ira-medicare-drug-price-negotiation-program-final"
+  },
   {
    "a": [
     "Agriculture Department"
@@ -215,17 +226,6 @@
    "n": "2026-15633",
    "t": "Notice Regarding 340B Rebate Model Pilot Program",
    "u": "https://www.federalregister.gov/documents/2026/08/03/2026-15633/notice-regarding-340b-rebate-model-pilot-program"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Medicare & Medicaid Services"
-   ],
-   "d": "2026-07-20",
-   "k": "Notice",
-   "n": "2026-14583",
-   "t": "Medicare Program; Inflation Reduction Act of 2022 (IRA) Medicare Drug Price Negotiation Program Draft Guidance; Comment Request",
-   "u": "https://www.federalregister.gov/documents/2026/07/20/2026-14583/medicare-program-inflation-reduction-act-of-2022-ira-medicare-drug-price-negotiation-program-draft"
   }
  ],
  "law": "117-169",
@@ -397,5 +397,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-169%22+%7C+%22Pub.+L.+117-169%22+%7C+%22P.L.+117-169%22&order=newest",
  "term": "\"Public Law 117-169\" | \"Pub. L. 117-169\" | \"P.L. 117-169\"",
- "total": 283
+ "total": 284
 }
