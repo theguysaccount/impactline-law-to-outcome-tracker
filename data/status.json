@@ -1,49 +1,49 @@
 {
  "fr": {
-  "checked_at": "2026-12-20T13:15:21Z",
+  "checked_at": "2026-12-20T19:36:58Z",
   "error": "",
   "last_changed": "2026-12-19T13:12:16Z",
-  "last_success": "2026-12-20T13:15:21Z",
-  "note": "166 laws checked, 0 changed, 0 still due",
+  "last_success": "2026-12-20T19:36:58Z",
+  "note": "0 laws checked, 0 changed, 0 still due",
   "ok": true,
   "waiting": 0,
   "warnings": []
  },
- "http_calls": 170,
+ "http_calls": 10,
  "laws": {
-  "checked_at": "2026-12-20T13:15:21Z",
+  "checked_at": "2026-12-20T19:36:58Z",
   "error": "",
   "last_changed": "2026-12-19T13:12:16Z",
-  "last_success": "2026-12-20T13:15:21Z",
+  "last_success": "2026-12-20T19:36:58Z",
   "note": "793 laws from Congresses 117-119 (unchanged)",
   "ok": true,
   "warnings": []
  },
  "named": {
-  "checked_at": "2026-12-20T13:15:21Z",
+  "checked_at": "2026-12-20T19:36:58Z",
   "error": "",
   "last_changed": "2026-12-19T13:12:16Z",
-  "last_success": "2026-12-20T13:15:21Z",
+  "last_success": "2026-12-20T19:36:58Z",
   "note": "0 laws searched, 0 changed, 0 still due",
   "ok": true,
   "waiting": 0,
   "warnings": []
  },
  "programs": {
-  "checked_at": "2026-12-20T13:15:21Z",
+  "checked_at": "2026-12-20T19:36:58Z",
   "error": "",
   "last_changed": "2026-12-16T02:55:42Z",
-  "last_success": "2026-12-20T13:15:21Z",
+  "last_success": "2026-12-20T19:36:58Z",
   "note": "0 program traces re-read, 0 changed",
   "ok": true,
   "warnings": []
  },
  "tagged": {
-  "checked_at": "2026-12-20T13:15:21Z",
+  "checked_at": "2026-12-20T19:36:58Z",
   "error": "",
-  "last_changed": "2026-12-19T13:12:16Z",
-  "last_success": "2026-12-20T13:15:21Z",
-  "note": "20 laws carry a spending code; 0 re-read, 0 changed",
+  "last_changed": "2026-12-20T19:36:58Z",
+  "last_success": "2026-12-20T19:36:58Z",
+  "note": "20 laws carry a spending code; 1 re-read, 1 changed",
   "ok": true,
   "warnings": []
  }
