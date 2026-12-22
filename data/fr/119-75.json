@@ -50,18 +50,28 @@
   ]
  ],
  "by_type": {
-  "Notice": 46,
+  "Notice": 47,
   "Presidential Document": 1,
   "Proposed Rule": 13,
   "Rule": 8
  },
  "by_year": {
-  "2026": 68
+  "2026": 69
  },
  "complete": true,
  "first": "2026-02-12",
- "last": "2026-12-17",
+ "last": "2026-12-22",
  "latest": [
+  {
+   "a": [
+    "National Credit Union Administration"
+   ],
+   "d": "2026-12-22",
+   "k": "Notice",
+   "n": "2026-25968",
+   "t": "2026 Community Development Revolving Loan Fund",
+   "u": "https://www.federalregister.gov/documents/2026/12/22/2026-25968/2026-community-development-revolving-loan-fund"
+  },
   {
    "a": [
     "Housing and Urban Development Department"
@@ -209,16 +219,6 @@
    "n": "2026-22472",
    "t": "Determination With Respect to Yemen",
    "u": "https://www.federalregister.gov/documents/2026/11/04/2026-22472/determination-with-respect-to-yemen"
-  },
-  {
-   "a": [
-    "State Department"
-   ],
-   "d": "2026-11-04",
-   "k": "Notice",
-   "n": "2026-22471",
-   "t": "Determination With Respect to Syria",
-   "u": "https://www.federalregister.gov/documents/2026/11/04/2026-22471/determination-with-respect-to-syria"
   }
  ],
  "law": "119-75",
@@ -391,5 +391,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-75%22+%7C+%22Pub.+L.+119-75%22+%7C+%22P.L.+119-75%22&order=newest",
  "term": "\"Public Law 119-75\" | \"Pub. L. 119-75\" | \"P.L. 119-75\"",
- "total": 68
+ "total": 69
 }

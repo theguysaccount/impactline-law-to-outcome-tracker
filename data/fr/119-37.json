@@ -2,11 +2,11 @@
  "agencies": [
   [
    "Health and Human Services Department",
-   11
+   12
   ],
   [
    "Food and Drug Administration",
-   7
+   8
   ],
   [
    "Agriculture Department",
@@ -50,19 +50,30 @@
   ]
  ],
  "by_type": {
-  "Notice": 12,
+  "Notice": 13,
   "Presidential Document": 1,
   "Proposed Rule": 6,
   "Rule": 10
  },
  "by_year": {
   "2025": 2,
-  "2026": 27
+  "2026": 28
  },
  "complete": true,
  "first": "2025-12-23",
- "last": "2026-12-11",
+ "last": "2026-12-22",
  "latest": [
+  {
+   "a": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "d": "2026-12-22",
+   "k": "Notice",
+   "n": "2026-26035",
+   "t": "Evaluating Test Methods in Over-the-Counter (OTC) Monographs for OTC Monograph Drugs; Request for Information",
+   "u": "https://www.federalregister.gov/documents/2026/12/22/2026-26035/evaluating-test-methods-in-over-the-counter-otc-monographs-for-otc-monograph-drugs-request-for"
+  },
   {
    "a": [
     "Homeland Security Department",
@@ -215,17 +226,6 @@
    "n": "2026-11050",
    "t": "Notice on Penalty Inflation Adjustments for Civil Monetary Penalties",
    "u": "https://www.federalregister.gov/documents/2026/06/03/2026-11050/notice-on-penalty-inflation-adjustments-for-civil-monetary-penalties"
-  },
-  {
-   "a": [
-    "Agriculture Department",
-    "Agricultural Marketing Service"
-   ],
-   "d": "2026-06-01",
-   "k": "Rule",
-   "n": "2026-10880",
-   "t": "Poultry Grower Payment Systems and Capital Improvement Systems; Delay of Effective Date",
-   "u": "https://www.federalregister.gov/documents/2026/06/01/2026-10880/poultry-grower-payment-systems-and-capital-improvement-systems-delay-of-effective-date"
   }
  ],
  "law": "119-37",
@@ -399,5 +399,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-37%22+%7C+%22Pub.+L.+119-37%22+%7C+%22P.L.+119-37%22&order=newest",
  "term": "\"Public Law 119-37\" | \"Pub. L. 119-37\" | \"P.L. 119-37\"",
- "total": 29
+ "total": 30
 }

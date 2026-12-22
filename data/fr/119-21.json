@@ -30,7 +30,7 @@
   ],
   [
    "Agriculture Department",
-   20
+   21
   ],
   [
    "Interior Department",
@@ -51,17 +51,28 @@
  ],
  "by_type": {
   "Notice": 126,
-  "Proposed Rule": 63,
+  "Proposed Rule": 64,
   "Rule": 64
  },
  "by_year": {
   "2025": 49,
-  "2026": 204
+  "2026": 205
  },
  "complete": true,
  "first": "2025-07-22",
- "last": "2026-12-21",
+ "last": "2026-12-22",
  "latest": [
+  {
+   "a": [
+    "Agriculture Department",
+    "Food and Nutrition Administration"
+   ],
+   "d": "2026-12-22",
+   "k": "Proposed Rule",
+   "n": "2026-26010",
+   "t": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)",
+   "u": "https://www.federalregister.gov/documents/2026/12/22/2026-26010/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program"
+  },
   {
    "a": [
     "Agriculture Department",
@@ -213,21 +224,21 @@
    "n": "2026-22792",
    "t": "Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit Program",
    "u": "https://www.federalregister.gov/documents/2026/11/09/2026-22792/medicare-drug-price-negotiation-program-and-medicare-prescription-drug-benefit-program"
-  },
-  {
-   "a": [
-    "Transportation Department",
-    "Federal Aviation Administration"
-   ],
-   "d": "2026-11-09",
-   "k": "Rule",
-   "n": "2026-22781",
-   "t": "Technical Corrections of Commercial Space Transportation Regulations",
-   "u": "https://www.federalregister.gov/documents/2026/11/09/2026-22781/technical-corrections-of-commercial-space-transportation-regulations"
   }
  ],
  "law": "119-21",
  "rules": [
+  {
+   "a": [
+    "Agriculture Department",
+    "Food and Nutrition Administration"
+   ],
+   "d": "2026-12-22",
+   "k": "Proposed Rule",
+   "n": "2026-26010",
+   "t": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)",
+   "u": "https://www.federalregister.gov/documents/2026/12/22/2026-26010/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program"
+  },
   {
    "a": [
     "Agriculture Department",
@@ -376,20 +387,9 @@
    "n": "2026-21324",
    "t": "Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band",
    "u": "https://www.federalregister.gov/documents/2026/10/19/2026-21324/upper-c-band-398-42-ghz-expanding-flexible-use-of-the-37-to-42-ghz-band"
-  },
-  {
-   "a": [
-    "Treasury Department",
-    "Internal Revenue Service"
-   ],
-   "d": "2026-10-15",
-   "k": "Proposed Rule",
-   "n": "2026-21056",
-   "t": "Premium Tax Credit",
-   "u": "https://www.federalregister.gov/documents/2026/10/15/2026-21056/premium-tax-credit"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-21%22+%7C+%22Pub.+L.+119-21%22+%7C+%22P.L.+119-21%22&order=newest",
  "term": "\"Public Law 119-21\" | \"Pub. L. 119-21\" | \"P.L. 119-21\"",
- "total": 253
+ "total": 254
 }

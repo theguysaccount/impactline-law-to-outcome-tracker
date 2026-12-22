@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Transportation Department",
-   428
+   431
   ],
   [
    "Federal Communications Commission",
@@ -26,7 +26,7 @@
   ],
   [
    "Federal Railroad Administration",
-   58
+   61
   ],
   [
    "Agriculture Department",
@@ -52,7 +52,7 @@
  "by_type": {
   "Notice": 615,
   "Presidential Document": 6,
-  "Proposed Rule": 138,
+  "Proposed Rule": 141,
   "Rule": 159
  },
  "by_year": {
@@ -61,12 +61,45 @@
   "2023": 234,
   "2024": 235,
   "2025": 93,
-  "2026": 114
+  "2026": 117
  },
  "complete": true,
  "first": "2021-11-29",
- "last": "2026-12-18",
+ "last": "2026-12-22",
  "latest": [
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Railroad Administration"
+   ],
+   "d": "2026-12-22",
+   "k": "Proposed Rule",
+   "n": "2026-26026",
+   "t": "Amendments to Safety Glazing Standards Incorporating a Longstanding Waiver for Rail Equipment Movers",
+   "u": "https://www.federalregister.gov/documents/2026/12/22/2026-26026/amendments-to-safety-glazing-standards-incorporating-a-longstanding-waiver-for-rail-equipment-movers"
+  },
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Railroad Administration"
+   ],
+   "d": "2026-12-22",
+   "k": "Proposed Rule",
+   "n": "2026-26025",
+   "t": "Amendments to Signal and Train Control Rules To Codify Longstanding Waivers",
+   "u": "https://www.federalregister.gov/documents/2026/12/22/2026-26025/amendments-to-signal-and-train-control-rules-to-codify-longstanding-waivers"
+  },
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Railroad Administration"
+   ],
+   "d": "2026-12-22",
+   "k": "Proposed Rule",
+   "n": "2026-26023",
+   "t": "Qualification and Certification of Locomotive Engineers; Guest Locomotive Engineer Programs",
+   "u": "https://www.federalregister.gov/documents/2026/12/22/2026-26023/qualification-and-certification-of-locomotive-engineers-guest-locomotive-engineer-programs"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -193,43 +226,43 @@
    "n": "2026-21794",
    "t": "Federal Motor Vehicle Safety Standards; Modernization of FMVSS No. 108 To Accommodate ADS-Equipped Vehicles",
    "u": "https://www.federalregister.gov/documents/2026/10/26/2026-21794/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped"
-  },
-  {
-   "a": [
-    "Interior Department",
-    "Office of the Secretary"
-   ],
-   "d": "2026-10-23",
-   "k": "Notice",
-   "n": "2026-21634",
-   "t": "General Applicability Public Interest Waiver to Indian Tribes Proposed Extension of Manufactured Products Waiver",
-   "u": "https://www.federalregister.gov/documents/2026/10/23/2026-21634/general-applicability-public-interest-waiver-to-indian-tribes-proposed-extension-of-manufactured"
-  },
-  {
-   "a": [
-    "Transportation Department",
-    "Transportation Department"
-   ],
-   "d": "2026-10-19",
-   "k": "Notice",
-   "n": "2026-21273",
-   "t": "DOT Advisory Committee on Human Trafficking",
-   "u": "https://www.federalregister.gov/documents/2026/10/19/2026-21273/dot-advisory-committee-on-human-trafficking"
-  },
-  {
-   "a": [
-    "Transportation Department",
-    "Federal Highway Administration"
-   ],
-   "d": "2026-10-19",
-   "k": "Notice",
-   "n": "2026-21237",
-   "t": "Agency Information Collection Activities: Request for Comments for a New Information Collection",
-   "u": "https://www.federalregister.gov/documents/2026/10/19/2026-21237/agency-information-collection-activities-request-for-comments-for-a-new-information-collection"
   }
  ],
  "law": "117-58",
  "rules": [
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Railroad Administration"
+   ],
+   "d": "2026-12-22",
+   "k": "Proposed Rule",
+   "n": "2026-26026",
+   "t": "Amendments to Safety Glazing Standards Incorporating a Longstanding Waiver for Rail Equipment Movers",
+   "u": "https://www.federalregister.gov/documents/2026/12/22/2026-26026/amendments-to-safety-glazing-standards-incorporating-a-longstanding-waiver-for-rail-equipment-movers"
+  },
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Railroad Administration"
+   ],
+   "d": "2026-12-22",
+   "k": "Proposed Rule",
+   "n": "2026-26025",
+   "t": "Amendments to Signal and Train Control Rules To Codify Longstanding Waivers",
+   "u": "https://www.federalregister.gov/documents/2026/12/22/2026-26025/amendments-to-signal-and-train-control-rules-to-codify-longstanding-waivers"
+  },
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Railroad Administration"
+   ],
+   "d": "2026-12-22",
+   "k": "Proposed Rule",
+   "n": "2026-26023",
+   "t": "Qualification and Certification of Locomotive Engineers; Guest Locomotive Engineer Programs",
+   "u": "https://www.federalregister.gov/documents/2026/12/22/2026-26023/qualification-and-certification-of-locomotive-engineers-guest-locomotive-engineer-programs"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -359,42 +392,9 @@
    "n": "2026-16687",
    "t": "Differential Pay for Prescribed Wildland Fire Activities",
    "u": "https://www.federalregister.gov/documents/2026/08/14/2026-16687/differential-pay-for-prescribed-wildland-fire-activities"
-  },
-  {
-   "a": [
-    "Transportation Department",
-    "Federal Railroad Administration"
-   ],
-   "d": "2026-08-03",
-   "k": "Proposed Rule",
-   "n": "2026-15724",
-   "t": "High-Speed Train Noise Emission Standards",
-   "u": "https://www.federalregister.gov/documents/2026/08/03/2026-15724/high-speed-train-noise-emission-standards"
-  },
-  {
-   "a": [
-    "Transportation Department",
-    "Federal Motor Carrier Safety Administration"
-   ],
-   "d": "2026-07-21",
-   "k": "Rule",
-   "n": "2026-14701",
-   "t": "General Technical, Organizational, Conforming, and Correcting Amendments to the Federal Motor Carrier Safety Regulations",
-   "u": "https://www.federalregister.gov/documents/2026/07/21/2026-14701/general-technical-organizational-conforming-and-correcting-amendments-to-the-federal-motor-carrier"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Medicare & Medicaid Services"
-   ],
-   "d": "2026-07-16",
-   "k": "Proposed Rule",
-   "n": "2026-14327",
-   "t": "Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
-   "u": "https://www.federalregister.gov/documents/2026/07/16/2026-14327/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-58%22+%7C+%22Pub.+L.+117-58%22+%7C+%22P.L.+117-58%22&order=newest",
  "term": "\"Public Law 117-58\" | \"Pub. L. 117-58\" | \"P.L. 117-58\"",
- "total": 918
+ "total": 921
 }
