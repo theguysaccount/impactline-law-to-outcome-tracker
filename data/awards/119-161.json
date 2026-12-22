@@ -1,0 +1,24 @@
+{
+ "law": "119-161",
+ "partial": false,
+ "period_start": "2026-12-09",
+ "phrases": [
+  {
+   "counts": {},
+   "match": "citation",
+   "phrase": "Public Law 119-161",
+   "returned": {},
+   "search_url": "https://www.usaspending.gov/search/?keyword=Public%20Law%20119-161",
+   "top": []
+  },
+  {
+   "counts": {},
+   "match": "name",
+   "phrase": "End Tax Penalties on American Hostages Act",
+   "returned": {},
+   "search_url": "https://www.usaspending.gov/search/?keyword=End%20Tax%20Penalties%20on%20American%20Hostages%20Act",
+   "top": []
+  }
+ ],
+ "total": 0
+}

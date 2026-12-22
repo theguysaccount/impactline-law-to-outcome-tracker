@@ -1,14 +1,45 @@
 {
- "agencies": [],
- "by_type": {},
- "by_year": {},
+ "agencies": [
+  [
+   "Education Department",
+   1
+  ]
+ ],
+ "by_type": {
+  "Proposed Rule": 1
+ },
+ "by_year": {
+  "2026": 1
+ },
  "complete": true,
- "first": "",
- "last": "",
- "latest": [],
+ "first": "2026-12-15",
+ "last": "2026-12-15",
+ "latest": [
+  {
+   "a": [
+    "Education Department"
+   ],
+   "d": "2026-12-15",
+   "k": "Proposed Rule",
+   "n": "2026-25504",
+   "t": "Intent To Establish a Negotiated Rulemaking Committee",
+   "u": "https://www.federalregister.gov/documents/2026/12/15/2026-25504/intent-to-establish-a-negotiated-rulemaking-committee"
+  }
+ ],
  "law": "118-173",
- "rules": [],
+ "rules": [
+  {
+   "a": [
+    "Education Department"
+   ],
+   "d": "2026-12-15",
+   "k": "Proposed Rule",
+   "n": "2026-25504",
+   "t": "Intent To Establish a Negotiated Rulemaking Committee",
+   "u": "https://www.federalregister.gov/documents/2026/12/15/2026-25504/intent-to-establish-a-negotiated-rulemaking-committee"
+  }
+ ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-173%22+%7C+%22Pub.+L.+118-173%22+%7C+%22P.L.+118-173%22&order=newest",
  "term": "\"Public Law 118-173\" | \"Pub. L. 118-173\" | \"P.L. 118-173\"",
- "total": 0
+ "total": 1
 }

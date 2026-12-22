@@ -2,6 +2,68 @@
  "laws": [
   {
    "also_called": "",
+   "approved": "2026-12-10",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 4624",
+    "number": "4624",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4624"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-162",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ162",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ162/pdf/PLAW-119publ162.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ162/html/PLAW-119publ162.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ162.xml"
+   },
+   "number": 162,
+   "official_title": "To amend the Professional Boxing Safety Act of 1996 to establish requirements for unified boxing organizations, to further enhance the well-being of professional boxers, and for other purposes.",
+   "parts": [],
+   "sections": 5,
+   "short_title": "Muhammad Ali American Boxing Revival Act of 2026",
+   "stat": "140 Stat. 1339",
+   "title": "Muhammad Ali American Boxing Revival Act of 2026",
+   "title_source": "law text",
+   "xml_bytes": 101664,
+   "xml_sha256": "b34a7d2fd8c94c6cec2e9cadd1aa88d467a208533c8209a424ad5b33edbafca1"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-12-09",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 9496",
+    "number": "9496",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9496"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-161",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ161",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ161/pdf/PLAW-119publ161.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ161/html/PLAW-119publ161.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ161.xml"
+   },
+   "number": 161,
+   "official_title": "To amend the Internal Revenue Code of 1986 to postpone tax deadlines and reimburse paid late fees for United States nationals who are unlawfully or wrongfully detained or held hostage abroad, and for other purposes.",
+   "parts": [],
+   "sections": 3,
+   "short_title": "End Tax Penalties on American Hostages Act",
+   "stat": "140 Stat. 1335",
+   "title": "End Tax Penalties on American Hostages Act",
+   "title_source": "law text",
+   "xml_bytes": 27587,
+   "xml_sha256": "ed3e6e4e29cdcb0f595c90d34e192b73e5dd9403895bc51eec80bd9963a959b7"
+  },
+  {
+   "also_called": "",
    "approved": "2026-12-09",
    "approved_from": "metadata",
    "bill": {
@@ -30,6 +92,37 @@
    "title_source": "law text",
    "xml_bytes": 15737,
    "xml_sha256": "dfa52274affc80f421f239286edd72279608642ea58521984d8ce4efd1442527"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-12-09",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 2478",
+    "number": "2478",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2478"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-159",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ159",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ159/pdf/PLAW-119publ159.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ159/html/PLAW-119publ159.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ159.xml"
+   },
+   "number": 159,
+   "official_title": "To amend the Investment Company Act of 1940 to postpone the date of payment or satisfaction upon redemption of certain securities in the case of the financial exploitation of specified adults, and for other purposes.",
+   "parts": [],
+   "sections": 2,
+   "short_title": "Financial Exploitation Prevention Act of 2025",
+   "stat": "140 Stat. 1328",
+   "title": "Financial Exploitation Prevention Act of 2025",
+   "title_source": "law text",
+   "xml_bytes": 30827,
+   "xml_sha256": "0e61d65b6ee3f82e3aea8b295d52af5fbcbf47c7eeb1dff31ba24402973f2b4e"
   },
   {
    "also_called": "",
@@ -92,6 +185,37 @@
    "title_source": "law text",
    "xml_bytes": 7516,
    "xml_sha256": "420163938eca8cdcd80d46b1d1c46178fca997a5973a211ac43c4fe4b54bd820"
+  },
+  {
+   "also_called": "",
+   "approved": "2026-12-09",
+   "approved_from": "metadata",
+   "bill": {
+    "label": "H.R. 973",
+    "number": "973",
+    "type": "hr",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/973"
+   },
+   "congress": 119,
+   "doc_type": "An Act",
+   "id": "119-156",
+   "kind": "general",
+   "links": {
+    "details": "https://www.govinfo.gov/app/details/PLAW-119publ156",
+    "pdf": "https://www.govinfo.gov/content/pkg/PLAW-119publ156/pdf/PLAW-119publ156.pdf",
+    "text": "https://www.govinfo.gov/content/pkg/PLAW-119publ156/html/PLAW-119publ156.htm",
+    "xml": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119publ156.xml"
+   },
+   "number": 156,
+   "official_title": "To establish consumer standards for lithium-ion batteries.",
+   "parts": [],
+   "sections": 2,
+   "short_title": "Setting Consumer Standards for Lithium-Ion Batteries Act",
+   "stat": "140 Stat. 1324",
+   "title": "Setting Consumer Standards for Lithium-Ion Batteries Act",
+   "title_source": "law text",
+   "xml_bytes": 13580,
+   "xml_sha256": "323e011ee21a43611a363f00bcba9c3b5b0e06d58967087675bb231c90fa18fa"
   },
   {
    "also_called": "",
@@ -25154,7 +25278,7 @@
  "sources": {
   "117": {
    "bytes": 9490614,
-   "checked_at": "2026-12-22T14:57:24Z",
+   "checked_at": "2026-12-22T21:04:01Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
    "modified": "09-Dec-2026 17:36",
@@ -25165,28 +25289,28 @@
   },
   "118": {
    "bytes": 5016237,
-   "checked_at": "2026-12-22T14:57:24Z",
+   "checked_at": "2026-12-22T21:04:01Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
-   "modified": "17-Dec-2026 00:56",
-   "retrieved_at": "2026-12-17T14:18:22Z",
-   "sha256": "4d1f9261760333e9ff9f6d88185010e475d7d5fcce9609b28d394037eab8ed33",
-   "stamp": "17-Dec-2026 00:56|5016237",
+   "modified": "22-Dec-2026 16:10",
+   "retrieved_at": "2026-12-22T21:04:01Z",
+   "sha256": "fc32375a82dda2dc422f15ea3933326331251c986d39123c7863079b859c1ba3",
+   "stamp": "22-Dec-2026 16:10|5016237",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/118/public/PLAW-118-public.zip"
   },
   "119": {
-   "bytes": 3462885,
-   "checked_at": "2026-12-22T14:57:24Z",
-   "laws": 157,
+   "bytes": 3494117,
+   "checked_at": "2026-12-22T21:04:01Z",
+   "laws": 161,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
-   "modified": "18-Dec-2026 20:25",
-   "retrieved_at": "2026-12-19T13:12:16Z",
-   "sha256": "8e6bfb6aba92e95b26c3e3a950d9a9fdac404fb30388bfb5c6f4808f3d52ab22",
-   "stamp": "18-Dec-2026 20:25|3462885",
+   "modified": "22-Dec-2026 16:11",
+   "retrieved_at": "2026-12-22T21:04:01Z",
+   "sha256": "6d2580fa8274249725a27546740464dede13ea41f8cb66d51ec2ad521b3013bf",
+   "stamp": "22-Dec-2026 16:11|3494117",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
   }
  },
- "updated_at": "2026-12-19T13:12:16Z",
+ "updated_at": "2026-12-22T21:04:01Z",
  "window": {
   "congresses": [
    117,
