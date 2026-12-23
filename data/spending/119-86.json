@@ -100,7 +100,7 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 103614901.55,
+   "amount": 103882107.63,
    "description": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE VOICE AND DATA (V&D) SERVICES FOR FEMA. THIS IS A FIRM FIXED PRICE TASK ORDER",
    "id": "70FA3021F00000470",
    "kind": "contracts",
@@ -130,6 +130,16 @@
   },
   {
    "agency": "Department of Homeland Security",
+   "amount": 35501394.27,
+   "description": "THE PURPOSE OF THIS TASK ORDER IS FOR INDIVIDUAL ASSISTANCE MODERNIZATION.",
+   "id": "70FA3125F00000056",
+   "kind": "contracts",
+   "outlays": 14144766.27,
+   "recipient": "MONKTON, INC.",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_70FA3125F00000056_7022_70FA3125D00000001_7022"
+  },
+  {
+   "agency": "Department of Homeland Security",
    "amount": 33885432.0,
    "description": "LABOR HOUR CALL ORDER 20 AGAINST OUTSOURCED CONTACT CENTER.",
    "id": "70FBTX26F00000003",
@@ -147,16 +157,6 @@
    "outlays": 28393524.21,
    "recipient": "MLU SERVICES, LLC",
    "url": "https://www.usaspending.gov/award/CONT_AWD_70FBR623F00000114_7022_70FB8018D00000013_7022"
-  },
-  {
-   "agency": "Department of Homeland Security",
-   "amount": 27514636.27,
-   "description": "THE PURPOSE OF THIS TASK ORDER IS FOR INDIVIDUAL ASSISTANCE MODERNIZATION.",
-   "id": "70FA3125F00000056",
-   "kind": "contracts",
-   "outlays": 14144766.27,
-   "recipient": "MONKTON, INC.",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_70FA3125F00000056_7022_70FA3125D00000001_7022"
   },
   {
    "agency": "Department of Homeland Security",
@@ -190,17 +190,17 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 201538337450.95
+   "obligations": 201456854921.25
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 7052617012.95
+   "obligations": 7063648598.05
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 3155036773.57
+   "obligations": 3156968379.13
   },
   {
    "listing": "97.088",

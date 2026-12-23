@@ -184,7 +184,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 43313645445.15,
+   "amount": 43332165442.15,
    "description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY",
    "id": "DEAC0500OR22725",
    "kind": "contracts",
@@ -284,22 +284,22 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 216193806515.56
+   "obligations": 216106537981.2
   },
   {
    "listing": "98.001",
    "name": "USAID Foreign Assistance for Programs Overseas",
-   "obligations": 33036454874.0
+   "obligations": 33194816295.0
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 15730147236.22
+   "obligations": 15731834143.53
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 11272829302.54
+   "obligations": 11281916734.77
   },
   {
    "listing": "93.568",
@@ -314,7 +314,7 @@
   {
    "listing": "93.566",
    "name": "Refugee and Entrant Assistance State/Replacement Designee Administered Programs",
-   "obligations": 5743939076.13
+   "obligations": 5741785106.14
   },
   {
    "listing": "14.871",
@@ -324,12 +324,12 @@
   {
    "listing": "93.323",
    "name": "Epidemiology and Laboratory Capacity for Infectious Diseases (ELC)",
-   "obligations": 4075567815.8
+   "obligations": 4075418963.92
   },
   {
    "listing": "10.703",
    "name": "Cooperative Fire Protection Agreement",
-   "obligations": 3308987014.33
+   "obligations": 3323017671.79
   },
   {
    "listing": "14.228",

@@ -66,16 +66,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 306030058.45,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4521DRNEP00000001",
-   "kind": "grants",
-   "outlays": 98009330.16,
-   "recipient": "DEPARTMENT OF MILITARY NEBRASKA",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4521DRNEP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 273519077.74,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4526DRDEP00000001",
@@ -93,6 +83,16 @@
    "outlays": 8235925.59,
    "recipient": "ADJUTANT GENERAL SOUTH CAROLINA",
    "url": "https://www.usaspending.gov/award/ASST_NON_4286DRSCP0000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 225600905.72,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4534DRIDP00000001",
+   "kind": "grants",
+   "outlays": 31446821.47,
+   "recipient": "STATE OF IDAHO MILITARY DIVISION",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4534DRIDP00000001_070"
   },
   {
    "agency": "Department of Homeland Security",
@@ -136,7 +136,7 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 103614901.55,
+   "amount": 103882107.63,
    "description": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE VOICE AND DATA (V&D) SERVICES FOR FEMA. THIS IS A FIRM FIXED PRICE TASK ORDER",
    "id": "70FA3021F00000470",
    "kind": "contracts",
@@ -200,17 +200,17 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 214354152875.54
+   "obligations": 214266430605.6
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 12551525261.83
+   "obligations": 12553934835.23
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 10909574497.69
+   "obligations": 10918814446.92
   },
   {
    "listing": "97.050",
@@ -225,7 +225,7 @@
   {
    "listing": "97.046",
    "name": "Fire Management Assistance Grant",
-   "obligations": 286607451.58
+   "obligations": 286601159.2
   },
   {
    "listing": "97.088",

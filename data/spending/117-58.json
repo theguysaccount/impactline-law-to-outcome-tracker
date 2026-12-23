@@ -184,7 +184,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 43313645445.15,
+   "amount": 43332165442.15,
    "description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY",
    "id": "DEAC0500OR22725",
    "kind": "contracts",
@@ -234,7 +234,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 20232232655.79,
+   "amount": 20236424243.79,
    "description": "THIS PERFORMANCE-BASED MANAGEMENT CONTRACT (PBMC) IS FOR THE MANAGEMENT AND OPERATION OF THE ERNEST ORLANDO LAWRENCE BERKELEY NATIONAL LABORATORY (LBNL). THE CONTRACTOR SHALL, IN ACCORDANCE WITH THE PROVISIONS OF THIS CONTRACT, ACCOMPLISH T",
    "id": "DEAC0205CH11231",
    "kind": "contracts",
@@ -244,7 +244,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 17776211778.83,
+   "amount": 17793236196.94,
    "description": "PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF ARGONNE NATIONAL LABORATORY",
    "id": "DEAC0206CH11357",
    "kind": "contracts",
@@ -279,7 +279,7 @@
   {
    "listing": "20.205",
    "name": "Highway Planning and Construction",
-   "obligations": 236877938360.26
+   "obligations": 236851584193.42
   },
   {
    "listing": "11.035",
@@ -289,7 +289,7 @@
   {
    "listing": "20.507",
    "name": "Federal Transit Formula Grants",
-   "obligations": 32999975520.01
+   "obligations": 33029361257.26
   },
   {
    "listing": "66.468",
@@ -309,17 +309,17 @@
   {
    "listing": "20.326",
    "name": "Federal-State Partnership for Intercity Passenger Rail",
-   "obligations": 18617454692.23
+   "obligations": 18616937544.21
   },
   {
    "listing": "20.279",
    "name": "National Highway Performance Program (NHPP)",
-   "obligations": 16453943157.74
+   "obligations": 16451198320.73
   },
   {
    "listing": "20.287",
    "name": "Surface Transportation Block Grant Program",
-   "obligations": 14121631806.11
+   "obligations": 14119655744.75
   },
   {
    "listing": "32.008",
@@ -334,7 +334,7 @@
   {
    "listing": "20.106",
    "name": "Airport Improvement Program, Infrastructure Investment and Jobs Act Programs, and COVID-19 Airports Programs",
-   "obligations": 11356235247.63
+   "obligations": 11356383043.36
   },
   {
    "listing": "66.458",
@@ -344,7 +344,7 @@
   {
    "listing": "20.526",
    "name": "Buses and Bus Facilities Formula, Competitive, and Low or No Emissions Programs",
-   "obligations": 7098308648.99
+   "obligations": 7097841727.99
   },
   {
    "listing": "81.254",

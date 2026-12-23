@@ -142,7 +142,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 43313645445.15,
+   "amount": 43332165442.15,
    "description": "MANAGEMENT AND OPERATION OF THE OAK RIDGE NATIONAL LABORATORY",
    "id": "DEAC0500OR22725",
    "kind": "contracts",
@@ -202,7 +202,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 17776211778.83,
+   "amount": 17793236196.94,
    "description": "PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF ARGONNE NATIONAL LABORATORY",
    "id": "DEAC0206CH11357",
    "kind": "contracts",
@@ -237,7 +237,7 @@
   {
    "listing": "93.566",
    "name": "Refugee and Entrant Assistance State/Replacement Designee Administered Programs",
-   "obligations": 5293910418.58
+   "obligations": 5291756448.59
   },
   {
    "listing": "14.228",
@@ -272,7 +272,7 @@
   {
    "listing": "93.583",
    "name": "Refugee and Entrant Assistance Wilson/Fish Program",
-   "obligations": -30962797.72
+   "obligations": -47751460.72
   }
  ],
  "shared_codes": [],

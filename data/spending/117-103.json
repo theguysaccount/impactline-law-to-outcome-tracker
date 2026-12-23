@@ -130,16 +130,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 306030058.45,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4521DRNEP00000001",
-   "kind": "grants",
-   "outlays": 98009330.16,
-   "recipient": "DEPARTMENT OF MILITARY NEBRASKA",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4521DRNEP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 273519077.74,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4526DRDEP00000001",
@@ -147,6 +137,16 @@
    "outlays": 61552502.58,
    "recipient": "DEPARTMENT OF SAFETY & HOMELAND SECURITY",
    "url": "https://www.usaspending.gov/award/ASST_NON_4526DRDEP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 241361836.95,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4286DRSCP0000001",
+   "kind": "grants",
+   "outlays": 8235925.59,
+   "recipient": "ADJUTANT GENERAL SOUTH CAROLINA",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4286DRSCP0000001_070"
   },
   {
    "agency": "Department of Energy",
@@ -170,7 +170,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 17776211778.83,
+   "amount": 17793236196.94,
    "description": "PERFORMANCE-BASED CONTRACT FOR MANAGEMENT AND OPERATION OF ARGONNE NATIONAL LABORATORY",
    "id": "DEAC0206CH11357",
    "kind": "contracts",
@@ -180,7 +180,7 @@
   },
   {
    "agency": "Department of Defense",
-   "amount": 2319333311.0,
+   "amount": 2311576548.07,
    "description": "199812!2100!0747!AA09 !U.S. ARMY INDUSTRIAL OPERATIONS !DAAA0998E0006 !A!*!P00001 !19980929!19991231!289954943!770087872!217304393!N!40381!ROYAL ORDNANCE PLC !EUXTON LA !CHORLEY !UK!PR7 6!03000!013!51!ARLINGTON !ARLINGTON !VIRGINIA !0001!+0",
    "id": "DAAA0998E0006",
    "kind": "contracts",
@@ -260,22 +260,22 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 215200449802.34
+   "obligations": 215111542472.27
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 15138932592.23
+   "obligations": 15139968665.63
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 10361253636.21
+   "obligations": 10370339264.05
   },
   {
    "listing": "98.001",
    "name": "USAID Foreign Assistance for Programs Overseas",
-   "obligations": 8496080292.0
+   "obligations": 8530105902.0
   },
   {
    "listing": "19.515",
@@ -300,7 +300,7 @@
   {
    "listing": "97.046",
    "name": "Fire Management Assistance Grant",
-   "obligations": 775066601.53
+   "obligations": 775043996.84
   },
   {
    "listing": "97.088",

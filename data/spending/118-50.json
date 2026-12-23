@@ -44,7 +44,7 @@
   },
   {
    "agency": "Agency for International Development",
-   "amount": 272479451.0,
+   "amount": 323479451.0,
    "description": "TO PROVIDE EMERGENCY FOOD ASSISTANCE TO PEOPLE FACING SEVERE ACUTE FOOD INSECURITY IN ETHIOPIA",
    "id": "720BHA23CA00003",
    "kind": "grants",
@@ -61,26 +61,6 @@
    "outlays": 192646671.77,
    "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
    "url": "https://www.usaspending.gov/award/ASST_NON_720BHA23GR00267_072"
-  },
-  {
-   "agency": "Agency for International Development",
-   "amount": 205000000.0,
-   "description": "OVERSEAS ASSISTANCE",
-   "id": "72012120CA00001",
-   "kind": "grants",
-   "outlays": 202796666.0,
-   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
-   "url": "https://www.usaspending.gov/award/ASST_NON_72012120CA00001_072"
-  },
-  {
-   "agency": "Agency for International Development",
-   "amount": 154000000.0,
-   "description": "AWARD TO IMPLEMENT A LIFE-SAVING HUMANITARIAN MULTIPURPOSE CASH ASSISTANCE PROGRAM IN UKRAINE",
-   "id": "720BHA22GR00083",
-   "kind": "grants",
-   "outlays": 182980190.11,
-   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
-   "url": "https://www.usaspending.gov/award/ASST_NON_720BHA22GR00083_072"
   },
   {
    "agency": "Agency for International Development",
@@ -114,6 +94,26 @@
   },
   {
    "agency": "Agency for International Development",
+   "amount": 77626593.0,
+   "description": "A FOLLOW ON INCREMENTAL AWARD FOR TWO YEARS (24 MONTHS) FOR HUMANITARIAN COORDINATION, PROTECTION, WATER, SANITATION, AND HYGIENE, SHELTER, FOOD ASSISTANCE, AND AGRICULTURE IN NORTHERN SYRIA.",
+   "id": "720BHA23GR00229",
+   "kind": "grants",
+   "outlays": 82458061.41,
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "url": "https://www.usaspending.gov/award/ASST_NON_720BHA23GR00229_072"
+  },
+  {
+   "agency": "Agency for International Development",
+   "amount": 73900000.0,
+   "description": "TO PROVIDE SHELTER & SETTLEMENTS, PROTECTION, ERMS AND WASH SUPPORT IN UKRAINE.",
+   "id": "720BHA24GR00263",
+   "kind": "grants",
+   "outlays": 36400000.0,
+   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
+   "url": "https://www.usaspending.gov/award/ASST_NON_720BHA24GR00263_072"
+  },
+  {
+   "agency": "Agency for International Development",
    "amount": 919999999.93,
    "description": "OVERSEAS CONTRACT",
    "id": "72012118C00003",
@@ -123,14 +123,14 @@
    "url": "https://www.usaspending.gov/award/CONT_AWD_72012118C00003_7200_-NONE-_-NONE-"
   },
   {
-   "agency": "Agency for International Development",
+   "agency": "Department of State",
    "amount": 897326058.0,
    "description": "THE PRINCIPAL PURPOSE OF THIS CONTRACT IS TO PROVIDE STRATEGIC TECHNICAL AND PROCUREMENT ASSISTANCE TO THE GOVERNMENT OF UKRAINE (GOU), FOCUSING ON ENHANCING THE RESILIENCE, RELIABILITY, AFFORDABILITY, AND SECURITY OF THE ELECTRICITY, NATUR",
    "id": "72012124C00003",
    "kind": "contracts",
    "outlays": 147440933.88,
    "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_72012124C00003_7200_-NONE-_-NONE-"
+   "url": "https://www.usaspending.gov/award/CONT_AWD_72012124C00003_1900_-NONE-_-NONE-"
   },
   {
    "agency": "Department of Defense",
@@ -144,7 +144,7 @@
   },
   {
    "agency": "Department of Defense",
-   "amount": 414719123.7,
+   "amount": 432296431.7,
    "description": "LPD PY CONTRACT AWARD",
    "id": "N0002421C4205",
    "kind": "contracts",
@@ -154,7 +154,7 @@
   },
   {
    "agency": "Department of Defense",
-   "amount": 402994542.24,
+   "amount": 423038984.59,
    "description": "FMS BASE CAR",
    "id": "W56JSR23F0062",
    "kind": "contracts",
@@ -170,7 +170,7 @@
    "kind": "contracts",
    "outlays": 223269411.87,
    "recipient": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_7200AA24N00001_7200_47QRAD20DU108_4732"
+   "url": "https://www.usaspending.gov/award/CONT_AWD_7200AA24N00001_1900_47QRAD20DU108_4732"
   },
   {
    "agency": "Department of Defense",
@@ -190,7 +190,7 @@
    "kind": "contracts",
    "outlays": 129053804.41,
    "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_72012120C00002_7200_-NONE-_-NONE-"
+   "url": "https://www.usaspending.gov/award/CONT_AWD_72012120C00002_1900_-NONE-_-NONE-"
   }
  ],
  "codes": [
@@ -214,7 +214,7 @@
   {
    "listing": "98.001",
    "name": "USAID Foreign Assistance for Programs Overseas",
-   "obligations": 37168797454.0
+   "obligations": 37948404302.0
   },
   {
    "listing": "93.566",

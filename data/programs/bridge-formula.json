@@ -93,7 +93,7 @@
    "grants": 3638
   }
  },
- "obligations": 5862601752.35,
+ "obligations": 5869162823.3,
  "slug": "bridge-formula",
  "state": {
   "awards": [
@@ -169,13 +169,13 @@
    },
    {
     "agency": "Department of Transportation",
-    "amount": 1433886.73,
-    "description": "PROJECT TITLE: MANGANA HEIN ROAD; BRIDGE REPLACEMENT. :::: PROJECT DESCRIPTION: MANGANA HEIN ROAD AT BECERRA CREEK; OFF SYSTEM BRIDGE REPLACEMENT.",
-    "id": "693JJ22630000Y116TX2025627",
+    "amount": 1389283.84,
+    "description": "PROJECT TITLE: BRIDGE REPLACEMENT ON CR 2018. :::: PROJECT DESCRIPTION: CR 2018 AT HACKBERRY BRANCH; BRIDGE REPLACEMENT.",
+    "id": "693JJ22630000Y115TX2B24527",
     "kind": "grants",
-    "outlays": 0.0,
+    "outlays": 822829.62,
     "recipient": "TEXAS DEPARTMENT OF TRANSPORTATION",
-    "url": "https://www.usaspending.gov/award/ASST_NON_693JJ22630000Y116TX2025627_069"
+    "url": "https://www.usaspending.gov/award/ASST_NON_693JJ22630000Y115TX2B24527_069"
    }
   ],
   "code": "TX",

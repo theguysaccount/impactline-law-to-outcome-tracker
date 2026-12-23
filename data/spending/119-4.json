@@ -74,16 +74,6 @@
   },
   {
    "agency": "Department of Homeland Security",
-   "amount": 306030058.45,
-   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
-   "id": "4521DRNEP00000001",
-   "kind": "grants",
-   "outlays": 98009330.16,
-   "recipient": "DEPARTMENT OF MILITARY NEBRASKA",
-   "url": "https://www.usaspending.gov/award/ASST_NON_4521DRNEP00000001_070"
-  },
-  {
-   "agency": "Department of Homeland Security",
    "amount": 273519077.74,
    "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
    "id": "4526DRDEP00000001",
@@ -111,6 +101,16 @@
    "outlays": 31446821.47,
    "recipient": "STATE OF IDAHO MILITARY DIVISION",
    "url": "https://www.usaspending.gov/award/ASST_NON_4534DRIDP00000001_070"
+  },
+  {
+   "agency": "Department of Homeland Security",
+   "amount": 206325617.86,
+   "description": "GRANT TO LOCAL GOVERNMENT FOR REPAIR OR REPLACEMENT OF DISASTER DAMAGED FACILITIES",
+   "id": "4517DRWVP00000001",
+   "kind": "grants",
+   "outlays": 72894765.4,
+   "recipient": "DIVISION OF EMERGENCY MANAGEMENT",
+   "url": "https://www.usaspending.gov/award/ASST_NON_4517DRWVP00000001_070"
   },
   {
    "agency": "National Aeronautics and Space Administration",
@@ -144,7 +144,7 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 817361024.3,
+   "amount": 817422285.79,
    "description": "IGF::OT::IGF SYNERGY-ACHIEVING CONSOLIDATED OPERATIONS AND MAINTENANCE, COST PLUS INCENTIVE FEE - INDEFINITE DELIVERY INDEFINITE QUANTITY",
    "id": "NNS15AA77T",
    "kind": "contracts",
@@ -184,7 +184,7 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 268300317.45,
+   "amount": 268982926.69,
    "description": "THE PURPOSE OF THIS CONTRACT IS TO ACQUIRE REPAIRS, OPERATIONS & MAINTENANCE, AND ENGINEERING (ROME) AND RELATED SERVICES FOR THE GODDARD SPACE FLIGHT CENTER (GREENBELT AND WALLOPS FLIGHT FACILITY).",
    "id": "80GSFC23CA052",
    "kind": "contracts",
@@ -214,22 +214,22 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 211947755159.99
+   "obligations": 211862536650.49
   },
   {
    "listing": "14.195",
    "name": "Project-Based Rental Assistance (PBRA)",
-   "obligations": 13271975674.18
+   "obligations": 13271955155.18
   },
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 12535890791.84
+   "obligations": 12535902699.15
   },
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 10041221242.68
+   "obligations": 10050453766.69
   },
   {
    "listing": "14.871",
@@ -249,7 +249,7 @@
   {
    "listing": "97.046",
    "name": "Fire Management Assistance Grant",
-   "obligations": 237151908.85
+   "obligations": 237145616.47
   },
   {
    "listing": "97.088",

@@ -40,13 +40,23 @@
  "awards": [
   {
    "agency": "Agency for International Development",
-   "amount": 494213752.0,
+   "amount": 494213637.0,
    "description": "BREAKTHROUGH ACTION",
    "id": "AIDOAAA1700017",
    "kind": "grants",
    "outlays": 417608578.5,
    "recipient": "THE JOHNS HOPKINS UNIVERSITY",
    "url": "https://www.usaspending.gov/award/ASST_NON_AIDOAAA1700017_072"
+  },
+  {
+   "agency": "Agency for International Development",
+   "amount": 323479451.0,
+   "description": "TO PROVIDE EMERGENCY FOOD ASSISTANCE TO PEOPLE FACING SEVERE ACUTE FOOD INSECURITY IN ETHIOPIA",
+   "id": "720BHA23CA00003",
+   "kind": "grants",
+   "outlays": 294282268.71,
+   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
+   "url": "https://www.usaspending.gov/award/ASST_NON_720BHA23CA00003_072"
   },
   {
    "agency": "Department of Health and Human Services",
@@ -57,16 +67,6 @@
    "outlays": 151916047.0,
    "recipient": "WORLD HEALTH ORGANIZATION",
    "url": "https://www.usaspending.gov/award/ASST_NON_NU2GGH002145_075"
-  },
-  {
-   "agency": "Agency for International Development",
-   "amount": 272479451.0,
-   "description": "TO PROVIDE EMERGENCY FOOD ASSISTANCE TO PEOPLE FACING SEVERE ACUTE FOOD INSECURITY IN ETHIOPIA",
-   "id": "720BHA23CA00003",
-   "kind": "grants",
-   "outlays": 294282268.71,
-   "recipient": "CATHOLIC RELIEF SERVICES - UNITED STATES CONFERENCE OF CATHOLIC BISHOPS",
-   "url": "https://www.usaspending.gov/award/ASST_NON_720BHA23CA00003_072"
   },
   {
    "agency": "Department of Health and Human Services",
@@ -90,13 +90,13 @@
   },
   {
    "agency": "Agency for International Development",
-   "amount": 205000000.0,
-   "description": "OVERSEAS ASSISTANCE",
-   "id": "72012120CA00001",
+   "amount": 215170576.0,
+   "description": "MOMENTUM ROUND 1: STRENGTHEN QUALITY MATERNAL, NEWBORN, AND CHILD HEALTH, VOLUNTARY FAMILY PLANNING AND REPRODUCTIVE HEALTH SERVICE DELIVERY IN FRAGILE SETTINGS; AND 2) ADVANCE GLOBAL KNOWLEDGE ON STRENGTHENING MNCH/FP/RH SERVICE DELIVERY A",
+   "id": "7200AA20CA00005",
    "kind": "grants",
-   "outlays": 202796666.0,
-   "recipient": "MISCELLANEOUS FOREIGN AWARDEES",
-   "url": "https://www.usaspending.gov/award/ASST_NON_72012120CA00001_072"
+   "outlays": 200349715.93,
+   "recipient": "INTERCHURCH MEDICAL ASSISTANCE, INC.",
+   "url": "https://www.usaspending.gov/award/ASST_NON_7200AA20CA00005_072"
   },
   {
    "agency": "Agency for International Development",
@@ -109,18 +109,18 @@
    "url": "https://www.usaspending.gov/award/ASST_NON_720BHA23IO00022_072"
   },
   {
-   "agency": "Agency for International Development",
-   "amount": 184172919.0,
-   "description": "MOMENTUM ROUND 1: STRENGTHEN QUALITY MATERNAL, NEWBORN, AND CHILD HEALTH, VOLUNTARY FAMILY PLANNING AND REPRODUCTIVE HEALTH SERVICE DELIVERY IN FRAGILE SETTINGS; AND 2) ADVANCE GLOBAL KNOWLEDGE ON STRENGTHENING MNCH/FP/RH SERVICE DELIVERY A",
-   "id": "7200AA20CA00005",
+   "agency": "Department of Health and Human Services",
+   "amount": 175066133.62,
+   "description": "GY2022 ORR REFUGEE CASH AND MEDICAL ASSISTANCE",
+   "id": "2201FLRCMA",
    "kind": "grants",
-   "outlays": 200349715.93,
-   "recipient": "INTERCHURCH MEDICAL ASSISTANCE, INC.",
-   "url": "https://www.usaspending.gov/award/ASST_NON_7200AA20CA00005_072"
+   "outlays": 175066133.62,
+   "recipient": "FLORIDA DEPARTMENT OF CHILDREN AND FAMILIES",
+   "url": "https://www.usaspending.gov/award/ASST_NON_2201FLRCMA_075"
   },
   {
    "agency": "Department of Defense",
-   "amount": 3973851318.84,
+   "amount": 3973874752.13,
    "description": "IGF::OT::IGF",
    "id": "M6785416C0006",
    "kind": "contracts",
@@ -140,7 +140,7 @@
   },
   {
    "agency": "Department of Defense",
-   "amount": 2319333311.0,
+   "amount": 2311576548.07,
    "description": "199812!2100!0747!AA09 !U.S. ARMY INDUSTRIAL OPERATIONS !DAAA0998E0006 !A!*!P00001 !19980929!19991231!289954943!770087872!217304393!N!40381!ROYAL ORDNANCE PLC !EUXTON LA !CHORLEY !UK!PR7 6!03000!013!51!ARLINGTON !ARLINGTON !VIRGINIA !0001!+0",
    "id": "DAAA0998E0006",
    "kind": "contracts",
@@ -150,7 +150,7 @@
   },
   {
    "agency": "Department of Defense",
-   "amount": 2063176130.99,
+   "amount": 2063186200.55,
    "description": "CONTRACT W56HZV-20-C-0050 IS ISSUED TO PROVIDE CONTINUATION OF CONTRACT W56HZV-15-C-0095.",
    "id": "W56HZV20C0050",
    "kind": "contracts",
@@ -180,7 +180,7 @@
   },
   {
    "agency": "Department of Defense",
-   "amount": 900799125.86,
+   "amount": 919160552.9,
    "description": "AWARD OF NITE TASK ORDER",
    "id": "N6426720F3001",
    "kind": "contracts",
@@ -189,14 +189,14 @@
    "url": "https://www.usaspending.gov/award/CONT_AWD_N6426720F3001_9700_N0017819D7088_9700"
   },
   {
-   "agency": "Agency for International Development",
+   "agency": "Department of State",
    "amount": 897326058.0,
    "description": "THE PRINCIPAL PURPOSE OF THIS CONTRACT IS TO PROVIDE STRATEGIC TECHNICAL AND PROCUREMENT ASSISTANCE TO THE GOVERNMENT OF UKRAINE (GOU), FOCUSING ON ENHANCING THE RESILIENCE, RELIABILITY, AFFORDABILITY, AND SECURITY OF THE ELECTRICITY, NATUR",
    "id": "72012124C00003",
    "kind": "contracts",
    "outlays": 147440933.88,
    "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_72012124C00003_7200_-NONE-_-NONE-"
+   "url": "https://www.usaspending.gov/award/CONT_AWD_72012124C00003_1900_-NONE-_-NONE-"
   }
  ],
  "codes": [
@@ -220,7 +220,7 @@
   {
    "listing": "98.001",
    "name": "USAID Foreign Assistance for Programs Overseas",
-   "obligations": 42712124026.0
+   "obligations": 42866274106.0
   },
   {
    "listing": "93.268",
@@ -230,12 +230,12 @@
   {
    "listing": "93.566",
    "name": "Refugee and Entrant Assistance State/Replacement Designee Administered Programs",
-   "obligations": 5431607096.26
+   "obligations": 5410487957.43
   },
   {
    "listing": "93.576",
    "name": "Refugee and Entrant Assistance Discretionary Grants",
-   "obligations": 815323602.43
+   "obligations": 810916112.4
   },
   {
    "listing": "93.116",
