@@ -9,12 +9,12 @@
    12
   ],
   [
-   "Education Department",
+   "Small Business Administration",
    8
   ],
   [
-   "Small Business Administration",
-   7
+   "Education Department",
+   8
   ],
   [
    "Centers for Disease Control and Prevention",
@@ -50,18 +50,28 @@
   ]
  ],
  "by_type": {
-  "Notice": 47,
+  "Notice": 48,
   "Presidential Document": 1,
   "Proposed Rule": 13,
   "Rule": 8
  },
  "by_year": {
-  "2026": 69
+  "2026": 70
  },
  "complete": true,
  "first": "2026-02-12",
- "last": "2026-12-22",
+ "last": "2026-12-23",
  "latest": [
+  {
+   "a": [
+    "Small Business Administration"
+   ],
+   "d": "2026-12-23",
+   "k": "Notice",
+   "n": "2026-26090",
+   "t": "Data Collection Available for Public Comments",
+   "u": "https://www.federalregister.gov/documents/2026/12/23/2026-26090/data-collection-available-for-public-comments"
+  },
   {
    "a": [
     "National Credit Union Administration"
@@ -209,16 +219,6 @@
    "n": "2026-22739",
    "t": "Medicare Program: Hospital Outpatient Prospective Payment and Ambulatory Surgical Center Payment Systems; and Quality Reporting Programs; including the Hospital Outpatient Quality Reporting Program and Ambulatory Surgical Center Quality Program; Request for Information on Strengthening the Standardi",
    "u": "https://www.federalregister.gov/documents/2026/11/06/2026-22739/medicare-program-hospital-outpatient-prospective-payment-and-ambulatory-surgical-center-payment"
-  },
-  {
-   "a": [
-    "State Department"
-   ],
-   "d": "2026-11-04",
-   "k": "Notice",
-   "n": "2026-22472",
-   "t": "Determination With Respect to Yemen",
-   "u": "https://www.federalregister.gov/documents/2026/11/04/2026-22472/determination-with-respect-to-yemen"
   }
  ],
  "law": "119-75",
@@ -391,5 +391,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-75%22+%7C+%22Pub.+L.+119-75%22+%7C+%22P.L.+119-75%22&order=newest",
  "term": "\"Public Law 119-75\" | \"Pub. L. 119-75\" | \"P.L. 119-75\"",
- "total": 69
+ "total": 70
 }

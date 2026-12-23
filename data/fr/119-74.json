@@ -1,15 +1,15 @@
 {
  "agencies": [
   [
+   "International Trade Commission",
+   3
+  ],
+  [
    "Interior Department",
    2
   ],
   [
    "Nuclear Regulatory Commission",
-   2
-  ],
-  [
-   "International Trade Commission",
    2
   ],
   [
@@ -34,17 +34,27 @@
   ]
  ],
  "by_type": {
-  "Notice": 3,
+  "Notice": 4,
   "Proposed Rule": 2,
   "Rule": 2
  },
  "by_year": {
-  "2026": 7
+  "2026": 8
  },
  "complete": true,
  "first": "2026-03-02",
- "last": "2026-08-20",
+ "last": "2026-12-23",
  "latest": [
+  {
+   "a": [
+    "International Trade Commission"
+   ],
+   "d": "2026-12-23",
+   "k": "Notice",
+   "n": "2026-26118",
+   "t": "Impact on U.S. Industry of China's State Support and Pricing Practices in the Biotechnology Sector",
+   "u": "https://www.federalregister.gov/documents/2026/12/23/2026-26118/impact-on-us-industry-of-chinas-state-support-and-pricing-practices-in-the-biotechnology-sector"
+  },
   {
    "a": [
     "Justice Department",
@@ -168,5 +178,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-74%22+%7C+%22Pub.+L.+119-74%22+%7C+%22P.L.+119-74%22&order=newest",
  "term": "\"Public Law 119-74\" | \"Pub. L. 119-74\" | \"P.L. 119-74\"",
- "total": 7
+ "total": 8
 }

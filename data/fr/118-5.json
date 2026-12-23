@@ -2,11 +2,11 @@
  "agencies": [
   [
    "Energy Department",
-   89
+   90
   ],
   [
    "Federal Energy Regulatory Commission",
-   86
+   87
   ],
   [
    "Labor Department",
@@ -50,7 +50,7 @@
   ]
  ],
  "by_type": {
-  "Notice": 109,
+  "Notice": 110,
   "Presidential Document": 2,
   "Proposed Rule": 43,
   "Rule": 61
@@ -59,12 +59,23 @@
   "2023": 16,
   "2024": 71,
   "2025": 62,
-  "2026": 66
+  "2026": 67
  },
  "complete": true,
  "first": "2023-07-10",
- "last": "2026-12-10",
+ "last": "2026-12-23",
  "latest": [
+  {
+   "a": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "d": "2026-12-23",
+   "k": "Notice",
+   "n": "2026-26213",
+   "t": "Tennessee Gas Pipeline Company, L.L.C.; Notice of Availability of the Environmental Assessment for the Proposed South Texas Enhancement Project",
+   "u": "https://www.federalregister.gov/documents/2026/12/23/2026-26213/tennessee-gas-pipeline-company-llc-notice-of-availability-of-the-environmental-assessment-for-the"
+  },
   {
    "a": [
     "Energy Department",
@@ -216,17 +227,6 @@
    "n": "2026-18455",
    "t": "Transwestern Pipeline Company, LLC; Notice of Availability of the Environmental Assessment for the Proposed Green Chile Project",
    "u": "https://www.federalregister.gov/documents/2026/09/10/2026-18455/transwestern-pipeline-company-llc-notice-of-availability-of-the-environmental-assessment-for-the"
-  },
-  {
-   "a": [
-    "Energy Department",
-    "Federal Energy Regulatory Commission"
-   ],
-   "d": "2026-09-10",
-   "k": "Notice",
-   "n": "2026-18454",
-   "t": "Natural Gas Pipeline Company of America LLC; Notice of Availability of the Environmental Assessment for the Proposed Texas-Arkansas Power Project",
-   "u": "https://www.federalregister.gov/documents/2026/09/10/2026-18454/natural-gas-pipeline-company-of-america-llc-notice-of-availability-of-the-environmental-assessment"
   }
  ],
  "law": "118-5",
@@ -392,5 +392,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-5%22+%7C+%22Pub.+L.+118-5%22+%7C+%22P.L.+118-5%22&order=newest",
  "term": "\"Public Law 118-5\" | \"Pub. L. 118-5\" | \"P.L. 118-5\"",
- "total": 215
+ "total": 216
 }
