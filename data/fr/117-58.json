@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Transportation Department",
-   431
+   432
   ],
   [
    "Federal Communications Commission",
@@ -26,7 +26,7 @@
   ],
   [
    "Federal Railroad Administration",
-   61
+   62
   ],
   [
    "Agriculture Department",
@@ -53,7 +53,7 @@
   "Notice": 615,
   "Presidential Document": 6,
   "Proposed Rule": 141,
-  "Rule": 159
+  "Rule": 160
  },
  "by_year": {
   "2021": 9,
@@ -61,12 +61,23 @@
   "2023": 234,
   "2024": 235,
   "2025": 93,
-  "2026": 117
+  "2026": 118
  },
  "complete": true,
  "first": "2021-11-29",
- "last": "2026-12-22",
+ "last": "2026-12-23",
  "latest": [
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Railroad Administration"
+   ],
+   "d": "2026-12-23",
+   "k": "Rule",
+   "n": "2026-26135",
+   "t": "Passenger Equipment Safety Standards; Standards for High-Speed Trainsets",
+   "u": "https://www.federalregister.gov/documents/2026/12/23/2026-26135/passenger-equipment-safety-standards-standards-for-high-speed-trainsets"
+  },
   {
    "a": [
     "Transportation Department",
@@ -215,21 +226,21 @@
    "n": "2026-21962",
    "t": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Build America, Buy America Act (BABAA) Domestic Sourcing Requirements Waiver-United States Department of Education BABAA Waiver Request Form",
    "u": "https://www.federalregister.gov/documents/2026/10/28/2026-21962/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for"
-  },
-  {
-   "a": [
-    "Transportation Department",
-    "National Highway Traffic Safety Administration"
-   ],
-   "d": "2026-10-26",
-   "k": "Proposed Rule",
-   "n": "2026-21794",
-   "t": "Federal Motor Vehicle Safety Standards; Modernization of FMVSS No. 108 To Accommodate ADS-Equipped Vehicles",
-   "u": "https://www.federalregister.gov/documents/2026/10/26/2026-21794/federal-motor-vehicle-safety-standards-modernization-of-fmvss-no-108-to-accommodate-ads-equipped"
   }
  ],
  "law": "117-58",
  "rules": [
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Railroad Administration"
+   ],
+   "d": "2026-12-23",
+   "k": "Rule",
+   "n": "2026-26135",
+   "t": "Passenger Equipment Safety Standards; Standards for High-Speed Trainsets",
+   "u": "https://www.federalregister.gov/documents/2026/12/23/2026-26135/passenger-equipment-safety-standards-standards-for-high-speed-trainsets"
+  },
   {
    "a": [
     "Transportation Department",
@@ -382,19 +393,9 @@
    "n": "2026-17904",
    "t": "National Environmental Policy Act Regulations",
    "u": "https://www.federalregister.gov/documents/2026/09/01/2026-17904/national-environmental-policy-act-regulations"
-  },
-  {
-   "a": [
-    "Personnel Management Office"
-   ],
-   "d": "2026-08-14",
-   "k": "Rule",
-   "n": "2026-16687",
-   "t": "Differential Pay for Prescribed Wildland Fire Activities",
-   "u": "https://www.federalregister.gov/documents/2026/08/14/2026-16687/differential-pay-for-prescribed-wildland-fire-activities"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-58%22+%7C+%22Pub.+L.+117-58%22+%7C+%22P.L.+117-58%22&order=newest",
  "term": "\"Public Law 117-58\" | \"Pub. L. 117-58\" | \"P.L. 117-58\"",
- "total": 921
+ "total": 922
 }

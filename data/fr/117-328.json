@@ -18,7 +18,7 @@
   ],
   [
    "Treasury Department",
-   33
+   34
   ],
   [
    "Housing and Urban Development Department",
@@ -53,18 +53,29 @@
   "Notice": 285,
   "Presidential Document": 6,
   "Proposed Rule": 109,
-  "Rule": 137
+  "Rule": 138
  },
  "by_year": {
   "2023": 214,
   "2024": 163,
   "2025": 76,
-  "2026": 84
+  "2026": 85
  },
  "complete": true,
  "first": "2023-01-11",
- "last": "2026-12-21",
+ "last": "2026-12-23",
  "latest": [
+  {
+   "a": [
+    "Treasury Department",
+    "Financial Crimes Enforcement Network"
+   ],
+   "d": "2026-12-23",
+   "k": "Rule",
+   "n": "2026-26205",
+   "t": "Whistleblower Incentives and Protections",
+   "u": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -218,20 +229,21 @@
    "n": "2026-21617",
    "t": "Cape Cod National Seashore Advisory Commission; Notice of Public Meeting",
    "u": "https://www.federalregister.gov/documents/2026/10/22/2026-21617/cape-cod-national-seashore-advisory-commission-notice-of-public-meeting"
-  },
-  {
-   "a": [
-    "National Archives and Records Administration"
-   ],
-   "d": "2026-10-06",
-   "k": "Notice",
-   "n": "2026-20428",
-   "t": "Privacy Act of 1974; System of Records",
-   "u": "https://www.federalregister.gov/documents/2026/10/06/2026-20428/privacy-act-of-1974-system-of-records"
   }
  ],
  "law": "117-328",
  "rules": [
+  {
+   "a": [
+    "Treasury Department",
+    "Financial Crimes Enforcement Network"
+   ],
+   "d": "2026-12-23",
+   "k": "Rule",
+   "n": "2026-26205",
+   "t": "Whistleblower Incentives and Protections",
+   "u": "https://www.federalregister.gov/documents/2026/12/23/2026-26205/whistleblower-incentives-and-protections"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -386,20 +398,9 @@
    "n": "2026-17123",
    "t": "Guidance on Eligible Investments for Trump Accounts",
    "u": "https://www.federalregister.gov/documents/2026/08/21/2026-17123/guidance-on-eligible-investments-for-trump-accounts"
-  },
-  {
-   "a": [
-    "Treasury Department",
-    "Internal Revenue Service"
-   ],
-   "d": "2026-08-20",
-   "k": "Proposed Rule",
-   "n": "2026-17021",
-   "t": "Determination of Target Normal Cost and Funding Target for Single-Employer Defined Benefit Plans",
-   "u": "https://www.federalregister.gov/documents/2026/08/20/2026-17021/determination-of-target-normal-cost-and-funding-target-for-single-employer-defined-benefit-plans"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-328%22+%7C+%22Pub.+L.+117-328%22+%7C+%22P.L.+117-328%22&order=newest",
  "term": "\"Public Law 117-328\" | \"Pub. L. 117-328\" | \"P.L. 117-328\"",
- "total": 537
+ "total": 538
 }
