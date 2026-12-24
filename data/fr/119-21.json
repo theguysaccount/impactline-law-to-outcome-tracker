@@ -46,22 +46,32 @@
   ],
   [
    "Federal Communications Commission",
-   11
+   12
   ]
  ],
  "by_type": {
-  "Notice": 127,
+  "Notice": 128,
   "Proposed Rule": 66,
   "Rule": 65
  },
  "by_year": {
   "2025": 49,
-  "2026": 209
+  "2026": 210
  },
  "complete": true,
  "first": "2025-07-22",
- "last": "2026-12-23",
+ "last": "2026-12-28",
  "latest": [
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-28",
+   "k": "Notice",
+   "n": "2026-26325",
+   "t": "Information Collection Being Reviewed by the Federal Communications Commission",
+   "u": "https://www.federalregister.gov/documents/2026/12/28/2026-26325/information-collection-being-reviewed-by-the-federal-communications-commission"
+  },
   {
    "a": [
     "Energy Department",
@@ -213,17 +223,6 @@
    "n": "2026-23515",
    "t": "Notice of Revised National Environmental Policy Act Implementing Procedures",
    "u": "https://www.federalregister.gov/documents/2026/11/18/2026-23515/notice-of-revised-national-environmental-policy-act-implementing-procedures"
-  },
-  {
-   "a": [
-    "Justice Department",
-    "Executive Office for Immigration Review"
-   ],
-   "d": "2026-11-17",
-   "k": "Rule",
-   "n": "2026-23320",
-   "t": "Appellate Procedures for the Board of Immigration Appeals",
-   "u": "https://www.federalregister.gov/documents/2026/11/17/2026-23320/appellate-procedures-for-the-board-of-immigration-appeals"
   }
  ],
  "law": "119-21",
@@ -394,5 +393,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-21%22+%7C+%22Pub.+L.+119-21%22+%7C+%22P.L.+119-21%22&order=newest",
  "term": "\"Public Law 119-21\" | \"Pub. L. 119-21\" | \"P.L. 119-21\"",
- "total": 258
+ "total": 259
 }
