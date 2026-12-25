@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Health and Human Services Department",
-   56
+   57
   ],
   [
    "Education Department",
@@ -10,7 +10,7 @@
   ],
   [
    "Homeland Security Department",
-   32
+   33
   ],
   [
    "Centers for Medicare & Medicaid Services",
@@ -50,7 +50,7 @@
   ]
  ],
  "by_type": {
-  "Notice": 135,
+  "Notice": 137,
   "Presidential Document": 3,
   "Proposed Rule": 55,
   "Rule": 56
@@ -60,12 +60,34 @@
   "2023": 69,
   "2024": 46,
   "2025": 19,
-  "2026": 24
+  "2026": 26
  },
  "complete": true,
  "first": "2022-04-06",
- "last": "2026-12-11",
+ "last": "2026-12-28",
  "latest": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "U.S. Citizenship and Immigration Services"
+   ],
+   "d": "2026-12-28",
+   "k": "Notice",
+   "n": "2026-26241",
+   "t": "Adjustment of the EB-5 Minimum Investment Amounts",
+   "u": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts"
+  },
+  {
+   "a": [
+    "Health and Human Services Department",
+    "Health Resources and Services Administration"
+   ],
+   "d": "2026-12-28",
+   "k": "Notice",
+   "n": "2026-26234",
+   "t": "Agency Information Collection Activities: Proposed Collection: Public Comment Request; Information Collection Request Title: The Alliance for Innovation on Maternal Health Annual Participation Survey and Impact Statement Guide, OMB No. 0906-0091-Revision",
+   "u": "https://www.federalregister.gov/documents/2026/12/28/2026-26234/agency-information-collection-activities-proposed-collection-public-comment-request-information"
+  },
   {
    "a": [
     "Homeland Security Department",
@@ -205,29 +227,6 @@
    "n": "2026-13200",
    "t": "Funding Opportunities: Small Dollar Loan Program: FY 2026 Funding Round",
    "u": "https://www.federalregister.gov/documents/2026/06/30/2026-13200/funding-opportunities-small-dollar-loan-program-fy-2026-funding-round"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "National Institutes of Health"
-   ],
-   "d": "2026-06-16",
-   "k": "Notice",
-   "n": "2026-12106",
-   "t": "Submission for OMB Review; 30-Day Comment Request; NIH Extramural Harassment Web Form (Office of the Director, Office of Extramural Research)",
-   "u": "https://www.federalregister.gov/documents/2026/06/16/2026-12106/submission-for-omb-review-30-day-comment-request-nih-extramural-harassment-web-form-office-of-the"
-  },
-  {
-   "a": [
-    "Management and Budget Office",
-    "Health and Human Services Department",
-    "Agriculture Department"
-   ],
-   "d": "2026-05-29",
-   "k": "Proposed Rule",
-   "n": "2026-10817",
-   "t": "Regulation for Federal Financial Assistance",
-   "u": "https://www.federalregister.gov/documents/2026/05/29/2026-10817/regulation-for-federal-financial-assistance"
   }
  ],
  "law": "117-103",
@@ -400,5 +399,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-103%22+%7C+%22Pub.+L.+117-103%22+%7C+%22P.L.+117-103%22&order=newest",
  "term": "\"Public Law 117-103\" | \"Pub. L. 117-103\" | \"P.L. 117-103\"",
- "total": 249
+ "total": 251
 }

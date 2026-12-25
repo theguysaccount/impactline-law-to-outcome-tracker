@@ -53,18 +53,28 @@
   "Notice": 285,
   "Presidential Document": 6,
   "Proposed Rule": 109,
-  "Rule": 138
+  "Rule": 139
  },
  "by_year": {
   "2023": 214,
   "2024": 163,
   "2025": 76,
-  "2026": 85
+  "2026": 86
  },
  "complete": true,
  "first": "2023-01-11",
- "last": "2026-12-23",
+ "last": "2026-12-28",
  "latest": [
+  {
+   "a": [
+    "Pension Benefit Guaranty Corporation"
+   ],
+   "d": "2026-12-28",
+   "k": "Rule",
+   "n": "2026-26344",
+   "t": "Improvements to Rules on Recoupment of Benefit Overpayments",
+   "u": "https://www.federalregister.gov/documents/2026/12/28/2026-26344/improvements-to-rules-on-recoupment-of-benefit-overpayments"
+  },
   {
    "a": [
     "Treasury Department",
@@ -218,21 +228,20 @@
    "n": "2026-21658",
    "t": "Supplemental Nutrition Assistance Program: Electronic Benefits Transfer Card Security Measures",
    "u": "https://www.federalregister.gov/documents/2026/10/23/2026-21658/supplemental-nutrition-assistance-program-electronic-benefits-transfer-card-security-measures"
-  },
-  {
-   "a": [
-    "Interior Department",
-    "National Park Service"
-   ],
-   "d": "2026-10-22",
-   "k": "Notice",
-   "n": "2026-21617",
-   "t": "Cape Cod National Seashore Advisory Commission; Notice of Public Meeting",
-   "u": "https://www.federalregister.gov/documents/2026/10/22/2026-21617/cape-cod-national-seashore-advisory-commission-notice-of-public-meeting"
   }
  ],
  "law": "117-328",
  "rules": [
+  {
+   "a": [
+    "Pension Benefit Guaranty Corporation"
+   ],
+   "d": "2026-12-28",
+   "k": "Rule",
+   "n": "2026-26344",
+   "t": "Improvements to Rules on Recoupment of Benefit Overpayments",
+   "u": "https://www.federalregister.gov/documents/2026/12/28/2026-26344/improvements-to-rules-on-recoupment-of-benefit-overpayments"
+  },
   {
    "a": [
     "Treasury Department",
@@ -387,20 +396,9 @@
    "n": "2026-19349",
    "t": "Nonclinical Testing Terminology",
    "u": "https://www.federalregister.gov/documents/2026/09/22/2026-19349/nonclinical-testing-terminology"
-  },
-  {
-   "a": [
-    "Treasury Department",
-    "Internal Revenue Service"
-   ],
-   "d": "2026-08-21",
-   "k": "Proposed Rule",
-   "n": "2026-17123",
-   "t": "Guidance on Eligible Investments for Trump Accounts",
-   "u": "https://www.federalregister.gov/documents/2026/08/21/2026-17123/guidance-on-eligible-investments-for-trump-accounts"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-328%22+%7C+%22Pub.+L.+117-328%22+%7C+%22P.L.+117-328%22&order=newest",
  "term": "\"Public Law 117-328\" | \"Pub. L. 117-328\" | \"P.L. 117-328\"",
- "total": 538
+ "total": 539
 }

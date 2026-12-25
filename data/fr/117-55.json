@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Federal Communications Commission",
-   21
+   22
   ],
   [
    "Energy Department",
@@ -16,19 +16,29 @@
  "by_type": {
   "Notice": 11,
   "Proposed Rule": 8,
-  "Rule": 6
+  "Rule": 7
  },
  "by_year": {
   "2022": 1,
   "2023": 5,
   "2024": 4,
   "2025": 8,
-  "2026": 7
+  "2026": 8
  },
  "complete": true,
  "first": "2022-10-06",
- "last": "2026-08-24",
+ "last": "2026-12-28",
  "latest": [
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-28",
+   "k": "Rule",
+   "n": "2026-26331",
+   "t": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/28/2026-26331/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -169,20 +179,20 @@
    "n": "2025-13308",
    "t": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
    "u": "https://www.federalregister.gov/documents/2025/07/16/2025-13308/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2025-05-28",
-   "k": "Notice",
-   "n": "2025-09532",
-   "t": "Information Collection Being Reviewed by the Federal Communications Commission",
-   "u": "https://www.federalregister.gov/documents/2025/05/28/2025-09532/information-collection-being-reviewed-by-the-federal-communications-commission"
   }
  ],
  "law": "117-55",
  "rules": [
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-28",
+   "k": "Rule",
+   "n": "2026-26331",
+   "t": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/28/2026-26331/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -330,5 +340,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-55%22+%7C+%22Pub.+L.+117-55%22+%7C+%22P.L.+117-55%22&order=newest",
  "term": "\"Public Law 117-55\" | \"Pub. L. 117-55\" | \"P.L. 117-55\"",
- "total": 25
+ "total": 26
 }
