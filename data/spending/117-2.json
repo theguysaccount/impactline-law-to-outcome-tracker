@@ -174,7 +174,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 44431535000.68,
+   "amount": 44484251645.79,
    "description": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003525 TO THE NATIONAL TECHNOLOGY&ENGINEERING SOLUTIONS OF SANDIA, LLC (NTESS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY, NATIONAL NUCLEAR SECURITY ADMINISTRATION'S SANDIA NATIONAL LAB",
    "id": "DENA0003525",
    "kind": "contracts",
@@ -184,7 +184,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 31300120218.35,
+   "amount": 31322505113.74,
    "description": "BATTELLE MEMORIAL INSTITUTE/PACIFIC NORTHWEST LABORATORY OPERATING AND MANAGING CONTRACT",
    "id": "DEAC0576RL01830",
    "kind": "contracts",
@@ -203,14 +203,14 @@
    "url": "https://www.usaspending.gov/award/CONT_AWD_DENA0003624_8900_-NONE-_-NONE-"
   },
   {
-   "agency": "Agency for International Development",
+   "agency": "Department of State",
    "amount": 6723916684.79,
    "description": "IGF::CL::IGF - GHSC IDIQ - HIV/AIDS TO",
    "id": "AIDOAATO1500007",
    "kind": "contracts",
    "outlays": 4736438859.8,
    "recipient": "CHEMONICS INTERNATIONAL, INC.",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_AIDOAATO1500007_7200_AIDOAAI1500004_7200"
+   "url": "https://www.usaspending.gov/award/CONT_AWD_AIDOAATO1500007_1900_AIDOAAI1500004_7200"
   },
   {
    "agency": "Department of Health and Human Services",
@@ -289,7 +289,7 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 153720397419.36
+   "obligations": 153698357646.51
   },
   {
    "listing": "86.001",
@@ -299,7 +299,7 @@
   {
    "listing": "93.575",
    "name": "Child Care and Development Block Grant",
-   "obligations": 38920047804.36
+   "obligations": 38919096704.18
   },
   {
    "listing": "59.078",
@@ -319,17 +319,17 @@
   {
    "listing": "93.210",
    "name": "Tribal Self-Governance Program: IHS Compacts/Funding Agreements ",
-   "obligations": 23311217105.71
+   "obligations": 23486930750.71
   },
   {
    "listing": "98.001",
    "name": "USAID Foreign Assistance for Programs Overseas",
-   "obligations": 21330681115.0
+   "obligations": 21473572002.0
   },
   {
    "listing": "21.023",
    "name": "Emergency Rental Assistance Program",
-   "obligations": 21194403857.32
+   "obligations": 21182749989.29
   },
   {
    "listing": "93.461",
@@ -339,7 +339,7 @@
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 12762042019.2
+   "obligations": 12762841710.97
   },
   {
    "listing": "20.106",
