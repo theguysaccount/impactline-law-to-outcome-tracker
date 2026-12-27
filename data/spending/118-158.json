@@ -214,7 +214,7 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 320893441.06,
+   "amount": 334643370.02,
    "description": "NASA CONSOLIDATED APPLICATION AND PLATFORM SERVICES (NCAPS)",
    "id": "80TECH24CA002",
    "kind": "contracts",
@@ -234,7 +234,7 @@
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "amount": 234806929.29,
+   "amount": 244418114.74,
    "description": "HHPC2 TO",
    "id": "80JSC025F0042",
    "kind": "contracts",
@@ -274,7 +274,7 @@
   {
    "listing": "97.036",
    "name": "Disaster Grants - Public Assistance (Presidentially Declared Disasters)",
-   "obligations": 211341745379.64
+   "obligations": 211320698748.94
   },
   {
    "listing": "10.988",
@@ -289,7 +289,7 @@
   {
    "listing": "97.048",
    "name": "Federal Disaster Assistance to Individuals and Households in Presidential Declared Disaster Areas",
-   "obligations": 10653601356.02
+   "obligations": 10654429247.79
   },
   {
    "listing": "10.121",
@@ -299,7 +299,7 @@
   {
    "listing": "97.039",
    "name": "Hazard Mitigation Grant",
-   "obligations": 8889292696.78
+   "obligations": 8885154599.09
   },
   {
    "listing": "20.205",
