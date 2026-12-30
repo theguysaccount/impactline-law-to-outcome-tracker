@@ -34,7 +34,7 @@
   ],
   [
    "Office of the Secretary",
-   51
+   52
   ],
   [
    "Federal Motor Carrier Safety Administration",
@@ -42,7 +42,7 @@
   ],
   [
    "Interior Department",
-   42
+   43
   ],
   [
    "Education Department",
@@ -50,7 +50,7 @@
   ]
  ],
  "by_type": {
-  "Notice": 615,
+  "Notice": 616,
   "Presidential Document": 6,
   "Proposed Rule": 141,
   "Rule": 160
@@ -61,12 +61,23 @@
   "2023": 234,
   "2024": 235,
   "2025": 93,
-  "2026": 118
+  "2026": 119
  },
  "complete": true,
  "first": "2021-11-29",
- "last": "2026-12-23",
+ "last": "2026-12-30",
  "latest": [
+  {
+   "a": [
+    "Interior Department",
+    "Office of the Secretary"
+   ],
+   "d": "2026-12-30",
+   "k": "Notice",
+   "n": "2026-26581",
+   "t": "General Applicability Public Interest Waiver to Indian Tribes Final Determination Extension of Manufactured Products Waiver",
+   "u": "https://www.federalregister.gov/documents/2026/12/30/2026-26581/general-applicability-public-interest-waiver-to-indian-tribes-final-determination-extension-of"
+  },
   {
    "a": [
     "Transportation Department",
@@ -216,16 +227,6 @@
    "n": "2026-21993",
    "t": "Submission for OMB Review; Comment Request",
    "u": "https://www.federalregister.gov/documents/2026/10/28/2026-21993/submission-for-omb-review-comment-request"
-  },
-  {
-   "a": [
-    "Education Department"
-   ],
-   "d": "2026-10-28",
-   "k": "Notice",
-   "n": "2026-21962",
-   "t": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Build America, Buy America Act (BABAA) Domestic Sourcing Requirements Waiver-United States Department of Education BABAA Waiver Request Form",
-   "u": "https://www.federalregister.gov/documents/2026/10/28/2026-21962/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for"
   }
  ],
  "law": "117-58",
@@ -397,5 +398,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-58%22+%7C+%22Pub.+L.+117-58%22+%7C+%22P.L.+117-58%22&order=newest",
  "term": "\"Public Law 117-58\" | \"Pub. L. 117-58\" | \"P.L. 117-58\"",
- "total": 922
+ "total": 923
 }

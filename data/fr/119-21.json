@@ -1,6 +1,10 @@
 {
  "agencies": [
   [
+   "Treasury Department",
+   49
+  ],
+  [
    "Energy Department",
    49
   ],
@@ -9,12 +13,8 @@
    45
   ],
   [
-   "Treasury Department",
-   43
-  ],
-  [
    "Internal Revenue Service",
-   34
+   39
   ],
   [
    "Health and Human Services Department",
@@ -50,18 +50,83 @@
   ]
  ],
  "by_type": {
-  "Notice": 128,
-  "Proposed Rule": 66,
-  "Rule": 65
+  "Notice": 129,
+  "Proposed Rule": 67,
+  "Rule": 69
  },
  "by_year": {
   "2025": 49,
-  "2026": 210
+  "2026": 216
  },
  "complete": true,
  "first": "2025-07-22",
- "last": "2026-12-28",
+ "last": "2026-12-30",
  "latest": [
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-30",
+   "k": "Rule",
+   "n": "2026-26575",
+   "t": "Trump Accounts Contribution Pilot Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/30/2026-26575/trump-accounts-contribution-pilot-program"
+  },
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-30",
+   "k": "Proposed Rule",
+   "n": "2026-26556",
+   "t": "Source of Gross Income From Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation",
+   "u": "https://www.federalregister.gov/documents/2026/12/30/2026-26556/source-of-gross-income-from-sales-of-certain-inventory-property-for-purposes-of-the-foreign-tax"
+  },
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-29",
+   "k": "Rule",
+   "n": "2026-26495",
+   "t": "Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance",
+   "u": "https://www.federalregister.gov/documents/2026/12/29/2026-26495/section-898c-transition-rule-for-allocating-foreign-taxes-and-section-960d4-foreign-tax-credit"
+  },
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-29",
+   "k": "Rule",
+   "n": "2026-26494",
+   "t": "Transition Rule for Applying Section 951(a)(2)(B)",
+   "u": "https://www.federalregister.gov/documents/2026/12/29/2026-26494/transition-rule-for-applying-section-951a2b"
+  },
+  {
+   "a": [
+    "Treasury Department"
+   ],
+   "d": "2026-12-29",
+   "k": "Notice",
+   "n": "2026-26491",
+   "t": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Departmental Offices Information Collection Requests",
+   "u": "https://www.federalregister.gov/documents/2026/12/29/2026-26491/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple"
+  },
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-29",
+   "k": "Rule",
+   "n": "2026-26389",
+   "t": "Application of Section 250(b)(3)(A)(i)(VII) to Sales or Other Dispositions of Property",
+   "u": "https://www.federalregister.gov/documents/2026/12/29/2026-26389/application-of-section-250b3aivii-to-sales-or-other-dispositions-of-property"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -158,75 +223,65 @@
    "n": "2026-25224",
    "t": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
    "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans"
-  },
-  {
-   "a": [
-    "Energy Department",
-    "Federal Energy Regulatory Commission"
-   ],
-   "d": "2026-12-10",
-   "k": "Notice",
-   "n": "2026-25083",
-   "t": "Northern Natural Gas Company; Notice of Availability of the Environmental Assessment for the Proposed Central Mainline Corridor Expansion Project",
-   "u": "https://www.federalregister.gov/documents/2026/12/10/2026-25083/northern-natural-gas-company-notice-of-availability-of-the-environmental-assessment-for-the-proposed"
-  },
-  {
-   "a": [
-    "Energy Department",
-    "Federal Energy Regulatory Commission"
-   ],
-   "d": "2026-11-27",
-   "k": "Notice",
-   "n": "2026-24103",
-   "t": "WBI Energy Transmission, Inc.; Notice of Availability of the Environmental Assessment for the Proposed Line Section 32 Expansion Project",
-   "u": "https://www.federalregister.gov/documents/2026/11/27/2026-24103/wbi-energy-transmission-inc-notice-of-availability-of-the-environmental-assessment-for-the-proposed"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-11-25",
-   "k": "Rule",
-   "n": "2026-24013",
-   "t": "Auction of Flexible-Use Licenses in the Upper C-Band for Next-Generation Wireless Services; Notice and Filing Requirements, Minimum Opening Bids, Upfront Payments, and Other Procedures for Auction 115; Bidding Scheduled To Begin April 27, 2027",
-   "u": "https://www.federalregister.gov/documents/2026/11/25/2026-24013/auction-of-flexible-use-licenses-in-the-upper-c-band-for-next-generation-wireless-services-notice"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Office of the Secretary"
-   ],
-   "d": "2026-11-23",
-   "k": "Notice",
-   "n": "2026-23741",
-   "t": "Federal Financial Participation in State Assistance Expenditures; Federal Matching Shares for Medicaid, the Children's Health Insurance Program, and Aid to Needy Aged, Blind, or Disabled Persons for October 1, 2027, Through September 30, 2028",
-   "u": "https://www.federalregister.gov/documents/2026/11/23/2026-23741/federal-financial-participation-in-state-assistance-expenditures-federal-matching-shares-for"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Medicare & Medicaid Services",
-    "Office of the Secretary"
-   ],
-   "d": "2026-11-19",
-   "k": "Proposed Rule",
-   "n": "2026-23461",
-   "t": "Medicare, Medicaid, and Marketplace Programs; Comprehensive Regulations To Uncover Suspicious Healthcare (CRUSH)",
-   "u": "https://www.federalregister.gov/documents/2026/11/19/2026-23461/medicare-medicaid-and-marketplace-programs-comprehensive-regulations-to-uncover-suspicious"
-  },
-  {
-   "a": [
-    "Homeland Security Department"
-   ],
-   "d": "2026-11-18",
-   "k": "Notice",
-   "n": "2026-23515",
-   "t": "Notice of Revised National Environmental Policy Act Implementing Procedures",
-   "u": "https://www.federalregister.gov/documents/2026/11/18/2026-23515/notice-of-revised-national-environmental-policy-act-implementing-procedures"
   }
  ],
  "law": "119-21",
  "rules": [
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-30",
+   "k": "Rule",
+   "n": "2026-26575",
+   "t": "Trump Accounts Contribution Pilot Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/30/2026-26575/trump-accounts-contribution-pilot-program"
+  },
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-30",
+   "k": "Proposed Rule",
+   "n": "2026-26556",
+   "t": "Source of Gross Income From Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation",
+   "u": "https://www.federalregister.gov/documents/2026/12/30/2026-26556/source-of-gross-income-from-sales-of-certain-inventory-property-for-purposes-of-the-foreign-tax"
+  },
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-29",
+   "k": "Rule",
+   "n": "2026-26495",
+   "t": "Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance",
+   "u": "https://www.federalregister.gov/documents/2026/12/29/2026-26495/section-898c-transition-rule-for-allocating-foreign-taxes-and-section-960d4-foreign-tax-credit"
+  },
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-29",
+   "k": "Rule",
+   "n": "2026-26494",
+   "t": "Transition Rule for Applying Section 951(a)(2)(B)",
+   "u": "https://www.federalregister.gov/documents/2026/12/29/2026-26494/transition-rule-for-applying-section-951a2b"
+  },
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-29",
+   "k": "Rule",
+   "n": "2026-26389",
+   "t": "Application of Section 250(b)(3)(A)(i)(VII) to Sales or Other Dispositions of Property",
+   "u": "https://www.federalregister.gov/documents/2026/12/29/2026-26389/application-of-section-250b3aivii-to-sales-or-other-dispositions-of-property"
+  },
   {
    "a": [
     "Treasury Department",
@@ -335,63 +390,9 @@
    "n": "2026-22944",
    "t": "Modification to Work Requirements for Able-Bodied Adults",
    "u": "https://www.federalregister.gov/documents/2026/11/10/2026-22944/modification-to-work-requirements-for-able-bodied-adults"
-  },
-  {
-   "a": [
-    "Agriculture Department",
-    "Food and Nutrition Administration"
-   ],
-   "d": "2026-11-10",
-   "k": "Proposed Rule",
-   "n": "2026-22936",
-   "t": "Supplemental Nutrition Assistance Program: Reforming Categorical Eligibility",
-   "u": "https://www.federalregister.gov/documents/2026/11/10/2026-22936/supplemental-nutrition-assistance-program-reforming-categorical-eligibility"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Medicare & Medicaid Services"
-   ],
-   "d": "2026-11-09",
-   "k": "Rule",
-   "n": "2026-22792",
-   "t": "Medicare Drug Price Negotiation Program and Medicare Prescription Drug Benefit Program",
-   "u": "https://www.federalregister.gov/documents/2026/11/09/2026-22792/medicare-drug-price-negotiation-program-and-medicare-prescription-drug-benefit-program"
-  },
-  {
-   "a": [
-    "Transportation Department",
-    "Federal Aviation Administration"
-   ],
-   "d": "2026-11-09",
-   "k": "Rule",
-   "n": "2026-22781",
-   "t": "Technical Corrections of Commercial Space Transportation Regulations",
-   "u": "https://www.federalregister.gov/documents/2026/11/09/2026-22781/technical-corrections-of-commercial-space-transportation-regulations"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Medicare & Medicaid Services"
-   ],
-   "d": "2026-11-09",
-   "k": "Rule",
-   "n": "2026-22743",
-   "t": "Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
-   "u": "https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other"
-  },
-  {
-   "a": [
-    "Education Department"
-   ],
-   "d": "2026-11-05",
-   "k": "Proposed Rule",
-   "n": "2026-22615",
-   "t": "Proposed Priorities and Definitions-Secretary's Supplemental Priorities and Definitions",
-   "u": "https://www.federalregister.gov/documents/2026/11/05/2026-22615/proposed-priorities-and-definitions-secretarys-supplemental-priorities-and-definitions"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-21%22+%7C+%22Pub.+L.+119-21%22+%7C+%22P.L.+119-21%22&order=newest",
  "term": "\"Public Law 119-21\" | \"Pub. L. 119-21\" | \"P.L. 119-21\"",
- "total": 259
+ "total": 265
 }

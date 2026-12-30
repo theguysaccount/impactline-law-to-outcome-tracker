@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Federal Communications Commission",
-   156
+   158
   ],
   [
    "Securities and Exchange Commission",
@@ -39,19 +39,39 @@
  ],
  "by_type": {
   "Notice": 2,
-  "Proposed Rule": 158,
-  "Rule": 3
+  "Proposed Rule": 159,
+  "Rule": 4
  },
  "by_year": {
   "2023": 9,
   "2024": 54,
   "2025": 54,
-  "2026": 46
+  "2026": 48
  },
  "complete": true,
  "first": "2023-10-30",
- "last": "2026-12-28",
+ "last": "2026-12-29",
  "latest": [
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-29",
+   "k": "Proposed Rule",
+   "n": "2026-26474",
+   "t": "Numbering Policies for Modern Communications",
+   "u": "https://www.federalregister.gov/documents/2026/12/29/2026-26474/numbering-policies-for-modern-communications"
+  },
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-29",
+   "k": "Rule",
+   "n": "2026-26473",
+   "t": "Numbering Policies for Modern Communications",
+   "u": "https://www.federalregister.gov/documents/2026/12/29/2026-26473/numbering-policies-for-modern-communications"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -181,26 +201,6 @@
    "n": "2026-20038",
    "t": "Television Broadcasting Services Savannah, Georgia",
    "u": "https://www.federalregister.gov/documents/2026/09/30/2026-20038/television-broadcasting-services-savannah-georgia"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-09-09",
-   "k": "Proposed Rule",
-   "n": "2026-18366",
-   "t": "Improving the Effectiveness of the Robocall Mitigation Database; Call Authentication Trust Anchor; Advanced Methods To Target and Eliminate Unlawful Robocalls",
-   "u": "https://www.federalregister.gov/documents/2026/09/09/2026-18366/improving-the-effectiveness-of-the-robocall-mitigation-database-call-authentication-trust-anchor"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-09-03",
-   "k": "Proposed Rule",
-   "n": "2026-18015",
-   "t": "Television Broadcasting Services Colusa, California",
-   "u": "https://www.federalregister.gov/documents/2026/09/03/2026-18015/television-broadcasting-services-colusa-california"
   }
  ],
  "law": "118-9",
@@ -209,6 +209,26 @@
    "a": [
     "Federal Communications Commission"
    ],
+   "d": "2026-12-29",
+   "k": "Proposed Rule",
+   "n": "2026-26474",
+   "t": "Numbering Policies for Modern Communications",
+   "u": "https://www.federalregister.gov/documents/2026/12/29/2026-26474/numbering-policies-for-modern-communications"
+  },
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-29",
+   "k": "Rule",
+   "n": "2026-26473",
+   "t": "Numbering Policies for Modern Communications",
+   "u": "https://www.federalregister.gov/documents/2026/12/29/2026-26473/numbering-policies-for-modern-communications"
+  },
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
    "d": "2026-12-28",
    "k": "Proposed Rule",
    "n": "2026-26380",
@@ -334,29 +354,9 @@
    "n": "2026-20038",
    "t": "Television Broadcasting Services Savannah, Georgia",
    "u": "https://www.federalregister.gov/documents/2026/09/30/2026-20038/television-broadcasting-services-savannah-georgia"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-09-09",
-   "k": "Proposed Rule",
-   "n": "2026-18366",
-   "t": "Improving the Effectiveness of the Robocall Mitigation Database; Call Authentication Trust Anchor; Advanced Methods To Target and Eliminate Unlawful Robocalls",
-   "u": "https://www.federalregister.gov/documents/2026/09/09/2026-18366/improving-the-effectiveness-of-the-robocall-mitigation-database-call-authentication-trust-anchor"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-09-03",
-   "k": "Proposed Rule",
-   "n": "2026-18015",
-   "t": "Television Broadcasting Services Colusa, California",
-   "u": "https://www.federalregister.gov/documents/2026/09/03/2026-18015/television-broadcasting-services-colusa-california"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+118-9%22+%7C+%22Pub.+L.+118-9%22+%7C+%22P.L.+118-9%22&order=newest",
  "term": "\"Public Law 118-9\" | \"Pub. L. 118-9\" | \"P.L. 118-9\"",
- "total": 163
+ "total": 165
 }

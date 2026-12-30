@@ -130,7 +130,7 @@
   },
   {
    "agency": "Department of Defense",
-   "amount": 2508806460.04,
+   "amount": 2510796979.96,
    "description": "GUIDED MULTIPLE LAUNCH ROCKET SYSTEM (GMLRS) AND LOW COST REDUCED RANGE PRACTICE ROCKET (LCRRPR) FY24 FULL RATE PRODUCTION LOT 19 DELIVERY ORDER - UKRAINE",
    "id": "W31P4Q23F0024",
    "kind": "contracts",
@@ -169,6 +169,16 @@
    "url": "https://www.usaspending.gov/award/CONT_AWD_M6785419C0043_9700_-NONE-_-NONE-"
   },
   {
+   "agency": "Department of Defense",
+   "amount": 920738537.82,
+   "description": "AWARD OF NITE TASK ORDER",
+   "id": "N6426720F3001",
+   "kind": "contracts",
+   "outlays": 344490531.17,
+   "recipient": "HII MISSION TECHNOLOGIES CORP",
+   "url": "https://www.usaspending.gov/award/CONT_AWD_N6426720F3001_9700_N0017819D7088_9700"
+  },
+  {
    "agency": "Agency for International Development",
    "amount": 919999999.93,
    "description": "OVERSEAS CONTRACT",
@@ -177,16 +187,6 @@
    "outlays": 665562296.41,
    "recipient": "DOMESTIC AWARDEES (UNDISCLOSED)",
    "url": "https://www.usaspending.gov/award/CONT_AWD_72012118C00003_7200_-NONE-_-NONE-"
-  },
-  {
-   "agency": "Department of Defense",
-   "amount": 919160552.9,
-   "description": "AWARD OF NITE TASK ORDER",
-   "id": "N6426720F3001",
-   "kind": "contracts",
-   "outlays": 344490531.17,
-   "recipient": "HII MISSION TECHNOLOGIES CORP",
-   "url": "https://www.usaspending.gov/award/CONT_AWD_N6426720F3001_9700_N0017819D7088_9700"
   },
   {
    "agency": "Department of State",

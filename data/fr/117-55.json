@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Federal Communications Commission",
-   22
+   23
   ],
   [
    "Energy Department",
@@ -15,7 +15,7 @@
  ],
  "by_type": {
   "Notice": 11,
-  "Proposed Rule": 8,
+  "Proposed Rule": 9,
   "Rule": 7
  },
  "by_year": {
@@ -23,12 +23,22 @@
   "2023": 5,
   "2024": 4,
   "2025": 8,
-  "2026": 8
+  "2026": 9
  },
  "complete": true,
  "first": "2022-10-06",
- "last": "2026-12-28",
+ "last": "2026-12-29",
  "latest": [
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-29",
+   "k": "Proposed Rule",
+   "n": "2026-26475",
+   "t": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/29/2026-26475/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -169,20 +179,20 @@
    "n": "2025-14734",
    "t": "Information Collection Being Submitted for Review and Approval to Office of Management and Budget",
    "u": "https://www.federalregister.gov/documents/2025/08/05/2025-14734/information-collection-being-submitted-for-review-and-approval-to-office-of-management-and-budget"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2025-07-16",
-   "k": "Proposed Rule",
-   "n": "2025-13308",
-   "t": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
-   "u": "https://www.federalregister.gov/documents/2025/07/16/2025-13308/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement"
   }
  ],
  "law": "117-55",
  "rules": [
+  {
+   "a": [
+    "Federal Communications Commission"
+   ],
+   "d": "2026-12-29",
+   "k": "Proposed Rule",
+   "n": "2026-26475",
+   "t": "Promoting the Integrity and Security of Telecommunications Certification Bodies, Measurement Facilities, and the Equipment Authorization Program",
+   "u": "https://www.federalregister.gov/documents/2026/12/29/2026-26475/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement"
+  },
   {
    "a": [
     "Federal Communications Commission"
@@ -325,20 +335,9 @@
    "n": "2022-28263",
    "t": "Protecting Against National Security Threats to the Communications Supply Chain Through the Equipment Authorization Program",
    "u": "https://www.federalregister.gov/documents/2023/02/06/2022-28263/protecting-against-national-security-threats-to-the-communications-supply-chain-through-the"
-  },
-  {
-   "a": [
-    "Energy Department",
-    "Federal Energy Regulatory Commission"
-   ],
-   "d": "2022-10-06",
-   "k": "Proposed Rule",
-   "n": "2022-21003",
-   "t": "Incentives for Advanced Cybersecurity Investment; Cybersecurity Incentives",
-   "u": "https://www.federalregister.gov/documents/2022/10/06/2022-21003/incentives-for-advanced-cybersecurity-investment-cybersecurity-incentives"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-55%22+%7C+%22Pub.+L.+117-55%22+%7C+%22P.L.+117-55%22&order=newest",
  "term": "\"Public Law 117-55\" | \"Pub. L. 117-55\" | \"P.L. 117-55\"",
- "total": 26
+ "total": 27
 }
