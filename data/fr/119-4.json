@@ -13,11 +13,11 @@
    7
   ],
   [
-   "Transportation Department",
-   3
+   "Housing and Urban Development Department",
+   4
   ],
   [
-   "Housing and Urban Development Department",
+   "Transportation Department",
    3
   ],
   [
@@ -50,19 +50,29 @@
   ]
  ],
  "by_type": {
-  "Notice": 27,
+  "Notice": 28,
   "Presidential Document": 1,
   "Proposed Rule": 7,
   "Rule": 9
  },
  "by_year": {
   "2025": 25,
-  "2026": 19
+  "2026": 20
  },
  "complete": true,
  "first": "2025-04-11",
- "last": "2026-12-15",
+ "last": "2026-12-31",
  "latest": [
+  {
+   "a": [
+    "Housing and Urban Development Department"
+   ],
+   "d": "2026-12-31",
+   "k": "Notice",
+   "n": "2026-26618",
+   "t": "30-Day Notice of Proposed Information Collection: Disaster Recovery Grant Reporting System (DRGR)",
+   "u": "https://www.federalregister.gov/documents/2026/12/31/2026-26618/30-day-notice-of-proposed-information-collection-disaster-recovery-grant-reporting-system-drgr"
+  },
   {
    "a": [
     "Transportation Department",
@@ -213,17 +223,6 @@
    "n": "2026-11206",
    "t": "60-Day Notice of Proposed Information Collection: Disaster Recovery Grant Reporting System (DRGR) for Community Development Disaster",
    "u": "https://www.federalregister.gov/documents/2026/06/04/2026-11206/60-day-notice-of-proposed-information-collection-disaster-recovery-grant-reporting-system-drgr-for"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Centers for Medicare & Medicaid Services"
-   ],
-   "d": "2026-04-14",
-   "k": "Proposed Rule",
-   "n": "2026-07203",
-   "t": "Medicare Program; Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals (IPPS) and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year (FY) 2027 Rates; Requirements for Quality Programs; and Other Policy Changes",
-   "u": "https://www.federalregister.gov/documents/2026/04/14/2026-07203/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and"
   }
  ],
  "law": "119-4",
@@ -397,5 +396,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-4%22+%7C+%22Pub.+L.+119-4%22+%7C+%22P.L.+119-4%22&order=newest",
  "term": "\"Public Law 119-4\" | \"Pub. L. 119-4\" | \"P.L. 119-4\"",
- "total": 44
+ "total": 45
 }

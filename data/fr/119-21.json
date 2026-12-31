@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Treasury Department",
-   49
+   51
   ],
   [
    "Energy Department",
@@ -14,7 +14,7 @@
   ],
   [
    "Internal Revenue Service",
-   39
+   41
   ],
   [
    "Health and Human Services Department",
@@ -51,17 +51,39 @@
  ],
  "by_type": {
   "Notice": 129,
-  "Proposed Rule": 67,
-  "Rule": 69
+  "Proposed Rule": 68,
+  "Rule": 70
  },
  "by_year": {
   "2025": 49,
-  "2026": 216
+  "2026": 218
  },
  "complete": true,
  "first": "2025-07-22",
- "last": "2026-12-30",
+ "last": "2026-12-31",
  "latest": [
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-31",
+   "k": "Rule",
+   "n": "2026-26615",
+   "t": "Limitation on Deduction for Business Interest Expense",
+   "u": "https://www.federalregister.gov/documents/2026/12/31/2026-26615/limitation-on-deduction-for-business-interest-expense"
+  },
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-31",
+   "k": "Proposed Rule",
+   "n": "2026-26614",
+   "t": "Limitation on Deduction for Business Interest Expense",
+   "u": "https://www.federalregister.gov/documents/2026/12/31/2026-26614/limitation-on-deduction-for-business-interest-expense"
+  },
   {
    "a": [
     "Treasury Department",
@@ -202,31 +224,32 @@
    "n": "2026-25913",
    "t": "Organic Certification Cost Share Program (OCCSP); Extension of Application Deadline",
    "u": "https://www.federalregister.gov/documents/2026/12/21/2026-25913/organic-certification-cost-share-program-occsp-extension-of-application-deadline"
-  },
-  {
-   "a": [
-    "Federal Communications Commission"
-   ],
-   "d": "2026-12-18",
-   "k": "Rule",
-   "n": "2026-25772",
-   "t": "Upper C-Band (3.98-4.2 GHz); Expanding Flexible Use of the 3.7 to 4.2 GHz Band",
-   "u": "https://www.federalregister.gov/documents/2026/12/18/2026-25772/upper-c-band-398-42-ghz-expanding-flexible-use-of-the-37-to-42-ghz-band"
-  },
-  {
-   "a": [
-    "Homeland Security Department",
-    "U.S. Citizenship and Immigration Services"
-   ],
-   "d": "2026-12-11",
-   "k": "Notice",
-   "n": "2026-25224",
-   "t": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
-   "u": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans"
   }
  ],
  "law": "119-21",
  "rules": [
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-31",
+   "k": "Rule",
+   "n": "2026-26615",
+   "t": "Limitation on Deduction for Business Interest Expense",
+   "u": "https://www.federalregister.gov/documents/2026/12/31/2026-26615/limitation-on-deduction-for-business-interest-expense"
+  },
+  {
+   "a": [
+    "Treasury Department",
+    "Internal Revenue Service"
+   ],
+   "d": "2026-12-31",
+   "k": "Proposed Rule",
+   "n": "2026-26614",
+   "t": "Limitation on Deduction for Business Interest Expense",
+   "u": "https://www.federalregister.gov/documents/2026/12/31/2026-26614/limitation-on-deduction-for-business-interest-expense"
+  },
   {
    "a": [
     "Treasury Department",
@@ -368,31 +391,9 @@
    "n": "2026-23461",
    "t": "Medicare, Medicaid, and Marketplace Programs; Comprehensive Regulations To Uncover Suspicious Healthcare (CRUSH)",
    "u": "https://www.federalregister.gov/documents/2026/11/19/2026-23461/medicare-medicaid-and-marketplace-programs-comprehensive-regulations-to-uncover-suspicious"
-  },
-  {
-   "a": [
-    "Justice Department",
-    "Executive Office for Immigration Review"
-   ],
-   "d": "2026-11-17",
-   "k": "Rule",
-   "n": "2026-23320",
-   "t": "Appellate Procedures for the Board of Immigration Appeals",
-   "u": "https://www.federalregister.gov/documents/2026/11/17/2026-23320/appellate-procedures-for-the-board-of-immigration-appeals"
-  },
-  {
-   "a": [
-    "Agriculture Department",
-    "Food and Nutrition Administration"
-   ],
-   "d": "2026-11-10",
-   "k": "Proposed Rule",
-   "n": "2026-22944",
-   "t": "Modification to Work Requirements for Able-Bodied Adults",
-   "u": "https://www.federalregister.gov/documents/2026/11/10/2026-22944/modification-to-work-requirements-for-able-bodied-adults"
   }
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-21%22+%7C+%22Pub.+L.+119-21%22+%7C+%22P.L.+119-21%22&order=newest",
  "term": "\"Public Law 119-21\" | \"Pub. L. 119-21\" | \"P.L. 119-21\"",
- "total": 265
+ "total": 267
 }

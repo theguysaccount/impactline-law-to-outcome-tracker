@@ -22,7 +22,7 @@
   ],
   [
    "Housing and Urban Development Department",
-   30
+   31
   ],
   [
    "Labor Department",
@@ -50,7 +50,7 @@
   ]
  ],
  "by_type": {
-  "Notice": 285,
+  "Notice": 286,
   "Presidential Document": 6,
   "Proposed Rule": 109,
   "Rule": 139
@@ -59,12 +59,22 @@
   "2023": 214,
   "2024": 163,
   "2025": 76,
-  "2026": 86
+  "2026": 87
  },
  "complete": true,
  "first": "2023-01-11",
- "last": "2026-12-28",
+ "last": "2026-12-31",
  "latest": [
+  {
+   "a": [
+    "Housing and Urban Development Department"
+   ],
+   "d": "2026-12-31",
+   "k": "Notice",
+   "n": "2026-26618",
+   "t": "30-Day Notice of Proposed Information Collection: Disaster Recovery Grant Reporting System (DRGR)",
+   "u": "https://www.federalregister.gov/documents/2026/12/31/2026-26618/30-day-notice-of-proposed-information-collection-disaster-recovery-grant-reporting-system-drgr"
+  },
   {
    "a": [
     "Pension Benefit Guaranty Corporation"
@@ -217,17 +227,6 @@
    "n": "2026-22273",
    "t": "Infant Formula Nutrient Requirements",
    "u": "https://www.federalregister.gov/documents/2026/11/02/2026-22273/infant-formula-nutrient-requirements"
-  },
-  {
-   "a": [
-    "Agriculture Department",
-    "Food and Nutrition Administration"
-   ],
-   "d": "2026-10-23",
-   "k": "Proposed Rule",
-   "n": "2026-21658",
-   "t": "Supplemental Nutrition Assistance Program: Electronic Benefits Transfer Card Security Measures",
-   "u": "https://www.federalregister.gov/documents/2026/10/23/2026-21658/supplemental-nutrition-assistance-program-electronic-benefits-transfer-card-security-measures"
   }
  ],
  "law": "117-328",
@@ -400,5 +399,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-328%22+%7C+%22Pub.+L.+117-328%22+%7C+%22P.L.+117-328%22&order=newest",
  "term": "\"Public Law 117-328\" | \"Pub. L. 117-328\" | \"P.L. 117-328\"",
- "total": 539
+ "total": 540
 }
