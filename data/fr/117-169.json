@@ -18,7 +18,7 @@
   ],
   [
    "Interior Department",
-   27
+   28
   ],
   [
    "Agriculture Department",
@@ -50,7 +50,7 @@
   ]
  ],
  "by_type": {
-  "Notice": 130,
+  "Notice": 131,
   "Presidential Document": 7,
   "Proposed Rule": 71,
   "Rule": 76
@@ -60,12 +60,24 @@
   "2023": 91,
   "2024": 85,
   "2025": 44,
-  "2026": 33
+  "2026": 33,
+  "2027": 1
  },
  "complete": true,
  "first": "2022-09-07",
- "last": "2026-12-21",
+ "last": "2027-01-04",
  "latest": [
+  {
+   "a": [
+    "Interior Department",
+    "Reclamation Bureau"
+   ],
+   "d": "2027-01-04",
+   "k": "Notice",
+   "n": "2026-26699",
+   "t": "Notice of Intent To Prepare an Environmental Impact Statement for the Salt River Project-Central Arizona Project Interconnection Facility, Maricopa County, Arizona",
+   "u": "https://www.federalregister.gov/documents/2027/01/04/2026-26699/notice-of-intent-to-prepare-an-environmental-impact-statement-for-the-salt-river-project-central"
+  },
   {
    "a": [
     "Health and Human Services Department",
@@ -215,17 +227,6 @@
    "n": "2026-15728",
    "t": "Agency Information Collection Activities: Requests for Comments; Clearance of a Renewed Approval of Information Collection: Fueling Aviation's Sustainable Transition Grant (FAST) Program",
    "u": "https://www.federalregister.gov/documents/2026/08/04/2026-15728/agency-information-collection-activities-requests-for-comments-clearance-of-a-renewed-approval-of"
-  },
-  {
-   "a": [
-    "Health and Human Services Department",
-    "Health Resources and Services Administration"
-   ],
-   "d": "2026-08-03",
-   "k": "Notice",
-   "n": "2026-15633",
-   "t": "Notice Regarding 340B Rebate Model Pilot Program",
-   "u": "https://www.federalregister.gov/documents/2026/08/03/2026-15633/notice-regarding-340b-rebate-model-pilot-program"
   }
  ],
  "law": "117-169",
@@ -397,5 +398,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-169%22+%7C+%22Pub.+L.+117-169%22+%7C+%22P.L.+117-169%22&order=newest",
  "term": "\"Public Law 117-169\" | \"Pub. L. 117-169\" | \"P.L. 117-169\"",
- "total": 284
+ "total": 285
 }

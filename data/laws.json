@@ -2915,8 +2915,8 @@
    "stat": "139 Stat. 1997",
    "title": "Whole Milk for Healthy Kids Act of 2025",
    "title_source": "law text",
-   "xml_bytes": 13913,
-   "xml_sha256": "c8917723fc3cf73aac8522e6453d27d926b1e9d4ad861bf6de36863076c6fc36"
+   "xml_bytes": 13994,
+   "xml_sha256": "2af4d5f56cdd1e3d1d79e7673e18898f96d401be6a093d5418ac4f028b2813bc"
   },
   {
    "also_called": "",
@@ -3681,8 +3681,8 @@
    "stat": "139 Stat. 692",
    "title": "Taiwan Assurance Implementation Act",
    "title_source": "law text",
-   "xml_bytes": 8776,
-   "xml_sha256": "1aa0b90bd897896625fb0c1170f492b1fa94c1e211ea0cebc431637e9d6757c7"
+   "xml_bytes": 8778,
+   "xml_sha256": "2d43b2840945217cc64a1c1cee9b6d14d3cbe8435a17335a6959d7b218b5d21a"
   },
   {
    "also_called": "",
@@ -4753,8 +4753,8 @@
    "stat": "139 Stat. 54",
    "title": "A joint resolution disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Defining Larger Participants of a Market for General-Use Digital Consumer Payment Applications\".",
    "title_source": "Congress.gov",
-   "xml_bytes": 4317,
-   "xml_sha256": "45375ffe6b89a07b7f7e9db4a9fc3f87b75ac0db17986c0e63884913e92ec7d5"
+   "xml_bytes": 4316,
+   "xml_sha256": "a5e5117c1bc196358bf62946342349374694a1633147df4999a252d42b007fda"
   },
   {
    "also_called": "",
@@ -25278,39 +25278,39 @@
  "sources": {
   "117": {
    "bytes": 9490614,
-   "checked_at": "2026-12-31T15:15:09Z",
+   "checked_at": "2027-01-01T15:46:55Z",
    "laws": 362,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
-   "modified": "09-Dec-2026 17:36",
-   "retrieved_at": "2026-12-09T22:24:05Z",
-   "sha256": "f88b85fea13459629ab341464ae3517f8a4dc03b7aa53bf0e18ef25c587ada6a",
-   "stamp": "09-Dec-2026 17:36|9490614",
+   "modified": "09-Dec-2026 17:37",
+   "retrieved_at": "2027-01-01T15:46:55Z",
+   "sha256": "8bd02252ca8c3e816b719ada911937b1fb02d06208c0793108732f84bb7839a9",
+   "stamp": "09-Dec-2026 17:37|9490614",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/117/public/PLAW-117-public.zip"
   },
   "118": {
    "bytes": 5016237,
-   "checked_at": "2026-12-31T15:15:09Z",
+   "checked_at": "2027-01-01T15:46:55Z",
    "laws": 274,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
-   "modified": "22-Dec-2026 16:10",
-   "retrieved_at": "2026-12-22T21:04:01Z",
-   "sha256": "fc32375a82dda2dc422f15ea3933326331251c986d39123c7863079b859c1ba3",
-   "stamp": "22-Dec-2026 16:10|5016237",
+   "modified": "22-Dec-2026 16:11",
+   "retrieved_at": "2027-01-01T15:46:55Z",
+   "sha256": "27416aa882f538944f3a148edd4d85710319e5bf789baef936dea4b50ad72e72",
+   "stamp": "22-Dec-2026 16:11|5016237",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/118/public/PLAW-118-public.zip"
   },
   "119": {
-   "bytes": 3494117,
-   "checked_at": "2026-12-31T15:15:09Z",
+   "bytes": 3494132,
+   "checked_at": "2027-01-01T15:46:55Z",
    "laws": 161,
    "listing": "https://www.govinfo.gov/bulkdata/json/PLAW/119/public",
    "modified": "31-Dec-2026 04:59",
-   "retrieved_at": "2026-12-31T15:15:09Z",
-   "sha256": "d86fe8cecead4bf64e59e956e750db4acfd52d3693eec28379afd3ea184f36f9",
-   "stamp": "31-Dec-2026 04:59|3494117",
+   "retrieved_at": "2027-01-01T15:46:55Z",
+   "sha256": "84e407ee8a672ac96951caa8c37716ce208e63ead28085f1abe9287cea9fbe6e",
+   "stamp": "31-Dec-2026 04:59|3494132",
    "zip": "https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
   }
  },
- "updated_at": "2026-12-31T15:15:09Z",
+ "updated_at": "2027-01-01T15:46:55Z",
  "window": {
   "congresses": [
    117,

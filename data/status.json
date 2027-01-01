@@ -1,52 +1,50 @@
 {
  "fr": {
-  "checked_at": "2026-12-31T21:33:49Z",
+  "checked_at": "2027-01-01T15:46:55Z",
   "error": "",
-  "last_changed": "2026-12-31T15:15:09Z",
-  "last_success": "2026-12-31T21:33:49Z",
-  "note": "10 laws checked, 0 changed, 0 still due",
+  "last_changed": "2027-01-01T15:46:55Z",
+  "last_success": "2027-01-01T15:46:55Z",
+  "note": "159 laws checked, 3 changed, 0 still due",
   "ok": true,
   "waiting": 0,
   "warnings": []
  },
- "http_calls": 15,
+ "http_calls": 210,
  "laws": {
-  "checked_at": "2026-12-31T21:33:49Z",
-  "error": "Congress 117: HttpError: 520 for https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
-  "last_changed": "2026-12-31T15:15:09Z",
-  "last_success": "2026-12-31T15:15:09Z",
-  "note": "797 laws from Congresses 117-119 (unchanged)",
-  "ok": false,
-  "warnings": [
-   "Congress 117: HttpError: 520 for https://www.govinfo.gov/bulkdata/json/PLAW/117/public",
-   "Congress 118: HttpError: 520 for https://www.govinfo.gov/bulkdata/json/PLAW/118/public",
-   "Congress 119: HttpError: 520 for https://www.govinfo.gov/bulkdata/PLAW/119/public/PLAW-119-public.zip"
-  ]
+  "checked_at": "2027-01-01T15:46:55Z",
+  "error": "",
+  "last_changed": "2027-01-01T15:46:55Z",
+  "last_success": "2027-01-01T15:46:55Z",
+  "note": "797 laws from Congresses 117-119",
+  "ok": true,
+  "warnings": []
  },
  "named": {
-  "checked_at": "2026-12-31T21:33:49Z",
+  "checked_at": "2027-01-01T15:46:55Z",
   "error": "",
   "last_changed": "2026-12-25T14:44:24Z",
-  "last_success": "2026-12-31T21:33:49Z",
-  "note": "0 laws searched, 0 changed, 0 still due",
+  "last_success": "2027-01-01T15:46:55Z",
+  "note": "13 laws searched, 0 changed, 1 still due",
   "ok": true,
-  "waiting": 0,
-  "warnings": []
+  "waiting": 1,
+  "warnings": [
+   "117-169: IncompleteRead: IncompleteRead(343598 bytes read, 99896 more expected)"
+  ]
  },
  "programs": {
-  "checked_at": "2026-12-31T21:33:49Z",
+  "checked_at": "2027-01-01T15:46:55Z",
   "error": "",
   "last_changed": "2026-12-23T14:51:27Z",
-  "last_success": "2026-12-31T21:33:49Z",
+  "last_success": "2027-01-01T15:46:55Z",
   "note": "0 program traces re-read, 0 changed",
   "ok": true,
   "warnings": []
  },
  "tagged": {
-  "checked_at": "2026-12-31T21:33:49Z",
+  "checked_at": "2027-01-01T15:46:55Z",
   "error": "",
   "last_changed": "2026-12-30T15:03:02Z",
-  "last_success": "2026-12-31T21:33:49Z",
+  "last_success": "2027-01-01T15:46:55Z",
   "note": "20 laws carry a spending code; 0 re-read, 0 changed",
   "ok": true,
   "warnings": []

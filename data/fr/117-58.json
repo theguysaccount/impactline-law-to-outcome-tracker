@@ -2,7 +2,7 @@
  "agencies": [
   [
    "Transportation Department",
-   432
+   433
   ],
   [
    "Federal Communications Commission",
@@ -14,7 +14,7 @@
   ],
   [
    "Federal Highway Administration",
-   84
+   85
   ],
   [
    "Federal Transit Administration",
@@ -50,7 +50,7 @@
   ]
  ],
  "by_type": {
-  "Notice": 616,
+  "Notice": 617,
   "Presidential Document": 6,
   "Proposed Rule": 141,
   "Rule": 160
@@ -61,12 +61,24 @@
   "2023": 234,
   "2024": 235,
   "2025": 93,
-  "2026": 119
+  "2026": 119,
+  "2027": 1
  },
  "complete": true,
  "first": "2021-11-29",
- "last": "2026-12-30",
+ "last": "2027-01-04",
  "latest": [
+  {
+   "a": [
+    "Transportation Department",
+    "Federal Highway Administration"
+   ],
+   "d": "2027-01-04",
+   "k": "Notice",
+   "n": "2026-26665",
+   "t": "Agency Information Collection Activities: Request for Comments for a New Information Collection",
+   "u": "https://www.federalregister.gov/documents/2027/01/04/2026-26665/agency-information-collection-activities-request-for-comments-for-a-new-information-collection"
+  },
   {
    "a": [
     "Interior Department",
@@ -217,16 +229,6 @@
    "n": "2026-22743",
    "t": "Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
    "u": "https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other"
-  },
-  {
-   "a": [
-    "Agriculture Department"
-   ],
-   "d": "2026-10-28",
-   "k": "Notice",
-   "n": "2026-21993",
-   "t": "Submission for OMB Review; Comment Request",
-   "u": "https://www.federalregister.gov/documents/2026/10/28/2026-21993/submission-for-omb-review-comment-request"
   }
  ],
  "law": "117-58",
@@ -398,5 +400,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+117-58%22+%7C+%22Pub.+L.+117-58%22+%7C+%22P.L.+117-58%22&order=newest",
  "term": "\"Public Law 117-58\" | \"Pub. L. 117-58\" | \"P.L. 117-58\"",
- "total": 923
+ "total": 924
 }

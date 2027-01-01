@@ -17,12 +17,12 @@
    41
   ],
   [
-   "Health and Human Services Department",
+   "Homeland Security Department",
    31
   ],
   [
-   "Homeland Security Department",
-   30
+   "Health and Human Services Department",
+   31
   ],
   [
    "Agriculture Department",
@@ -50,18 +50,30 @@
   ]
  ],
  "by_type": {
-  "Notice": 129,
+  "Notice": 130,
   "Proposed Rule": 68,
   "Rule": 70
  },
  "by_year": {
   "2025": 49,
-  "2026": 218
+  "2026": 218,
+  "2027": 1
  },
  "complete": true,
  "first": "2025-07-22",
- "last": "2026-12-31",
+ "last": "2027-01-04",
  "latest": [
+  {
+   "a": [
+    "Homeland Security Department",
+    "U.S. Citizenship and Immigration Services"
+   ],
+   "d": "2027-01-04",
+   "k": "Notice",
+   "n": "2026-26671",
+   "t": "Extension of Ukraine Designation for Temporary Protected Status",
+   "u": "https://www.federalregister.gov/documents/2027/01/04/2026-26671/extension-of-ukraine-designation-for-temporary-protected-status"
+  },
   {
    "a": [
     "Treasury Department",
@@ -213,17 +225,6 @@
    "n": "2026-26010",
    "t": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)",
    "u": "https://www.federalregister.gov/documents/2026/12/22/2026-26010/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program"
-  },
-  {
-   "a": [
-    "Agriculture Department",
-    "Commodity Credit Corporation"
-   ],
-   "d": "2026-12-21",
-   "k": "Rule",
-   "n": "2026-25913",
-   "t": "Organic Certification Cost Share Program (OCCSP); Extension of Application Deadline",
-   "u": "https://www.federalregister.gov/documents/2026/12/21/2026-25913/organic-certification-cost-share-program-occsp-extension-of-application-deadline"
   }
  ],
  "law": "119-21",
@@ -395,5 +396,5 @@
  ],
  "search_url": "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=%22Public+Law+119-21%22+%7C+%22Pub.+L.+119-21%22+%7C+%22P.L.+119-21%22&order=newest",
  "term": "\"Public Law 119-21\" | \"Pub. L. 119-21\" | \"P.L. 119-21\"",
- "total": 267
+ "total": 268
 }
