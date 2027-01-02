@@ -194,7 +194,7 @@
   },
   {
    "agency": "Department of Energy",
-   "amount": 7971263190.74,
+   "amount": 8006362751.36,
    "description": "IGF::CL,CT::IGF CONTRACT AWARD DE-NA0003624 TO THE MISSION SUPPORT AND TEST SERVICES LLC (MSTS) FOR THE MANAGEMENT AND OPERATION OF THE DEPARTMENT OF ENERGY NATIONAL NUCLEAR SECURITY ADMINISTRATION'S NEVADA NATIONAL SECURITY SITE.",
    "id": "DENA0003624",
    "kind": "contracts",
@@ -329,7 +329,7 @@
   {
    "listing": "21.023",
    "name": "Emergency Rental Assistance Program",
-   "obligations": 21182749989.29
+   "obligations": 21180521515.3
   },
   {
    "listing": "93.461",
@@ -344,7 +344,7 @@
   {
    "listing": "20.106",
    "name": "Airport Improvement Program, Infrastructure Investment and Jobs Act Programs, and COVID-19 Airports Programs",
-   "obligations": 11407426627.8
+   "obligations": 11407066144.48
   }
  ],
  "shared_codes": [
